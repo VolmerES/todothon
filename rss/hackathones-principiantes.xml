@@ -115,16 +115,16 @@
     <description>4 nov 2026 – 26 jun 2027 · Online · Binnovative</description>
   </item>
   <item>
-    <title>AI OpenBuild</title>
-    <link>https://todothon.es/evento/ai-openbuild-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/ai-openbuild-2026</guid>
-    <description>5 nov – 10 dic 2026 · Online · AI OpenBuild</description>
-  </item>
-  <item>
     <title>Code for Change</title>
     <link>https://todothon.es/evento/code-for-change-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/code-for-change-2026</guid>
     <description>5 nov – 1 dic 2026 · Online · HackathonForEveryone</description>
+  </item>
+  <item>
+    <title>AI OpenBuild</title>
+    <link>https://todothon.es/evento/ai-openbuild-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/ai-openbuild-2026</guid>
+    <description>5 nov – 10 dic 2026 · Online · AI OpenBuild</description>
   </item>
   <item>
     <title>Inceptrix 3.0</title>
@@ -187,16 +187,22 @@
     <description>23 nov – 20 dic 2026 · Online · Perceive</description>
   </item>
   <item>
-    <title>[ HACKATHON ] Quantum Madrid - Qiskit Fall Fest 2026</title>
-    <link>https://todothon.es/evento/hackathon-quantum-madrid-qiskit-fall-fest-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackathon-quantum-madrid-qiskit-fall-fest-2026</guid>
-    <description>27–29 nov 2026 · Madrid · 42 Madrid</description>
+    <title>Hackathon Quantum Madrid | Computación cuántica en 42 Madrid</title>
+    <link>https://todothon.es/evento/hackathon-quantum-madrid-computacion-cuantica-en-42-madrid-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackathon-quantum-madrid-computacion-cuantica-en-42-madrid-2026</guid>
+    <description>27–29 nov 2026 · Madrid · Fundación Telefónica (42 Madrid), Quantum Madrid y Entangle Tech Hub</description>
   </item>
   <item>
-    <title>HackEPS2026</title>
-    <link>https://todothon.es/evento/hackeps2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackeps2026</guid>
-    <description>28–29 nov 2026 · Universitat de Lleida · LleidaHack</description>
+    <title>Innovate for Impact</title>
+    <link>https://todothon.es/evento/innovate-for-impact-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/innovate-for-impact-2026</guid>
+    <description>29 nov – 18 dic 2026 · Online · GlobalInnovationLeague</description>
+  </item>
+  <item>
+    <title>Global Open source competition (Elite Coders Winter of Code)</title>
+    <link>https://todothon.es/evento/global-open-source-competition-elite-coders-winter-of-code-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/global-open-source-competition-elite-coders-winter-of-code-2026</guid>
+    <description>29 nov – 31 dic 2026 · Online · elite coders</description>
   </item>
   <item>
     <title>STEM For Tomorrow</title>

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Women in Data 2026
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-29914@todothon.es
+DTSTAMP:20261129T142543Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261219
+SUMMARY:Women in Data 2026
+LOCATION:Online
+DESCRIPTION:https://women-in-data-2026.devpost.com/\n\nMás información: h
+ ttps://todothon.es/evento/women-in-data-2026
+URL:https://women-in-data-2026.devpost.com/
+END:VEVENT
+END:VCALENDAR

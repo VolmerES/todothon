@@ -157,16 +157,16 @@
     <description>4 nov 2026 – 26 jun 2027 · Online · Binnovative</description>
   </item>
   <item>
-    <title>AI OpenBuild</title>
-    <link>https://todothon.es/evento/ai-openbuild-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/ai-openbuild-2026</guid>
-    <description>5 nov – 10 dic 2026 · Online · AI OpenBuild</description>
-  </item>
-  <item>
     <title>Code for Change</title>
     <link>https://todothon.es/evento/code-for-change-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/code-for-change-2026</guid>
     <description>5 nov – 1 dic 2026 · Online · HackathonForEveryone</description>
+  </item>
+  <item>
+    <title>AI OpenBuild</title>
+    <link>https://todothon.es/evento/ai-openbuild-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/ai-openbuild-2026</guid>
+    <description>5 nov – 10 dic 2026 · Online · AI OpenBuild</description>
   </item>
   <item>
     <title>Inceptrix 3.0</title>
@@ -268,13 +268,7 @@
     <title>Creators AI Winter Challenge </title>
     <link>https://todothon.es/evento/creators-ai-winter-challenge-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/creators-ai-winter-challenge-2026</guid>
-    <description>19–29 nov 2026 · Online · Creators AI </description>
-  </item>
-  <item>
-    <title>Global AI Builder’s Challenge</title>
-    <link>https://todothon.es/evento/global-ai-builder-s-challenge-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/global-ai-builder-s-challenge-2026</guid>
-    <description>21–28 nov 2026 · Online · Refactor The World</description>
+    <description>19–30 nov 2026 · Online · Creators AI </description>
   </item>
   <item>
     <title>Acodemic X KeebsforWater Global SDG Hackathon</title>
@@ -319,22 +313,16 @@
     <description>26 nov 2026 – 14 ene 2027 · Online · Mobile World Capital Barcelona, Barça Innovation Hub y Metrica Sports</description>
   </item>
   <item>
-    <title>SecAdmin CTF 2026 (MalwareGPT Edition)</title>
-    <link>https://todothon.es/evento/secadmin-ctf-2026-malwaregpt-edition</link>
-    <guid isPermaLink="true">https://todothon.es/evento/secadmin-ctf-2026-malwaregpt-edition</guid>
-    <description>26–28 nov 2026 · Online · SecAdmin</description>
-  </item>
-  <item>
     <title>thanksgiving thank you hackathon</title>
     <link>https://todothon.es/evento/thanksgiving-thank-you-hackathon-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/thanksgiving-thank-you-hackathon-2026</guid>
     <description>27 nov – 1 dic 2026 · Online · shrimat koti</description>
   </item>
   <item>
-    <title>[ HACKATHON ] Quantum Madrid - Qiskit Fall Fest 2026</title>
-    <link>https://todothon.es/evento/hackathon-quantum-madrid-qiskit-fall-fest-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackathon-quantum-madrid-qiskit-fall-fest-2026</guid>
-    <description>27–29 nov 2026 · Madrid · 42 Madrid</description>
+    <title>Hackathon Quantum Madrid | Computación cuántica en 42 Madrid</title>
+    <link>https://todothon.es/evento/hackathon-quantum-madrid-computacion-cuantica-en-42-madrid-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackathon-quantum-madrid-computacion-cuantica-en-42-madrid-2026</guid>
+    <description>27–29 nov 2026 · Madrid · Fundación Telefónica (42 Madrid), Quantum Madrid y Entangle Tech Hub</description>
   </item>
   <item>
     <title>MERGE Hackathon Madrid</title>
@@ -343,22 +331,10 @@
     <description>27–29 nov 2026 · Madrid · MERGE</description>
   </item>
   <item>
-    <title>Hackathon de dades de Vall d&apos;Hebron</title>
-    <link>https://todothon.es/evento/hackathon-de-dades-de-vall-d-hebron-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackathon-de-dades-de-vall-d-hebron-2026</guid>
-    <description>27–28 nov 2026 · Barcelona · Hospital Universitari Vall d&apos;Hebron</description>
-  </item>
-  <item>
     <title>Agents that act. Systems that answer.</title>
     <link>https://todothon.es/evento/agents-that-act-systems-that-answer-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/agents-that-act-systems-that-answer-2026</guid>
     <description>28 nov – 1 dic 2026 · Online · studentchakra</description>
-  </item>
-  <item>
-    <title>HackEPS2026</title>
-    <link>https://todothon.es/evento/hackeps2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackeps2026</guid>
-    <description>28–29 nov 2026 · Universitat de Lleida · LleidaHack</description>
   </item>
   <item>
     <title>HackEPS</title>
@@ -367,34 +343,28 @@
     <description>28–29 nov 2026 · Lleida · Major League Hacking</description>
   </item>
   <item>
-    <title>Slapjam #3</title>
-    <link>https://todothon.es/evento/slapjam-3-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/slapjam-3-2026</guid>
-    <description>28–30 nov 2026 · Online · slapjam , Arashi , tommy</description>
-  </item>
-  <item>
-    <title>Hackathon: Hack the Map</title>
-    <link>https://todothon.es/evento/hackathon-hack-the-map-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackathon-hack-the-map-2026</guid>
-    <description>28 nov 2026 · Barcelona · Python Barcelona Meetup</description>
-  </item>
-  <item>
-    <title>Claude Community × HappyRobot Hackathon — Agents coaching agents</title>
-    <link>https://todothon.es/evento/claude-community-happyrobot-hackathon-agents-coaching-agents-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/claude-community-happyrobot-hackathon-agents-coaching-agents-2026</guid>
-    <description>28 nov 2026 · Madrid · Claude Community Events y HappyRobot</description>
-  </item>
-  <item>
-    <title>Dev3pack Barcelona Build Station: Construye, conecta y participa</title>
-    <link>https://todothon.es/evento/dev3pack-barcelona-build-station-construye-conecta-y-participa-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/dev3pack-barcelona-build-station-construye-conecta-y-participa-2026</guid>
-    <description>28 nov 2026 · Barcelona · Dev3pack</description>
+    <title>Innovate for Impact</title>
+    <link>https://todothon.es/evento/innovate-for-impact-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/innovate-for-impact-2026</guid>
+    <description>29 nov – 18 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
     <title>HACKRISE&apos;26 </title>
     <link>https://todothon.es/evento/hackrise-26-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackrise-26-2026</guid>
     <description>29 nov 2026 – 31 ene 2027 · Online · Mulearn MBCCET </description>
+  </item>
+  <item>
+    <title>Artificiathon 2026</title>
+    <link>https://todothon.es/evento/artificiathon-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/artificiathon-2026</guid>
+    <description>29 nov – 5 dic 2026 · Online · Monta Vista </description>
+  </item>
+  <item>
+    <title>Global Open source competition (Elite Coders Winter of Code)</title>
+    <link>https://todothon.es/evento/global-open-source-competition-elite-coders-winter-of-code-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/global-open-source-competition-elite-coders-winter-of-code-2026</guid>
+    <description>29 nov – 31 dic 2026 · Online · elite coders</description>
   </item>
   <item>
     <title>STEM For Tomorrow</title>
@@ -407,6 +377,12 @@
     <link>https://todothon.es/evento/jam-de-l-avent-2026-lite</link>
     <guid isPermaLink="true">https://todothon.es/evento/jam-de-l-avent-2026-lite</guid>
     <description>30 nov – 13 dic 2026 · Online · Infokub Arcade</description>
+  </item>
+  <item>
+    <title>[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF</title>
+    <link>https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026</guid>
+    <description>30 nov 2026 · Madrid · 42 Madrid</description>
   </item>
   <item>
     <title>CYBERGUARD: Innovación para la protección digital de las empresas</title>
@@ -455,6 +431,12 @@
     <link>https://todothon.es/evento/the-eye-jam-iii-folk-horror-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/the-eye-jam-iii-folk-horror-2026</guid>
     <description>3–13 dic 2026 · Online · SeeOne</description>
+  </item>
+  <item>
+    <title>Craftpix Indie Jam #2-2026</title>
+    <link>https://todothon.es/evento/craftpix-indie-jam-2-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/craftpix-indie-jam-2-2026</guid>
+    <description>3–13 dic 2026 · Online · Free Game Assets (GUI, Sprite, Tilesets)</description>
   </item>
   <item>
     <title>FRONTIER//26</title>
@@ -605,6 +587,24 @@
     <link>https://todothon.es/evento/claude-community-nova-hackathon-reinventing-networking-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/claude-community-nova-hackathon-reinventing-networking-2026</guid>
     <description>11–13 dic 2026 · Madrid · Claude Community Events y Nova</description>
+  </item>
+  <item>
+    <title>Hackday d&apos;IA Local</title>
+    <link>https://todothon.es/evento/hackday-d-ia-local-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackday-d-ia-local-2026</guid>
+    <description>12 dic 2026 · Vilablareix · GeeksCAT</description>
+  </item>
+  <item>
+    <title>Syntax Hacks 2026</title>
+    <link>https://todothon.es/evento/syntax-hacks-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/syntax-hacks-2026</guid>
+    <description>14 dic 2026 – 17 ene 2027 · Online · Syntax Hacks Team</description>
+  </item>
+  <item>
+    <title>Hackathon Renfe Digital</title>
+    <link>https://todothon.es/evento/hackathon-renfe-digital-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackathon-renfe-digital-2026</guid>
+    <description>14 dic 2026 · Madrid · Renfe</description>
   </item>
 </channel>
 </rss>

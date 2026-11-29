@@ -157,16 +157,16 @@
     <description>4 nov 2026 – 26 jun 2027 · Online · Binnovative</description>
   </item>
   <item>
-    <title>AI OpenBuild</title>
-    <link>https://todothon.es/evento/ai-openbuild-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/ai-openbuild-2026</guid>
-    <description>5 nov – 10 dic 2026 · Online · AI OpenBuild</description>
-  </item>
-  <item>
     <title>Code for Change</title>
     <link>https://todothon.es/evento/code-for-change-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/code-for-change-2026</guid>
     <description>5 nov – 1 dic 2026 · Online · HackathonForEveryone</description>
+  </item>
+  <item>
+    <title>AI OpenBuild</title>
+    <link>https://todothon.es/evento/ai-openbuild-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/ai-openbuild-2026</guid>
+    <description>5 nov – 10 dic 2026 · Online · AI OpenBuild</description>
   </item>
   <item>
     <title>Inceptrix 3.0</title>
@@ -268,13 +268,7 @@
     <title>Creators AI Winter Challenge </title>
     <link>https://todothon.es/evento/creators-ai-winter-challenge-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/creators-ai-winter-challenge-2026</guid>
-    <description>19–29 nov 2026 · Online · Creators AI </description>
-  </item>
-  <item>
-    <title>Global AI Builder’s Challenge</title>
-    <link>https://todothon.es/evento/global-ai-builder-s-challenge-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/global-ai-builder-s-challenge-2026</guid>
-    <description>21–28 nov 2026 · Online · Refactor The World</description>
+    <description>19–30 nov 2026 · Online · Creators AI </description>
   </item>
   <item>
     <title>Acodemic X KeebsforWater Global SDG Hackathon</title>
@@ -307,12 +301,6 @@
     <description>26 nov 2026 – 14 ene 2027 · Online · Mobile World Capital Barcelona, Barça Innovation Hub y Metrica Sports</description>
   </item>
   <item>
-    <title>SecAdmin CTF 2026 (MalwareGPT Edition)</title>
-    <link>https://todothon.es/evento/secadmin-ctf-2026-malwaregpt-edition</link>
-    <guid isPermaLink="true">https://todothon.es/evento/secadmin-ctf-2026-malwaregpt-edition</guid>
-    <description>26–28 nov 2026 · Online · SecAdmin</description>
-  </item>
-  <item>
     <title>thanksgiving thank you hackathon</title>
     <link>https://todothon.es/evento/thanksgiving-thank-you-hackathon-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/thanksgiving-thank-you-hackathon-2026</guid>
@@ -325,16 +313,28 @@
     <description>28 nov – 1 dic 2026 · Online · studentchakra</description>
   </item>
   <item>
-    <title>Slapjam #3</title>
-    <link>https://todothon.es/evento/slapjam-3-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/slapjam-3-2026</guid>
-    <description>28–30 nov 2026 · Online · slapjam , Arashi , tommy</description>
+    <title>Innovate for Impact</title>
+    <link>https://todothon.es/evento/innovate-for-impact-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/innovate-for-impact-2026</guid>
+    <description>29 nov – 18 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
     <title>HACKRISE&apos;26 </title>
     <link>https://todothon.es/evento/hackrise-26-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackrise-26-2026</guid>
     <description>29 nov 2026 – 31 ene 2027 · Online · Mulearn MBCCET </description>
+  </item>
+  <item>
+    <title>Artificiathon 2026</title>
+    <link>https://todothon.es/evento/artificiathon-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/artificiathon-2026</guid>
+    <description>29 nov – 5 dic 2026 · Online · Monta Vista </description>
+  </item>
+  <item>
+    <title>Global Open source competition (Elite Coders Winter of Code)</title>
+    <link>https://todothon.es/evento/global-open-source-competition-elite-coders-winter-of-code-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/global-open-source-competition-elite-coders-winter-of-code-2026</guid>
+    <description>29 nov – 31 dic 2026 · Online · elite coders</description>
   </item>
   <item>
     <title>STEM For Tomorrow</title>
@@ -383,6 +383,12 @@
     <link>https://todothon.es/evento/the-eye-jam-iii-folk-horror-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/the-eye-jam-iii-folk-horror-2026</guid>
     <description>3–13 dic 2026 · Online · SeeOne</description>
+  </item>
+  <item>
+    <title>Craftpix Indie Jam #2-2026</title>
+    <link>https://todothon.es/evento/craftpix-indie-jam-2-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/craftpix-indie-jam-2-2026</guid>
+    <description>3–13 dic 2026 · Online · Free Game Assets (GUI, Sprite, Tilesets)</description>
   </item>
   <item>
     <title>FRONTIER//26</title>
@@ -505,6 +511,12 @@
     <description>14 dic 2026 – 17 ene 2027 · Online · Syntax Hacks Team</description>
   </item>
   <item>
+    <title>Women in Data 2026</title>
+    <link>https://todothon.es/evento/women-in-data-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/women-in-data-2026</guid>
+    <description>15–18 dic 2026 · Online · women in data</description>
+  </item>
+  <item>
     <title>BSides Algiers 2026</title>
     <link>https://todothon.es/evento/bsides-algiers-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/bsides-algiers-2026</guid>
@@ -593,18 +605,6 @@
     <link>https://todothon.es/evento/gaianspace-perihelion-ctf-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/gaianspace-perihelion-ctf-2027</guid>
     <description>2–3 ene 2027 · Online · GaianSpace</description>
-  </item>
-  <item>
-    <title>checkpoint 1 — games for good</title>
-    <link>https://todothon.es/evento/checkpoint-1-games-for-good-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/checkpoint-1-games-for-good-2027</guid>
-    <description>8–10 ene 2027 · Online · Checkpoint</description>
-  </item>
-  <item>
-    <title>CSAIC Hack-AI-Thon</title>
-    <link>https://todothon.es/evento/csaic-hack-ai-thon-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/csaic-hack-ai-thon-2027</guid>
-    <description>8–11 ene 2027 · Online · Computer Science and AI Circle @ IISH</description>
   </item>
 </channel>
 </rss>

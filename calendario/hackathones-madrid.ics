@@ -6,20 +6,24 @@ METHOD:PUBLISH
 X-WR-CALNAME:Todothon · Hackathones en Madrid
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:42-45485@todothon.es
-DTSTAMP:20261128T142243Z
+UID:saraoia-2026-11-27-hackathon-quantum-madrid-computacion-cuantica-en-42-
+ madrid@todothon.es
+DTSTAMP:20261129T142543Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261130
-SUMMARY:[ HACKATHON ] Quantum Madrid - Qiskit Fall Fest 2026
-LOCATION:Studio 42\, Distrito Telefónica - Edificio Norte 3\, Ronda de la 
- Comunicación\, s/n\, 28050\, Madrid
-DESCRIPTION:http://www.42madrid.com/\n\nMás información: https://todothon
- .es/evento/hackathon-quantum-madrid-qiskit-fall-fest-2026
-URL:http://www.42madrid.com/
+SUMMARY:Hackathon Quantum Madrid | Computación cuántica en 42 Madrid
+LOCATION:42 Madrid Fundación Telefónica\, 42 Madrid Fundación Telefónic
+ a\, Distrito Telefónica\, Edificio Norte 3\, Madrid
+DESCRIPTION:https://www.eventbrite.es/e/hackathon-quantum-madrid-computacio
+ n-cuantica-en-42-madrid-tickets-2003446624786\n\nMás información: https:
+ //todothon.es/evento/hackathon-quantum-madrid-computacion-cuantica-en-42-m
+ adrid-2026
+URL:https://www.eventbrite.es/e/hackathon-quantum-madrid-computacion-cuanti
+ ca-en-42-madrid-tickets-2003446624786
 END:VEVENT
 BEGIN:VEVENT
 UID:hackathonhub-merge-hackathon-madrid-madrid-2026@todothon.es
-DTSTAMP:20261128T142243Z
+DTSTAMP:20261129T142543Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261130
 SUMMARY:MERGE Hackathon Madrid
@@ -29,22 +33,20 @@ DESCRIPTION:https://www.mmerge.io/hackathon-2026\n\nMás información: http
 URL:https://www.mmerge.io/hackathon-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:saraoia-2026-11-28-claude-community-happyrobot-hackathon-agents-coachin
- g-agents@todothon.es
-DTSTAMP:20261128T142243Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Claude Community × HappyRobot Hackathon — Agents coaching agents
-LOCATION:Oficina de HappyRobot en Madrid\, Oficina de HappyRobot en Madrid\
- , Madrid
-DESCRIPTION:https://luma.com/claude-82uv\n\nMás información: https://todo
- thon.es/evento/claude-community-happyrobot-hackathon-agents-coaching-agent
- s-2026
-URL:https://luma.com/claude-82uv
+UID:42-46183@todothon.es
+DTSTAMP:20261129T142543Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF
+LOCATION:Cluster 3\, Distrito Telefónica - Edificio Norte 3\, Ronda de la 
+ Comunicación\, s/n\, 28050\, Madrid
+DESCRIPTION:http://www.42madrid.com/\n\nMás información: https://todothon
+ .es/evento/netrunners-practica-semanal-de-hacking-ctf-2026
+URL:http://www.42madrid.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:cm-cyberguard-innovacion-proteccion-digital-empresas@todothon.es
-DTSTAMP:20261128T142243Z
+DTSTAMP:20261129T142543Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261202
 SUMMARY:CYBERGUARD: Innovación para la protección digital de las empresas
@@ -59,7 +61,7 @@ URL:https://www.comunidad.madrid/actividades/2026/cyberguard-innovacion-pro
 END:VEVENT
 BEGIN:VEVENT
 UID:cm-ai-boost-inteligencia-artificial-impacto-real-empresas@todothon.es
-DTSTAMP:20261128T142243Z
+DTSTAMP:20261129T142543Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261204
 SUMMARY:AI BOOST: Inteligencia Artificial con impacto real en las empresas
@@ -74,7 +76,7 @@ URL:https://www.comunidad.madrid/actividades/2026/ai-boost-inteligencia-art
 END:VEVENT
 BEGIN:VEVENT
 UID:meetup-317598343@todothon.es
-DTSTAMP:20261128T142243Z
+DTSTAMP:20261129T142543Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Hackathon AWS x SEA
@@ -89,7 +91,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-12-11-claude-community-nova-hackathon-reinventing-networki
  ng@todothon.es
-DTSTAMP:20261128T142243Z
+DTSTAMP:20261129T142543Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Claude Community × Nova Hackathon — Reinventing Networking
@@ -101,7 +103,7 @@ URL:https://luma.com/claude-xmxw
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-11-03-hackathon-renfe-digital@todothon.es
-DTSTAMP:20261128T142243Z
+DTSTAMP:20261129T142543Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Hackathon Renfe Digital
@@ -112,7 +114,7 @@ URL:https://data.renfe.com/hackathon/
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-hackathon-salud-2026-2026-12-15@todothon.es
-DTSTAMP:20261128T142243Z
+DTSTAMP:20261129T142543Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Hackathon Salud 2026
@@ -123,7 +125,7 @@ URL:https://hackathonsalud.com/final-del-hackathon-salud-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-universidad-francisco-de-vitoria@todothon.es
-DTSTAMP:20261128T142243Z
+DTSTAMP:20261129T142543Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Universidad Francisco de Vitoria
@@ -136,7 +138,7 @@ URL:https://forms.cloud.microsoft/e/s2VspApNTX
 END:VEVENT
 BEGIN:VEVENT
 UID:luma-evt-lqBgUD9WX1tg5aW@todothon.es
-DTSTAMP:20261128T142243Z
+DTSTAMP:20261129T142543Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Tech Riders League | Hackathon Final

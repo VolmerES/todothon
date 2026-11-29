@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Innovate for Impact
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32265@todothon.es
+DTSTAMP:20261129T142543Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261219
+SUMMARY:Innovate for Impact
+LOCATION:Online
+DESCRIPTION:https://innovate-for-impact-32265.devpost.com/\n\nMás informac
+ ión: https://todothon.es/evento/innovate-for-impact-2026
+URL:https://innovate-for-impact-32265.devpost.com/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Global Open source competition (Elite Coders Winter of Code)
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32267@todothon.es
+DTSTAMP:20261129T142543Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270101
+SUMMARY:Global Open source competition (Elite Coders Winter of Code)
+LOCATION:Online
+DESCRIPTION:https://ecwoc.devpost.com/\n\nMás información: https://todoth
+ on.es/evento/global-open-source-competition-elite-coders-winter-of-code-20
+ 26
+URL:https://ecwoc.devpost.com/
+END:VEVENT
+END:VCALENDAR

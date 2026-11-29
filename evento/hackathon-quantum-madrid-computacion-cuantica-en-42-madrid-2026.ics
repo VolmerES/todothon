@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hackathon Quantum Madrid | Computación cuántica en 42 Madrid
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2026-11-27-hackathon-quantum-madrid-computacion-cuantica-en-42-
+ madrid@todothon.es
+DTSTAMP:20261129T142543Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261130
+SUMMARY:Hackathon Quantum Madrid | Computación cuántica en 42 Madrid
+LOCATION:42 Madrid Fundación Telefónica\, 42 Madrid Fundación Telefónic
+ a\, Distrito Telefónica\, Edificio Norte 3\, Madrid
+DESCRIPTION:https://www.eventbrite.es/e/hackathon-quantum-madrid-computacio
+ n-cuantica-en-42-madrid-tickets-2003446624786\n\nMás información: https:
+ //todothon.es/evento/hackathon-quantum-madrid-computacion-cuantica-en-42-m
+ adrid-2026
+URL:https://www.eventbrite.es/e/hackathon-quantum-madrid-computacion-cuanti
+ ca-en-42-madrid-tickets-2003446624786
+END:VEVENT
+END:VCALENDAR

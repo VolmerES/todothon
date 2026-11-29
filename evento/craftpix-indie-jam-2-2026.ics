@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Craftpix Indie Jam #2-2026
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-craftpix-indie-jam-2-2026@todothon.es
+DTSTAMP:20261129T142543Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261214
+SUMMARY:Craftpix Indie Jam #2-2026
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/craftpix-indie-jam-2-2026\n\nMás informaci
+ ón: https://todothon.es/evento/craftpix-indie-jam-2-2026
+URL:https://itch.io/jam/craftpix-indie-jam-2-2026
+END:VEVENT
+END:VCALENDAR
