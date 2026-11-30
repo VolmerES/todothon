@@ -3,17 +3,17 @@ VERSION:2.0
 PRODID:-//Todothon//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:bitsxLaMarató 2026
+X-WR-CALNAME:bitsxlaMarató 2026
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:saraoia-2026-12-11-bitsxlamarato-2026@todothon.es
-DTSTAMP:20261130T161222Z
+UID:devpost-32279@todothon.es
+DTSTAMP:20261130T170853Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
-SUMMARY:bitsxLaMarató 2026
-LOCATION:Campus Nord de la UPC\, Campus Nord de la UPC\, Barcelona
-DESCRIPTION:https://www.fib.upc.edu/ca/la-marato\n\nMás información: http
- s://todothon.es/evento/bitsxlamarato-2026
-URL:https://www.fib.upc.edu/ca/la-marato
+SUMMARY:bitsxlaMarató 2026
+LOCATION:FIB(Facultat d'Informàtica de Barcelona)
+DESCRIPTION:https://bitsxlamarato-2026.devpost.com/\n\nMás información: h
+ ttps://todothon.es/evento/bitsxlamarato-2026
+URL:https://bitsxlamarato-2026.devpost.com/
 END:VEVENT
 END:VCALENDAR
