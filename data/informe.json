@@ -1,8 +1,8 @@
 {
- "fecha": "2026-11-30T16:08:29.336Z",
+ "fecha": "2026-11-30T17:04:50.606Z",
  "fuentes": {
   "42": 1,
-  "devpost": 88,
+  "devpost": 89,
   "mlh": 0,
   "ctftime": 15,
   "itch": 15,
@@ -16,9 +16,7 @@
   "manuales": 3,
   "Búsqueda IA": 12
  },
- "avisos": [
-  "mlh ha pasado de 1 eventos a 0"
- ],
+ "avisos": [],
  "total": 152,
  "espana": 31
 }
