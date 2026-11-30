@@ -6,9 +6,24 @@ METHOD:PUBLISH
 X-WR-CALNAME:Todothon · Hackathones en Móstoles
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+UID:ia-hackathon-resolviendo-problemas-reales-de-empresas-sesion-4-de-marzo
+ -d-2027-03-04@todothon.es
+DTSTAMP:20261130T161222Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Hackathon: resolviendo problemas reales de empresas (sesión 4 de m
+ arzo de 2027)
+LOCATION:Móstoles
+DESCRIPTION:https://www.urjc.es/universidad/9268-hackathon-resolviendo-prob
+ lemas-reales-de-empresas\n\nMás información: https://todothon.es/evento/
+ hackathon-resolviendo-problemas-reales-de-empresas-sesion-4-de-marzo-d
+URL:https://www.urjc.es/universidad/9268-hackathon-resolviendo-problemas-re
+ ales-de-empresas
+END:VEVENT
+BEGIN:VEVENT
 UID:ia-hackathon-resolviendo-problemas-reales-de-empresas-sesion-22-de-abri
  l--2027-04-22@todothon.es
-DTSTAMP:20261129T142543Z
+DTSTAMP:20261130T161222Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Hackathon: resolviendo problemas reales de empresas (sesión 22 de 

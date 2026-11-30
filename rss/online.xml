@@ -34,7 +34,7 @@
     <title>STEM2Connect AI Hackathon</title>
     <link>https://todothon.es/evento/stem2connect-ai-hackathon-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/stem2connect-ai-hackathon-2026</guid>
-    <description>17 oct – 29 nov 2026 · Online · STEM2Connect</description>
+    <description>17 oct – 4 dic 2026 · Online · STEM2Connect</description>
   </item>
   <item>
     <title>SafeSpace Hacks - Judges Needed</title>
@@ -83,12 +83,6 @@
     <link>https://todothon.es/evento/build-your-first-ai-app-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/build-your-first-ai-app-2026</guid>
     <description>27 oct – 9 dic 2026 · Online · Yasir Insights</description>
-  </item>
-  <item>
-    <title>CSC Winter Sparkathon</title>
-    <link>https://todothon.es/evento/csc-winter-sparkathon-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/csc-winter-sparkathon-2026</guid>
-    <description>29 oct – 30 nov 2026 · Online · The Webb Schools CSC</description>
   </item>
   <item>
     <title>Kiroween 2026</title>
@@ -259,12 +253,6 @@
     <description>18 nov 2026 – 1 feb 2027 · Online · XR Bootcamp</description>
   </item>
   <item>
-    <title>OBSCURA: Satellite AI Research Challenge</title>
-    <link>https://todothon.es/evento/obscura-satellite-ai-research-challenge-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/obscura-satellite-ai-research-challenge-2026</guid>
-    <description>18–30 nov 2026 · Online · BTAJI CREW</description>
-  </item>
-  <item>
     <title>Creators AI Winter Challenge </title>
     <link>https://todothon.es/evento/creators-ai-winter-challenge-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/creators-ai-winter-challenge-2026</guid>
@@ -325,16 +313,16 @@
     <description>29 nov 2026 – 31 ene 2027 · Online · Mulearn MBCCET </description>
   </item>
   <item>
-    <title>Artificiathon 2026</title>
-    <link>https://todothon.es/evento/artificiathon-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/artificiathon-2026</guid>
-    <description>29 nov – 5 dic 2026 · Online · Monta Vista </description>
-  </item>
-  <item>
     <title>Global Open source competition (Elite Coders Winter of Code)</title>
     <link>https://todothon.es/evento/global-open-source-competition-elite-coders-winter-of-code-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/global-open-source-competition-elite-coders-winter-of-code-2026</guid>
     <description>29 nov – 31 dic 2026 · Online · elite coders</description>
+  </item>
+  <item>
+    <title>Artificiathon 2026</title>
+    <link>https://todothon.es/evento/artificiathon-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/artificiathon-2026</guid>
+    <description>29 nov – 5 dic 2026 · Online · Monta Vista </description>
   </item>
   <item>
     <title>STEM For Tomorrow</title>
@@ -365,6 +353,12 @@
     <link>https://todothon.es/evento/3x3x3-jam-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/3x3x3-jam-2026</guid>
     <description>1–4 dic 2026 · Online · Macrow</description>
+  </item>
+  <item>
+    <title>Uplifting Game Jam - CASH PRIZES $$</title>
+    <link>https://todothon.es/evento/uplifting-game-jam-cash-prizes-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/uplifting-game-jam-cash-prizes-2026</guid>
+    <description>1–14 dic 2026 · Online · LightBearSoftware , SeeOne</description>
   </item>
   <item>
     <title>RPG LATAM JAM 2026</title>
@@ -605,6 +599,12 @@
     <link>https://todothon.es/evento/gaianspace-perihelion-ctf-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/gaianspace-perihelion-ctf-2027</guid>
     <description>2–3 ene 2027 · Online · GaianSpace</description>
+  </item>
+  <item>
+    <title>checkpoint 1 — games for good</title>
+    <link>https://todothon.es/evento/checkpoint-1-games-for-good-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/checkpoint-1-games-for-good-2027</guid>
+    <description>8–10 ene 2027 · Online · Checkpoint</description>
   </item>
 </channel>
 </rss>
