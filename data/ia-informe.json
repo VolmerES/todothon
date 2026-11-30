@@ -1,6 +1,23 @@
 {
- "total": 0.8903,
+ "total": 1.1778,
  "pasadas": [
+  {
+   "fecha": "2026-11-30T16:08:13.996Z",
+   "modelo": "claude-haiku-5-5",
+   "busquedas": 25,
+   "tokensEntrada": 332038,
+   "tokensSalida": 8623,
+   "coste": 0.2875,
+   "propuestos": 2,
+   "aceptados": 1,
+   "descartados": [
+    {
+     "nombre": "Hackathon: resolviendo problemas reales de empresas (sesión 4 de marzo de 2027)",
+     "url": "https://www.urjc.es/grado/9268-hackathon-resolviendo-problemas-reales-de-empresas",
+     "motivo": "ya lo teníamos"
+    }
+   ]
+  },
   {
    "fecha": "2026-11-23T15:19:36.565Z",
    "modelo": "claude-haiku-5-5",
