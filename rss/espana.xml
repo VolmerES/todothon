@@ -19,18 +19,6 @@
     <description>26 nov – 3 dic 2026 · Alicante · DXC Technology, Instituto Tecnológico de Informática (ITI) y Universidad de Alicante</description>
   </item>
   <item>
-    <title>[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF</title>
-    <link>https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026</guid>
-    <description>30 nov 2026 · Madrid · 42 Madrid</description>
-  </item>
-  <item>
-    <title>CYBERGUARD: Innovación para la protección digital de las empresas</title>
-    <link>https://todothon.es/evento/cyberguard-innovacion-para-la-proteccion-digital-de-las-empresas-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/cyberguard-innovacion-para-la-proteccion-digital-de-las-empresas-2026</guid>
-    <description>30 nov – 1 dic 2026 · Madrid · Comunidad de Madrid</description>
-  </item>
-  <item>
     <title>AI BOOST: Inteligencia Artificial con impacto real en las empresas</title>
     <link>https://todothon.es/evento/ai-boost-inteligencia-artificial-con-impacto-real-en-las-empresas-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-boost-inteligencia-artificial-con-impacto-real-en-las-empresas-2026</guid>
@@ -47,6 +35,12 @@
     <link>https://todothon.es/evento/ai-builders-hacksprint-barcelona-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-builders-hacksprint-barcelona-2026</guid>
     <description>4 dic 2026 · Barcelona · Joshua Vasilda y Narci Joy</description>
+  </item>
+  <item>
+    <title>Exposición de videojuegos | VIII Game Jam Madrid Crea</title>
+    <link>https://todothon.es/evento/exposicion-de-videojuegos-viii-game-jam-madrid-crea-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/exposicion-de-videojuegos-viii-game-jam-madrid-crea-2026</guid>
+    <description>10 dic 2026 · Madrid</description>
   </item>
   <item>
     <title>bitsxlaMarató 2026</title>
@@ -67,6 +61,12 @@
     <description>11–12 dic 2026 · Barcelona · Generalitat de Catalunya y Eurecat</description>
   </item>
   <item>
+    <title>Agent Attribution Research Sprint — Barcelona</title>
+    <link>https://todothon.es/evento/agent-attribution-research-sprint-barcelona-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/agent-attribution-research-sprint-barcelona-2026</guid>
+    <description>11–13 dic 2026 · Barcelona · AI Safety Barcelona</description>
+  </item>
+  <item>
     <title>Claude Community × Nova Hackathon — Reinventing Networking</title>
     <link>https://todothon.es/evento/claude-community-nova-hackathon-reinventing-networking-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/claude-community-nova-hackathon-reinventing-networking-2026</guid>
@@ -83,6 +83,18 @@
     <link>https://todothon.es/evento/hackathon-renfe-digital-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackathon-renfe-digital-2026</guid>
     <description>14 dic 2026 · Madrid · Renfe</description>
+  </item>
+  <item>
+    <title>Hackathon IN+DEF. Hackathon de innovación abierta para la industria de la defensa</title>
+    <link>https://todothon.es/evento/hackathon-in-def-hackathon-de-innovacion-abierta-para-la-industria-de-</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackathon-in-def-hackathon-de-innovacion-abierta-para-la-industria-de-</guid>
+    <description>14–15 dic 2026 · Sevilla · Fundación EOI e ieteam_</description>
+  </item>
+  <item>
+    <title>Hack Your Gift HackNight powered by Lovable and Hanse</title>
+    <link>https://todothon.es/evento/hack-your-gift-hacknight-powered-by-lovable-and-hanse-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hack-your-gift-hacknight-powered-by-lovable-and-hanse-2026</guid>
+    <description>14 dic 2026 · Barcelona · HackBarna</description>
   </item>
   <item>
     <title>Hackathon Salud 2026</title>
@@ -145,10 +157,22 @@
     <description>29–31 ene 2027 · Valencia · Gandia Game Jam (UPV)</description>
   </item>
   <item>
+    <title>HackAsturIAs</title>
+    <link>https://todothon.es/evento/hackasturias-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackasturias-2027</guid>
+    <description>30 ene 2027 · Oviedo · HackAsturIAs, con la Escuela de Ingeniería Informática de la Universidad de Oviedo</description>
+  </item>
+  <item>
     <title>ISE Hackathon 2027</title>
     <link>https://todothon.es/evento/ise-hackathon-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/ise-hackathon-2027</guid>
     <description>2 feb 2027 · L&apos;Hospitalet de Llobregat (Barcelona) · ISE (Integrated Systems Europe) con universidades participantes como ESADE, UPF y UPC</description>
+  </item>
+  <item>
+    <title>barcelonahackathon</title>
+    <link>https://todothon.es/evento/barcelonahackathon-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/barcelonahackathon-2027</guid>
+    <description>12–14 feb 2027 · Barcelona · Barcelona Hackathon</description>
   </item>
   <item>
     <title>Barcelona Hackathon</title>
@@ -160,7 +184,13 @@
     <title>HackOn 2027</title>
     <link>https://todothon.es/evento/hackon-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackon-2027</guid>
-    <description>19–20 feb 2027 · Lugar por confirmar · URJC (alumnos voluntarios del Grado en Ingeniería de la Ciberseguridad)</description>
+    <description>19 feb 2027 · Madrid · Alumnos del Grado en Ingeniería de la Ciberseguridad (URJC)</description>
+  </item>
+  <item>
+    <title>HackUC3M&apos;27</title>
+    <link>https://todothon.es/evento/hackuc3m-27-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackuc3m-27-2027</guid>
+    <description>19 feb 2027 · Madrid · AI Student Collective Madrid y UC3M</description>
   </item>
   <item>
     <title>HackUDC 2027</title>

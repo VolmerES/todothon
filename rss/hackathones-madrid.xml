@@ -7,18 +7,6 @@
   <description>Todothon · Hackathones en Madrid: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF</title>
-    <link>https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026</guid>
-    <description>30 nov 2026 · Madrid · 42 Madrid</description>
-  </item>
-  <item>
-    <title>CYBERGUARD: Innovación para la protección digital de las empresas</title>
-    <link>https://todothon.es/evento/cyberguard-innovacion-para-la-proteccion-digital-de-las-empresas-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/cyberguard-innovacion-para-la-proteccion-digital-de-las-empresas-2026</guid>
-    <description>30 nov – 1 dic 2026 · Madrid · Comunidad de Madrid</description>
-  </item>
-  <item>
     <title>AI BOOST: Inteligencia Artificial con impacto real en las empresas</title>
     <link>https://todothon.es/evento/ai-boost-inteligencia-artificial-con-impacto-real-en-las-empresas-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-boost-inteligencia-artificial-con-impacto-real-en-las-empresas-2026</guid>
@@ -29,6 +17,12 @@
     <link>https://todothon.es/evento/hackathon-aws-x-sea-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackathon-aws-x-sea-2026</guid>
     <description>4 dic 2026 · Madrid · AWS SBG at Charles III Univ of Madrid - Colmenarejo Campus</description>
+  </item>
+  <item>
+    <title>Exposición de videojuegos | VIII Game Jam Madrid Crea</title>
+    <link>https://todothon.es/evento/exposicion-de-videojuegos-viii-game-jam-madrid-crea-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/exposicion-de-videojuegos-viii-game-jam-madrid-crea-2026</guid>
+    <description>10 dic 2026 · Madrid</description>
   </item>
   <item>
     <title>Claude Community × Nova Hackathon — Reinventing Networking</title>
@@ -53,6 +47,18 @@
     <link>https://todothon.es/evento/ggj27-universidad-francisco-de-vitoria-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/ggj27-universidad-francisco-de-vitoria-2027</guid>
     <description>29–31 ene 2027 · Madrid · Grado en Creación y Narración de Videojuegos (UFV)</description>
+  </item>
+  <item>
+    <title>HackOn 2027</title>
+    <link>https://todothon.es/evento/hackon-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackon-2027</guid>
+    <description>19 feb 2027 · Madrid · Alumnos del Grado en Ingeniería de la Ciberseguridad (URJC)</description>
+  </item>
+  <item>
+    <title>HackUC3M&apos;27</title>
+    <link>https://todothon.es/evento/hackuc3m-27-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackuc3m-27-2027</guid>
+    <description>19 feb 2027 · Madrid · AI Student Collective Madrid y UC3M</description>
   </item>
   <item>
     <title>Tech Riders League | Hackathon Final</title>

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:delete
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32289@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:delete
+LOCATION:Online
+DESCRIPTION:https://lancerhacks-x-32289.devpost.com/\n\nMás información: 
+ https://todothon.es/evento/delete-2027
+URL:https://lancerhacks-x-32289.devpost.com/
+END:VEVENT
+END:VCALENDAR

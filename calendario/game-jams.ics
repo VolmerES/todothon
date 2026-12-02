@@ -6,65 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Todothon · Game jams
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:itch-jam-de-lavent-2026@todothon.es
-DTSTAMP:20261130T170852Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261214
-SUMMARY:Jam de l'Avent 2026 lite
-LOCATION:Online
-DESCRIPTION:https://itch.io/jam/jam-de-lavent-2026\n\nMás información: ht
- tps://todothon.es/evento/jam-de-l-avent-2026-lite
-URL:https://itch.io/jam/jam-de-lavent-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:itch-3x3x3-jam@todothon.es
-DTSTAMP:20261130T170852Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261205
-SUMMARY:3x3x3 Jam
-LOCATION:Online
-DESCRIPTION:https://itch.io/jam/3x3x3-jam\n\nMás información: https://tod
- othon.es/evento/3x3x3-jam-2026
-URL:https://itch.io/jam/3x3x3-jam
-END:VEVENT
-BEGIN:VEVENT
-UID:itch-uplifting-game-jam-cash-prizes-10@todothon.es
-DTSTAMP:20261130T170852Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261215
-SUMMARY:Uplifting Game Jam - CASH PRIZES $$
-LOCATION:Online
-DESCRIPTION:https://itch.io/jam/uplifting-game-jam-cash-prizes-10\n\nMás i
- nformación: https://todothon.es/evento/uplifting-game-jam-cash-prizes-202
- 6
-URL:https://itch.io/jam/uplifting-game-jam-cash-prizes-10
-END:VEVENT
-BEGIN:VEVENT
-UID:itch-rpg-latam-jam-2026@todothon.es
-DTSTAMP:20261130T170852Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261231
-SUMMARY:RPG LATAM JAM 2026
-LOCATION:Online
-DESCRIPTION:https://itch.io/jam/rpg-latam-jam-2026\n\nMás información: ht
- tps://todothon.es/evento/rpg-latam-jam-2026
-URL:https://itch.io/jam/rpg-latam-jam-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:meetup-317586421@todothon.es
-DTSTAMP:20261130T170852Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Game Jam: Narrative Games about INSECTS!
-LOCATION:Online
-DESCRIPTION:https://www.meetup.com/creative-hands/events/317586421/\n\nMás
-  información: https://todothon.es/evento/game-jam-narrative-games-about-i
- nsects-2026
-URL:https://www.meetup.com/creative-hands/events/317586421/
-END:VEVENT
-BEGIN:VEVENT
 UID:itch-the-eye-jam3@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261214
 SUMMARY:The Eye Jam III: Folk Horror
@@ -75,7 +18,7 @@ URL:https://itch.io/jam/the-eye-jam3
 END:VEVENT
 BEGIN:VEVENT
 UID:itch-craftpix-indie-jam-2-2026@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261214
 SUMMARY:Craftpix Indie Jam #2-2026
@@ -86,7 +29,7 @@ URL:https://itch.io/jam/craftpix-indie-jam-2-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:itch-procjam@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261214
 SUMMARY:PROCJAM - The Procedural Generation Jam
@@ -97,7 +40,7 @@ URL:https://itch.io/jam/procjam
 END:VEVENT
 BEGIN:VEVENT
 UID:itch-gamedevtv-holiday-jam-2026@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261215
 SUMMARY:GameDev.tv Holiday Jam 2026
@@ -108,7 +51,7 @@ URL:https://itch.io/jam/gamedevtv-holiday-jam-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:itch-7dfps@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261214
 SUMMARY:7dfps 2026
@@ -118,8 +61,19 @@ DESCRIPTION:https://itch.io/jam/7dfps\n\nMás información: https://todotho
 URL:https://itch.io/jam/7dfps
 END:VEVENT
 BEGIN:VEVENT
+UID:itch-secret-santa-2026@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261221
+SUMMARY:Secret Santa Jam 2026
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/secret-santa-2026\n\nMás información: htt
+ ps://todothon.es/evento/secret-santa-jam-2026
+URL:https://itch.io/jam/secret-santa-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:itch-the-mfg-gamblers-jam@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261213
 SUMMARY:The MFG Gambler's Jam
@@ -129,8 +83,21 @@ DESCRIPTION:https://itch.io/jam/the-mfg-gamblers-jam\n\nMás información:
 URL:https://itch.io/jam/the-mfg-gamblers-jam
 END:VEVENT
 BEGIN:VEVENT
+UID:eventbrite-2005653694190@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Exposición de videojuegos | VIII Game Jam Madrid Crea
+LOCATION:C. Alcalá\, 31\, 31 Calle Alcalá\, 28014\, Madrid
+DESCRIPTION:https://www.eventbrite.es/e/entradas-exposicion-de-videojuegos-
+ viii-game-jam-madrid-crea-2005653694190\n\nMás información: https://todo
+ thon.es/evento/exposicion-de-videojuegos-viii-game-jam-madrid-crea-2026
+URL:https://www.eventbrite.es/e/entradas-exposicion-de-videojuegos-viii-gam
+ e-jam-madrid-crea-2005653694190
+END:VEVENT
+BEGIN:VEVENT
 UID:itch-godot-wild-jam-100@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261221
 SUMMARY:Godot Wild Jam #100
@@ -140,8 +107,30 @@ DESCRIPTION:https://itch.io/jam/godot-wild-jam-100\n\nMás información: ht
 URL:https://itch.io/jam/godot-wild-jam-100
 END:VEVENT
 BEGIN:VEVENT
+UID:itch-ai-jam-6@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270105
+SUMMARY:AI Browser Game Jam 6
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/ai-jam-6\n\nMás información: https://todo
+ thon.es/evento/ai-browser-game-jam-6-2026
+URL:https://itch.io/jam/ai-jam-6
+END:VEVENT
+BEGIN:VEVENT
+UID:itch-gdko-2027-round-1@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270116
+SUMMARY:GDKO 2027 Round 1
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/gdko-2027-round-1\n\nMás información: htt
+ ps://todothon.es/evento/gdko-2027-round-1
+URL:https://itch.io/jam/gdko-2027-round-1
+END:VEVENT
+BEGIN:VEVENT
 UID:itch-comfy-jam-winter-2027@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270124
 SUMMARY:Comfy Jam: Winter🗻
@@ -152,7 +141,7 @@ URL:https://itch.io/jam/comfy-jam-winter-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-global-game-jam-2027-sedes-en-espana-2027-01-25@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270201
 SUMMARY:Global Game Jam 2027 (sedes en España)
@@ -163,7 +152,7 @@ URL:https://globalgamejam.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:eventbrite-2004863390370@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:Gamejam Alicante 2027
@@ -177,7 +166,7 @@ URL:https://www.eventbrite.es/e/copia-de-gamejam-alicante-2027-tickets-2004
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-machanguito-jam-2027-tenerife@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Machanguito Jam 2027 Tenerife
@@ -191,7 +180,7 @@ URL:https://globalgamejam.org/jam-sites/2027/ggj27-machanguito-jam-2027-ten
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-jaenjam-3@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 - JaénJam 3
@@ -203,7 +192,7 @@ URL:https://globalgamejam.org/jam-sites/2027/ggj27-jaenjam-3
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-universidad-francisco-de-vitoria@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Universidad Francisco de Vitoria
@@ -216,7 +205,7 @@ URL:https://forms.cloud.microsoft/e/s2VspApNTX
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-gamedevs-asturias-x-esdac@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 GameDevs Asturias x ESDAC
@@ -230,7 +219,7 @@ URL:https://globalgamejam.org/jam-sites/2027/ggj27-gamedevs-asturias-x-esda
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-florida-universitaria@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Florida Universitaria
@@ -244,7 +233,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-global-game-jam-aragon-2027-sede-de-teruel@todothon.
  es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:Global Game Jam Aragón 2027 - Sede de Teruel
@@ -257,7 +246,7 @@ URL:https://aydinteractivo.unizar.es/GGJ27.php
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-gg27-gandia-game-jam@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GG27 - Gandia Game Jam
@@ -270,7 +259,7 @@ URL:https://globalgamejam.org/jam-sites/2027/gg27-gandia-game-jam
 END:VEVENT
 BEGIN:VEVENT
 UID:itch-brackeys-17@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270222
 SUMMARY:Brackeys Game Jam 2027.1
@@ -281,7 +270,7 @@ URL:https://itch.io/jam/brackeys-17
 END:VEVENT
 BEGIN:VEVENT
 UID:itch-gmtk-2027@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270816
 SUMMARY:GMTK Game Jam 2027
@@ -292,7 +281,7 @@ URL:https://itch.io/jam/gmtk-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:itch-gbjam-15@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270921
 SUMMARY:GBJAM 15

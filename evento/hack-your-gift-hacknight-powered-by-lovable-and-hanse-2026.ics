@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hack Your Gift HackNight powered by Lovable and Hanse
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2026-12-14-hack-your-gift-hacknight-powered-by-lovable-and-hans
+ e@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Hack Your Gift HackNight powered by Lovable and Hanse
+LOCATION:Itnig\, Itnig\, C. de Pujades 100\, Barcelona
+DESCRIPTION:https://luma.com/yhqk9e81\n\nMás información: https://todotho
+ n.es/evento/hack-your-gift-hacknight-powered-by-lovable-and-hanse-2026
+URL:https://luma.com/yhqk9e81
+END:VEVENT
+END:VCALENDAR

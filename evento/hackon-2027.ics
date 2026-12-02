@@ -6,12 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:HackOn 2027
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:ia-hackon-2027-2027-02-19@todothon.es
-DTSTAMP:20261130T170853Z
+UID:saraoia-2027-02-19-hackon-2027@todothon.es
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270220
 SUMMARY:HackOn 2027
-LOCATION:
+LOCATION:Universidad Rey Juan Carlos (campus por confirmar)\, Universidad R
+ ey Juan Carlos (campus por confirmar)\, Madrid
 DESCRIPTION:https://hackon.es/\n\nMás información: https://todothon.es/ev
  ento/hackon-2027
 URL:https://hackon.es/

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI Browser Game Jam 6
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-ai-jam-6@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270105
+SUMMARY:AI Browser Game Jam 6
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/ai-jam-6\n\nMás información: https://todo
+ thon.es/evento/ai-browser-game-jam-6-2026
+URL:https://itch.io/jam/ai-jam-6
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Westlake_Chaparrals_Hack
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-31767@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261213
+SUMMARY:Westlake_Chaparrals_Hack
+LOCATION:Online
+DESCRIPTION:https://chaparrals.devpost.com/\n\nMás información: https://t
+ odothon.es/evento/westlake-chaparrals-hack-2026
+URL:https://chaparrals.devpost.com/
+END:VEVENT
+END:VCALENDAR

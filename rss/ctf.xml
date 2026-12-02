@@ -7,12 +7,6 @@
   <description>Todothon · CTF: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF</title>
-    <link>https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026</guid>
-    <description>30 nov 2026 · Madrid · 42 Madrid</description>
-  </item>
-  <item>
     <title>TUCTF 2026</title>
     <link>https://todothon.es/evento/tuctf-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/tuctf-2026</guid>
@@ -29,6 +23,12 @@
     <link>https://todothon.es/evento/bi0sctf-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/bi0sctf-2026</guid>
     <description>5–6 dic 2026 · Online · bi0s</description>
+  </item>
+  <item>
+    <title>Human vs Machine 01</title>
+    <link>https://todothon.es/evento/human-vs-machine-01-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/human-vs-machine-01-2026</guid>
+    <description>5–7 dic 2026 · Online · Little Hot Peppers</description>
   </item>
   <item>
     <title>niteCTF 2026</title>
@@ -88,7 +88,7 @@
     <title>HackOn 2027</title>
     <link>https://todothon.es/evento/hackon-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackon-2027</guid>
-    <description>19–20 feb 2027 · Lugar por confirmar · URJC (alumnos voluntarios del Grado en Ingeniería de la Ciberseguridad)</description>
+    <description>19 feb 2027 · Madrid · Alumnos del Grado en Ingeniería de la Ciberseguridad (URJC)</description>
   </item>
   <item>
     <title>LA CTF 2027</title>

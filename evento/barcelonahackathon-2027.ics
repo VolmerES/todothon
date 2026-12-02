@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:barcelonahackathon
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-02-12-barcelonahackathon@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:barcelonahackathon
+LOCATION:Sede por confirmar en Barcelona\, Sede por confirmar en Barcelona\
+ , Barcelona
+DESCRIPTION:https://www.barcelonahackathon.com/es/\n\nMás información: ht
+ tps://todothon.es/evento/barcelonahackathon-2027
+URL:https://www.barcelonahackathon.com/es/
+END:VEVENT
+END:VCALENDAR

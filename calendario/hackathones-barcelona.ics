@@ -7,7 +7,7 @@ X-WR-CALNAME:Todothon · Hackathones en Barcelona
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:saraoia-2026-12-04-ai-builders-hacksprint-barcelona@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:AI Builders Hacksprint Barcelona
@@ -19,7 +19,7 @@ URL:https://luma.com/zdqgsiob
 END:VEVENT
 BEGIN:VEVENT
 UID:devevents-barcelona-hackathon-2026-2026-12-11@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Barcelona Hackathon 2026
@@ -31,7 +31,7 @@ URL:https://dev.events/conferences/barcelona-hackathon-2026-8m03sfmf
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-12-11-aina-hack-2026-2a-edicio@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261213
 SUMMARY:Aina Hack 2026 | 2a edició
@@ -42,8 +42,45 @@ DESCRIPTION:https://eurecat.org/calendari/aina-hack-2026/\n\nMás informaci
 URL:https://eurecat.org/calendari/aina-hack-2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:saraoia-2026-12-11-agent-attribution-research-sprint-barcelona@todothon
+ .es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:Agent Attribution Research Sprint — Barcelona
+LOCATION:42 Barcelona\, 42 Barcelona\, Parc Tecnològic Barcelona Activa\, 
+ C. de Marie Curie 8-14\, Barcelona
+DESCRIPTION:https://luma.com/m002hlek\n\nMás información: https://todotho
+ n.es/evento/agent-attribution-research-sprint-barcelona-2026
+URL:https://luma.com/m002hlek
+END:VEVENT
+BEGIN:VEVENT
+UID:saraoia-2026-12-14-hack-your-gift-hacknight-powered-by-lovable-and-hans
+ e@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Hack Your Gift HackNight powered by Lovable and Hanse
+LOCATION:Itnig\, Itnig\, C. de Pujades 100\, Barcelona
+DESCRIPTION:https://luma.com/yhqk9e81\n\nMás información: https://todotho
+ n.es/evento/hack-your-gift-hacknight-powered-by-lovable-and-hanse-2026
+URL:https://luma.com/yhqk9e81
+END:VEVENT
+BEGIN:VEVENT
+UID:saraoia-2027-02-12-barcelonahackathon@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:barcelonahackathon
+LOCATION:Sede por confirmar en Barcelona\, Sede por confirmar en Barcelona\
+ , Barcelona
+DESCRIPTION:https://www.barcelonahackathon.com/es/\n\nMás información: ht
+ tps://todothon.es/evento/barcelonahackathon-2027
+URL:https://www.barcelonahackathon.com/es/
+END:VEVENT
+BEGIN:VEVENT
 UID:hackathonhub-barcelona-hackathon-barcelona-2027@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:Barcelona Hackathon
@@ -54,7 +91,7 @@ URL:https://www.barcelonahackathon.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-talent-arena-ctf-2027-2027-03-01@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 SUMMARY:Talent Arena CTF 2027

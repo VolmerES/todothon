@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Twilio Voice AI Hackathon
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-31893@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270126
+SUMMARY:Twilio Voice AI Hackathon
+LOCATION:Online
+DESCRIPTION:https://twilio.devpost.com/\n\nMás información: https://todot
+ hon.es/evento/twilio-voice-ai-hackathon-2026
+URL:https://twilio.devpost.com/
+END:VEVENT
+END:VCALENDAR

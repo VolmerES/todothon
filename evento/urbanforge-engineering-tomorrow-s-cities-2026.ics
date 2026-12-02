@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UrbanForge: Engineering Tomorrow's Cities
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32282@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261229
+SUMMARY:UrbanForge: Engineering Tomorrow's Cities
+LOCATION:Online
+DESCRIPTION:https://urbanforge.devpost.com/\n\nMás información: https://t
+ odothon.es/evento/urbanforge-engineering-tomorrow-s-cities-2026
+URL:https://urbanforge.devpost.com/
+END:VEVENT
+END:VCALENDAR

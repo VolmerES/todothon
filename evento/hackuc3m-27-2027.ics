@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackUC3M'27
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-02-19-hackuc3m-27@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:HackUC3M'27
+LOCATION:Escuela Politécnica Superior\, Escuela Politécnica Superior\, Un
+ iversidad Carlos III\, Campus de Leganés\, Madrid
+DESCRIPTION:https://www.hackuc3m.com/\n\nMás información: https://todotho
+ n.es/evento/hackuc3m-27-2027
+URL:https://www.hackuc3m.com/
+END:VEVENT
+END:VCALENDAR

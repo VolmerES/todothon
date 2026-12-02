@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agent Attribution Research Sprint — Barcelona
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2026-12-11-agent-attribution-research-sprint-barcelona@todothon
+ .es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:Agent Attribution Research Sprint — Barcelona
+LOCATION:42 Barcelona\, 42 Barcelona\, Parc Tecnològic Barcelona Activa\, 
+ C. de Marie Curie 8-14\, Barcelona
+DESCRIPTION:https://luma.com/m002hlek\n\nMás información: https://todotho
+ n.es/evento/agent-attribution-research-sprint-barcelona-2026
+URL:https://luma.com/m002hlek
+END:VEVENT
+END:VCALENDAR

@@ -6,35 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Todothon · Hackathones en Madrid
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:42-46183@todothon.es
-DTSTAMP:20261130T170852Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF
-LOCATION:Cluster 3\, Distrito Telefónica - Edificio Norte 3\, Ronda de la 
- Comunicación\, s/n\, 28050\, Madrid
-DESCRIPTION:http://www.42madrid.com/\n\nMás información: https://todothon
- .es/evento/netrunners-practica-semanal-de-hacking-ctf-2026
-URL:http://www.42madrid.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:cm-cyberguard-innovacion-proteccion-digital-empresas@todothon.es
-DTSTAMP:20261130T170852Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261202
-SUMMARY:CYBERGUARD: Innovación para la protección digital de las empresas
-LOCATION:COE Madrid\, C/ Hacienda de Pavones nº350 (Moratalaz)\, 28030 Mad
- rid
-DESCRIPTION:https://www.comunidad.madrid/actividades/2026/cyberguard-innova
- cion-proteccion-digital-empresas\n\nMás información: https://todothon.es
- /evento/cyberguard-innovacion-para-la-proteccion-digital-de-las-empresas-2
- 026
-URL:https://www.comunidad.madrid/actividades/2026/cyberguard-innovacion-pro
- teccion-digital-empresas
-END:VEVENT
-BEGIN:VEVENT
 UID:cm-ai-boost-inteligencia-artificial-impacto-real-empresas@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261204
 SUMMARY:AI BOOST: Inteligencia Artificial con impacto real en las empresas
@@ -49,7 +22,7 @@ URL:https://www.comunidad.madrid/actividades/2026/ai-boost-inteligencia-art
 END:VEVENT
 BEGIN:VEVENT
 UID:meetup-317598343@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Hackathon AWS x SEA
@@ -62,9 +35,22 @@ URL:https://www.meetup.com/aws-sbg-at-charles-iii-univ-of-madrid-colmenarej
  o-campus/events/317598343/
 END:VEVENT
 BEGIN:VEVENT
+UID:eventbrite-2005653694190@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Exposición de videojuegos | VIII Game Jam Madrid Crea
+LOCATION:C. Alcalá\, 31\, 31 Calle Alcalá\, 28014\, Madrid
+DESCRIPTION:https://www.eventbrite.es/e/entradas-exposicion-de-videojuegos-
+ viii-game-jam-madrid-crea-2005653694190\n\nMás información: https://todo
+ thon.es/evento/exposicion-de-videojuegos-viii-game-jam-madrid-crea-2026
+URL:https://www.eventbrite.es/e/entradas-exposicion-de-videojuegos-viii-gam
+ e-jam-madrid-crea-2005653694190
+END:VEVENT
+BEGIN:VEVENT
 UID:saraoia-2026-12-11-claude-community-nova-hackathon-reinventing-networki
  ng@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Claude Community × Nova Hackathon — Reinventing Networking
@@ -76,7 +62,7 @@ URL:https://luma.com/claude-xmxw
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-11-03-hackathon-renfe-digital@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Hackathon Renfe Digital
@@ -87,7 +73,7 @@ URL:https://data.renfe.com/hackathon/
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-hackathon-salud-2026-2026-12-15@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Hackathon Salud 2026
@@ -98,7 +84,7 @@ URL:https://hackathonsalud.com/final-del-hackathon-salud-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-universidad-francisco-de-vitoria@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Universidad Francisco de Vitoria
@@ -110,8 +96,32 @@ DESCRIPTION:https://forms.cloud.microsoft/e/s2VspApNTX\n\nMás información
 URL:https://forms.cloud.microsoft/e/s2VspApNTX
 END:VEVENT
 BEGIN:VEVENT
+UID:saraoia-2027-02-19-hackon-2027@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:HackOn 2027
+LOCATION:Universidad Rey Juan Carlos (campus por confirmar)\, Universidad R
+ ey Juan Carlos (campus por confirmar)\, Madrid
+DESCRIPTION:https://hackon.es/\n\nMás información: https://todothon.es/ev
+ ento/hackon-2027
+URL:https://hackon.es/
+END:VEVENT
+BEGIN:VEVENT
+UID:saraoia-2027-02-19-hackuc3m-27@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:HackUC3M'27
+LOCATION:Escuela Politécnica Superior\, Escuela Politécnica Superior\, Un
+ iversidad Carlos III\, Campus de Leganés\, Madrid
+DESCRIPTION:https://www.hackuc3m.com/\n\nMás información: https://todotho
+ n.es/evento/hackuc3m-27-2027
+URL:https://www.hackuc3m.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:luma-evt-lqBgUD9WX1tg5aW@todothon.es
-DTSTAMP:20261130T170852Z
+DTSTAMP:20261202T000539Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Tech Riders League | Hackathon Final

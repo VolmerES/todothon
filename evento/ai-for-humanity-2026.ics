@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI for Humanity
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32285@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261228
+SUMMARY:AI for Humanity
+LOCATION:Online
+DESCRIPTION:https://ai-for-humanity.devpost.com/\n\nMás información: http
+ s://todothon.es/evento/ai-for-humanity-2026
+URL:https://ai-for-humanity.devpost.com/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Todothon · Hackathones en Oviedo
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-01-30-hackasturias@todothon.es
+DTSTAMP:20261202T000539Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:HackAsturIAs
+LOCATION:Sede por confirmar en Oviedo\, Sede por confirmar en Oviedo\, Ovie
+ do
+DESCRIPTION:https://hackasturias.com/signup\n\nMás información: https://t
+ odothon.es/evento/hackasturias-2027
+URL:https://hackasturias.com/signup
+END:VEVENT
+END:VCALENDAR
