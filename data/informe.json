@@ -1,24 +1,22 @@
 {
- "fecha": "2026-12-01T23:59:02.692Z",
+ "fecha": "2026-12-03T05:13:38.105Z",
  "fuentes": {
-  "42": 0,
-  "devpost": 86,
+  "42": 4,
+  "devpost": 85,
   "mlh": 0,
   "ctftime": 16,
   "itch": 14,
   "eventbrite": 2,
   "devevents": 1,
-  "GDG": 0,
+  "GDG": 1,
   "Luma": 1,
   "Meetup": 1,
   "saraoia": 23,
-  "Hackathon Hub": 10,
+  "Hackathon Hub": 5,
   "manuales": 3,
   "Búsqueda IA": 12
  },
- "avisos": [
-  "42 ha pasado de 1 eventos a 0"
- ],
- "total": 152,
- "espana": 36
+ "avisos": [],
+ "total": 154,
+ "espana": 38
 }
