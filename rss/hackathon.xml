@@ -88,7 +88,7 @@
     <title>ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)</title>
     <link>https://todothon.es/evento/ml-empowerment-build-challenge-4-0-250k-in-prizes-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ml-empowerment-build-challenge-4-0-250k-in-prizes-2026</guid>
-    <description>1 nov – 2 dic 2026 · Online · ML Empowerment Foundation</description>
+    <description>1 nov – 9 dic 2026 · Online · ML Empowerment Foundation</description>
   </item>
   <item>
     <title>QNX Global Hackathon</title>
@@ -229,12 +229,6 @@
     <description>23 nov – 20 dic 2026 · Online · Perceive</description>
   </item>
   <item>
-    <title>Fanshawe Hacks</title>
-    <link>https://todothon.es/evento/fanshawe-hacks-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/fanshawe-hacks-2026</guid>
-    <description>25 nov – 3 dic 2026 · Online · club</description>
-  </item>
-  <item>
     <title>I Hackathon de Tecnologías Accesibles e Inclusivas (Alicante 2026)</title>
     <link>https://todothon.es/evento/i-hackathon-de-tecnologias-accesibles-e-inclusivas-alicante-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/i-hackathon-de-tecnologias-accesibles-e-inclusivas-alicante-2026</guid>
@@ -295,6 +289,12 @@
     <description>1–28 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
+    <title>Dev Winter of Creativity</title>
+    <link>https://todothon.es/evento/dev-winter-of-creativity-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/dev-winter-of-creativity-2026</guid>
+    <description>2–8 dic 2026 · Online · Hackspire AI</description>
+  </item>
+  <item>
     <title>AI BOOST: Inteligencia Artificial con impacto real en las empresas</title>
     <link>https://todothon.es/evento/ai-boost-inteligencia-artificial-con-impacto-real-en-las-empresas-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-boost-inteligencia-artificial-con-impacto-real-en-las-empresas-2026</guid>
@@ -304,7 +304,7 @@
     <title>FRONTIER//26</title>
     <link>https://todothon.es/evento/frontier-26-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/frontier-26-2026</guid>
-    <description>4–11 dic 2026 · Online · LoveHack</description>
+    <description>4–24 dic 2026 · Online · LoveHack</description>
   </item>
   <item>
     <title>Zero-G Hacks</title>
@@ -401,6 +401,12 @@
     <link>https://todothon.es/evento/claude-community-nova-hackathon-reinventing-networking-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/claude-community-nova-hackathon-reinventing-networking-2026</guid>
     <description>11–13 dic 2026 · Madrid · Claude Community Events y Nova</description>
+  </item>
+  <item>
+    <title>Hackathon - Retos de Economía Circular</title>
+    <link>https://todothon.es/evento/hackathon-retos-de-economia-circular-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackathon-retos-de-economia-circular-2026</guid>
+    <description>12 dic 2026 · Ourense · GDG Ourense</description>
   </item>
   <item>
     <title>Hackday d&apos;IA Local</title>
@@ -599,12 +605,6 @@
     <link>https://todothon.es/evento/delete-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/delete-2027</guid>
     <description>27–28 feb 2027 · Online · Build305</description>
-  </item>
-  <item>
-    <title>WiCS Hackathon</title>
-    <link>https://todothon.es/evento/wics-hackathon-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/wics-hackathon-2027</guid>
-    <description>28 feb – 2 mar 2027 · Online · MLH</description>
   </item>
 </channel>
 </rss>
