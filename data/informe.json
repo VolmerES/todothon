@@ -1,22 +1,22 @@
 {
- "fecha": "2026-12-03T05:13:38.105Z",
+ "fecha": "2026-12-04T06:05:46.576Z",
  "fuentes": {
   "42": 4,
-  "devpost": 85,
+  "devpost": 89,
   "mlh": 0,
   "ctftime": 16,
-  "itch": 14,
+  "itch": 11,
   "eventbrite": 2,
   "devevents": 1,
   "GDG": 1,
   "Luma": 1,
   "Meetup": 1,
-  "saraoia": 23,
+  "saraoia": 29,
   "Hackathon Hub": 5,
   "manuales": 3,
   "Búsqueda IA": 12
  },
  "avisos": [],
- "total": 154,
- "espana": 38
+ "total": 157,
+ "espana": 39
 }
