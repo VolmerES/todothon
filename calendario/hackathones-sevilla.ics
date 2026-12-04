@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:saraoia-2026-12-14-hackathon-in-def-hackathon-de-innovacion-abierta-par
  a-la-ind@todothon.es
-DTSTAMP:20261203T051729Z
+DTSTAMP:20261204T060904Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261216
 SUMMARY:Hackathon IN+DEF. Hackathon de innovación abierta para la industri
@@ -19,5 +19,29 @@ DESCRIPTION:https://in-def.netlify.app/\n\nMás información: https://todot
  hon.es/evento/hackathon-in-def-hackathon-de-innovacion-abierta-para-la-ind
  ustria-de-
 URL:https://in-def.netlify.app/
+END:VEVENT
+BEGIN:VEVENT
+UID:saraoia-2027-01-25-etsiidia-2027@todothon.es
+DTSTAMP:20261204T060904Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:ETSIIdIA 2027
+LOCATION:ETSI Informática\, ETSI Informática\, Universidad de Sevilla\, A
+ vda. Reina Mercedes s/n\, Sevilla
+DESCRIPTION:https://etsiidia.asociacioniacus.es/\n\nMás información: http
+ s://todothon.es/evento/etsiidia-2027
+URL:https://etsiidia.asociacioniacus.es/
+END:VEVENT
+BEGIN:VEVENT
+UID:saraoia-2027-01-29-ggj27-sevillajam@todothon.es
+DTSTAMP:20261204T060904Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:GGJ27 SevillaJam
+LOCATION:Edificio Vera\, Edificio Vera\, C. Juan Sebastián Elcano\, Ramal 
+ 2\, Sevilla
+DESCRIPTION:https://globalgamejam.org/jam-sites/2027/ggj27-sevillajam\n\nM
+ ás información: https://todothon.es/evento/ggj27-sevillajam-2027
+URL:https://globalgamejam.org/jam-sites/2027/ggj27-sevillajam
 END:VEVENT
 END:VCALENDAR

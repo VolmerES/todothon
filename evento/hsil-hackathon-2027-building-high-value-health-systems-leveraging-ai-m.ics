@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HSIL Hackathon 2027: Building High-Value Health Systems: Lever
+ aging AI (Madrid)
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-04-16-hsil-hackathon-2027-building-high-value-health-syste
+ ms-madrid@todothon.es
+DTSTAMP:20261204T060904Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:HSIL Hackathon 2027: Building High-Value Health Systems: Leveraging
+  AI (Madrid)
+LOCATION:Universidad Complutense de Madrid (sede por concretar)\, Universid
+ ad Complutense de Madrid (sede por concretar)\, Madrid
+DESCRIPTION:https://airtable.com/appNA0PjzuuL7gcjs/pagyDjANA7F1fJYcV/form\n
+ \nMás información: https://todothon.es/evento/hsil-hackathon-2027-buildi
+ ng-high-value-health-systems-leveraging-ai-m
+URL:https://airtable.com/appNA0PjzuuL7gcjs/pagyDjANA7F1fJYcV/form
+END:VEVENT
+END:VCALENDAR

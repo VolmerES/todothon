@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GGJ27 SevillaJam
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-01-29-ggj27-sevillajam@todothon.es
+DTSTAMP:20261204T060904Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:GGJ27 SevillaJam
+LOCATION:Edificio Vera\, Edificio Vera\, C. Juan Sebastián Elcano\, Ramal 
+ 2\, Sevilla
+DESCRIPTION:https://globalgamejam.org/jam-sites/2027/ggj27-sevillajam\n\nM
+ ás información: https://todothon.es/evento/ggj27-sevillajam-2027
+URL:https://globalgamejam.org/jam-sites/2027/ggj27-sevillajam
+END:VEVENT
+END:VCALENDAR

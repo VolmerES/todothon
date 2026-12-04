@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Todothon · Hackathones en Pontevedra
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-01-29-gg27-hobbypont@todothon.es
+DTSTAMP:20261204T060904Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:GG27 - HobbyPont
+LOCATION:Centro Sur\, Centro Sur\, Rúa Josefa Vázquez Juncal\, Pontevedra
+DESCRIPTION:https://globalgamejam.org/jam-sites/2027/gg27-hobbypont\n\nMás
+  información: https://todothon.es/evento/gg27-hobbypont-2027
+URL:https://globalgamejam.org/jam-sites/2027/gg27-hobbypont
+END:VEVENT
+END:VCALENDAR

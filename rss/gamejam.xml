@@ -7,18 +7,6 @@
   <description>Todothon · Game jam: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>The Eye Jam III: Folk Horror</title>
-    <link>https://todothon.es/evento/the-eye-jam-iii-folk-horror-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/the-eye-jam-iii-folk-horror-2026</guid>
-    <description>3–13 dic 2026 · Online · SeeOne</description>
-  </item>
-  <item>
-    <title>Craftpix Indie Jam #2-2026</title>
-    <link>https://todothon.es/evento/craftpix-indie-jam-2-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/craftpix-indie-jam-2-2026</guid>
-    <description>3–13 dic 2026 · Online · Free Game Assets (GUI, Sprite, Tilesets)</description>
-  </item>
-  <item>
     <title>PROCJAM - The Procedural Generation Jam</title>
     <link>https://todothon.es/evento/procjam-the-procedural-generation-jam-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/procjam-the-procedural-generation-jam-2026</guid>
@@ -29,12 +17,6 @@
     <link>https://todothon.es/evento/gamedev-tv-holiday-jam-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/gamedev-tv-holiday-jam-2026</guid>
     <description>4–14 dic 2026 · Online · gamedevtv</description>
-  </item>
-  <item>
-    <title>7dfps 2026</title>
-    <link>https://todothon.es/evento/7dfps-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/7dfps-2026</guid>
-    <description>4–13 dic 2026 · Online · ruby0x1</description>
   </item>
   <item>
     <title>Secret Santa Jam 2026</title>
@@ -125,6 +107,18 @@
     <link>https://todothon.es/evento/global-game-jam-aragon-2027-sede-de-teruel</link>
     <guid isPermaLink="true">https://todothon.es/evento/global-game-jam-aragon-2027-sede-de-teruel</guid>
     <description>29–31 ene 2027 · Teruel · Universidad de Zaragoza, ARADEV y Crimson Birds Studio</description>
+  </item>
+  <item>
+    <title>GGJ27 SevillaJam</title>
+    <link>https://todothon.es/evento/ggj27-sevillajam-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/ggj27-sevillajam-2027</guid>
+    <description>29 ene 2027 · Sevilla · SevillaJam (Global Game Jam)</description>
+  </item>
+  <item>
+    <title>GG27 - HobbyPont</title>
+    <link>https://todothon.es/evento/gg27-hobbypont-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/gg27-hobbypont-2027</guid>
+    <description>29 ene 2027 · Pontevedra · HobbyPont (Global Game Jam)</description>
   </item>
   <item>
     <title>GG27 - Gandia Game Jam</title>

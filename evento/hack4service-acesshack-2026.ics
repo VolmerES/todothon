@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hack4Service: AcessHack
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32318@todothon.es
+DTSTAMP:20261204T060904Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261219
+SUMMARY:Hack4Service: AcessHack
+LOCATION:Online
+DESCRIPTION:https://hack4service-neurohack.devpost.com/\n\nMás informació
+ n: https://todothon.es/evento/hack4service-acesshack-2026
+URL:https://hack4service-neurohack.devpost.com/
+END:VEVENT
+END:VCALENDAR

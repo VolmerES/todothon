@@ -13,18 +13,6 @@
     <description>25 nov 2026 – 3 feb 2027 · A Coruña · Facultad de Informática de la Universidade da Coruña (UDC)</description>
   </item>
   <item>
-    <title>I Hackathon de Tecnologías Accesibles e Inclusivas (Alicante 2026)</title>
-    <link>https://todothon.es/evento/i-hackathon-de-tecnologias-accesibles-e-inclusivas-alicante-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/i-hackathon-de-tecnologias-accesibles-e-inclusivas-alicante-2026</guid>
-    <description>26 nov – 3 dic 2026 · Alicante · DXC Technology, Instituto Tecnológico de Informática (ITI) y Universidad de Alicante</description>
-  </item>
-  <item>
-    <title>AI BOOST: Inteligencia Artificial con impacto real en las empresas</title>
-    <link>https://todothon.es/evento/ai-boost-inteligencia-artificial-con-impacto-real-en-las-empresas-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/ai-boost-inteligencia-artificial-con-impacto-real-en-las-empresas-2026</guid>
-    <description>2–3 dic 2026 · Madrid · Comunidad de Madrid</description>
-  </item>
-  <item>
     <title>Hackathon AWS x SEA</title>
     <link>https://todothon.es/evento/hackathon-aws-x-sea-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackathon-aws-x-sea-2026</guid>
@@ -79,12 +67,6 @@
     <description>11–13 dic 2026 · Madrid · Claude Community Events y Nova</description>
   </item>
   <item>
-    <title>Hackathon - Retos de Economía Circular</title>
-    <link>https://todothon.es/evento/hackathon-retos-de-economia-circular-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackathon-retos-de-economia-circular-2026</guid>
-    <description>12 dic 2026 · Ourense · GDG Ourense</description>
-  </item>
-  <item>
     <title>Hackday d&apos;IA Local</title>
     <link>https://todothon.es/evento/hackday-d-ia-local-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackday-d-ia-local-2026</guid>
@@ -113,6 +95,12 @@
     <link>https://todothon.es/evento/hackathon-salud-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackathon-salud-2026</guid>
     <description>15 dic 2026 · Madrid</description>
+  </item>
+  <item>
+    <title>ETSIIdIA 2027</title>
+    <link>https://todothon.es/evento/etsiidia-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/etsiidia-2027</guid>
+    <description>25 ene 2027 · Sevilla · IACUS (asociación de IA de estudiantes de la US)</description>
   </item>
   <item>
     <title>Global Game Jam 2027 (sedes en España)</title>
@@ -161,6 +149,18 @@
     <link>https://todothon.es/evento/global-game-jam-aragon-2027-sede-de-teruel</link>
     <guid isPermaLink="true">https://todothon.es/evento/global-game-jam-aragon-2027-sede-de-teruel</guid>
     <description>29–31 ene 2027 · Teruel · Universidad de Zaragoza, ARADEV y Crimson Birds Studio</description>
+  </item>
+  <item>
+    <title>GGJ27 SevillaJam</title>
+    <link>https://todothon.es/evento/ggj27-sevillajam-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/ggj27-sevillajam-2027</guid>
+    <description>29 ene 2027 · Sevilla · SevillaJam (Global Game Jam)</description>
+  </item>
+  <item>
+    <title>GG27 - HobbyPont</title>
+    <link>https://todothon.es/evento/gg27-hobbypont-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/gg27-hobbypont-2027</guid>
+    <description>29 ene 2027 · Pontevedra · HobbyPont (Global Game Jam)</description>
   </item>
   <item>
     <title>GG27 - Gandia Game Jam</title>
@@ -221,6 +221,12 @@
     <link>https://todothon.es/evento/hackathon-resolviendo-problemas-reales-de-empresas-sesion-4-de-marzo-d</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackathon-resolviendo-problemas-reales-de-empresas-sesion-4-de-marzo-d</guid>
     <description>4 mar 2027 · Móstoles · Universidad Rey Juan Carlos (Vivero de Empresas de Móstoles)</description>
+  </item>
+  <item>
+    <title>HSIL Hackathon 2027: Building High-Value Health Systems: Leveraging AI (Madrid)</title>
+    <link>https://todothon.es/evento/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai-m</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai-m</guid>
+    <description>16 abr 2027 · Madrid · Health Systems Innovation Lab (Harvard) y Universidad Complutense</description>
   </item>
   <item>
     <title>Hackathon: resolviendo problemas reales de empresas (sesión 22 de abril de 2027)</title>

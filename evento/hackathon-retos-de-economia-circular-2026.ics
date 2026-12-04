@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Hackathon - Retos de Economía Circular
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:gdg-137274@todothon.es
-DTSTAMP:20261203T051729Z
+UID:gdg-137403@todothon.es
+DTSTAMP:20261204T060904Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Hackathon - Retos de Economía Circular
-LOCATION:ESEI\, Campus de Ourense - Edificio Politécnico\, 32001\, Ourense
+LOCATION:Online
 DESCRIPTION:https://gdg.community.dev/events/details/google-gdg-ourense-pre
- sents-hackathon-retos-de-economia-circular/\n\nMás información: https://
- todothon.es/evento/hackathon-retos-de-economia-circular-2026
+ sents-hackathon-retos-de-economia-circular-1/\n\nMás información: https:
+ //todothon.es/evento/hackathon-retos-de-economia-circular-2026
 URL:https://gdg.community.dev/events/details/google-gdg-ourense-presents-ha
- ckathon-retos-de-economia-circular/
+ ckathon-retos-de-economia-circular-1/
 END:VEVENT
 END:VCALENDAR

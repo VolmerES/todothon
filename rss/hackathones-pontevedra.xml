@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Todothon · Hackathones en Pontevedra</title>
+  <link>https://todothon.es/</link>
+  <atom:link href="https://todothon.es/rss/hackathones-pontevedra.xml" rel="self" type="application/rss+xml" />
+  <description>Todothon · Hackathones en Pontevedra: hackathones, game jams y CTF, actualizado cada día.</description>
+  <language>es</language>
+  <item>
+    <title>GG27 - HobbyPont</title>
+    <link>https://todothon.es/evento/gg27-hobbypont-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/gg27-hobbypont-2027</guid>
+    <description>29 ene 2027 · Pontevedra · HobbyPont (Global Game Jam)</description>
+  </item>
+</channel>
+</rss>

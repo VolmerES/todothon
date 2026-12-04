@@ -169,12 +169,6 @@
     <description>1–7 dic 2026 · Online · Zyrelyx</description>
   </item>
   <item>
-    <title>AI BOOST: Inteligencia Artificial con impacto real en las empresas</title>
-    <link>https://todothon.es/evento/ai-boost-inteligencia-artificial-con-impacto-real-en-las-empresas-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/ai-boost-inteligencia-artificial-con-impacto-real-en-las-empresas-2026</guid>
-    <description>2–3 dic 2026 · Madrid · Comunidad de Madrid</description>
-  </item>
-  <item>
     <title>Zero-G Hacks</title>
     <link>https://todothon.es/evento/zero-g-hacks-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/zero-g-hacks-2026</guid>
@@ -197,6 +191,12 @@
     <link>https://todothon.es/evento/techarenax-vibe-coding-challenge-season-01-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/techarenax-vibe-coding-challenge-season-01-2026</guid>
     <description>6–9 dic 2026 · Online · TecharenaX</description>
+  </item>
+  <item>
+    <title>Hack4Service: AcessHack</title>
+    <link>https://todothon.es/evento/hack4service-acesshack-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hack4service-acesshack-2026</guid>
+    <description>7–18 dic 2026 · Online · Hack4Service</description>
   </item>
   <item>
     <title>HackTheFashion Global&apos;26</title>
@@ -241,7 +241,7 @@
     <description>19 dic 2026 – 18 ene 2027 · Online · Cosmo Hacks</description>
   </item>
   <item>
-    <title>THE FINAL EXPLOIT CTF 2026—QUALIFIERS</title>
+    <title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS</title>
     <link>https://todothon.es/evento/the-final-exploit-ctf-2026-qualifiers</link>
     <guid isPermaLink="true">https://todothon.es/evento/the-final-exploit-ctf-2026-qualifiers</guid>
     <description>29–31 dic 2026 · Online · OxV01D</description>
@@ -257,6 +257,12 @@
     <link>https://todothon.es/evento/machine-age-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/machine-age-2027</guid>
     <description>1 ene – 31 mar 2027 · Online · Paramam</description>
+  </item>
+  <item>
+    <title>FrostByte</title>
+    <link>https://todothon.es/evento/frostbyte-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/frostbyte-2027</guid>
+    <description>2–17 ene 2027 · Online · Vraelis</description>
   </item>
   <item>
     <title>GaianSpace Perihelion CTF 2027</title>

@@ -7,12 +7,6 @@
   <description>Todothon · Hackathones en Madrid: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>AI BOOST: Inteligencia Artificial con impacto real en las empresas</title>
-    <link>https://todothon.es/evento/ai-boost-inteligencia-artificial-con-impacto-real-en-las-empresas-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/ai-boost-inteligencia-artificial-con-impacto-real-en-las-empresas-2026</guid>
-    <description>2–3 dic 2026 · Madrid · Comunidad de Madrid</description>
-  </item>
-  <item>
     <title>Hackathon AWS x SEA</title>
     <link>https://todothon.es/evento/hackathon-aws-x-sea-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackathon-aws-x-sea-2026</guid>
@@ -65,6 +59,12 @@
     <link>https://todothon.es/evento/hackuc3m-27-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackuc3m-27-2027</guid>
     <description>19 feb 2027 · Madrid · AI Student Collective Madrid y UC3M</description>
+  </item>
+  <item>
+    <title>HSIL Hackathon 2027: Building High-Value Health Systems: Leveraging AI (Madrid)</title>
+    <link>https://todothon.es/evento/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai-m</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai-m</guid>
+    <description>16 abr 2027 · Madrid · Health Systems Innovation Lab (Harvard) y Universidad Complutense</description>
   </item>
   <item>
     <title>Tech Riders League | Hackathon Final</title>
