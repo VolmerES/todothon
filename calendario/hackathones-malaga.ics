@@ -5,4 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Todothon · Hackathones en Málaga
 X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:42-46357@todothon.es
+DTSTAMP:20261205T143210Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[🧳] Encuentro Comunidad Secur0 — Primer CTF Oficial
+LOCATION:42 Studio + C2\, malaga street\, 29000\, Malaga
+DESCRIPTION:http://www.42malaga.com\n\nMás información: https://todothon.
+ es/evento/encuentro-comunidad-secur0-primer-ctf-oficial-2026
+URL:http://www.42malaga.com
+END:VEVENT
 END:VCALENDAR

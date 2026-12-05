@@ -7,24 +7,6 @@
   <description>Todothon · CTF: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>TUCTF 2026</title>
-    <link>https://todothon.es/evento/tuctf-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/tuctf-2026</guid>
-    <description>4–6 dic 2026 · Online · ascii overflow</description>
-  </item>
-  <item>
-    <title>x3CTF 2026</title>
-    <link>https://todothon.es/evento/x3ctf-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/x3ctf-2026</guid>
-    <description>4–6 dic 2026 · Online · x3CTF</description>
-  </item>
-  <item>
-    <title>bi0sCTF 2026</title>
-    <link>https://todothon.es/evento/bi0sctf-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/bi0sctf-2026</guid>
-    <description>5–6 dic 2026 · Online · bi0s</description>
-  </item>
-  <item>
     <title>Human vs Machine 01</title>
     <link>https://todothon.es/evento/human-vs-machine-01-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/human-vs-machine-01-2026</guid>
@@ -41,6 +23,12 @@
     <link>https://todothon.es/evento/nitectf-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/nitectf-2026</guid>
     <description>11–13 dic 2026 · Online · Cryptonite</description>
+  </item>
+  <item>
+    <title>[🧳] Encuentro Comunidad Secur0 — Primer CTF Oficial</title>
+    <link>https://todothon.es/evento/encuentro-comunidad-secur0-primer-ctf-oficial-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/encuentro-comunidad-secur0-primer-ctf-oficial-2026</guid>
+    <description>15 dic 2026 · Malaga · 42 Malaga</description>
   </item>
   <item>
     <title>BSides Algiers 2026</title>
@@ -89,6 +77,12 @@
     <link>https://todothon.es/evento/uoftctf-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/uoftctf-2027</guid>
     <description>9–11 ene 2027 · Online · UofTCTF</description>
+  </item>
+  <item>
+    <title>Rawstrix CTF 2027</title>
+    <link>https://todothon.es/evento/rawstrix-ctf-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/rawstrix-ctf-2027</guid>
+    <description>26–27 ene 2027 · Online · Rawstrix CTF</description>
   </item>
   <item>
     <title>HackOn 2027</title>

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI for Human Impact
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-31827@todothon.es
+DTSTAMP:20261205T143210Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270214
+SUMMARY:AI for Human Impact
+LOCATION:Online
+DESCRIPTION:https://aiforhumanimpact.devpost.com/\n\nMás información: htt
+ ps://todothon.es/evento/ai-for-human-impact-2027
+URL:https://aiforhumanimpact.devpost.com/
+END:VEVENT
+END:VCALENDAR

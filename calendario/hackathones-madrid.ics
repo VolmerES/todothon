@@ -6,22 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Todothon · Hackathones en Madrid
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:meetup-317598343@todothon.es
-DTSTAMP:20261204T060904Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Hackathon AWS x SEA
-LOCATION:Universidad Carlos III de Madrid-Puerta de Toledo Campus\, Ronda d
- e Toledo\, 1\, Centro\, 28005 Madrid\, Spain\, Madrid
-DESCRIPTION:https://www.meetup.com/aws-sbg-at-charles-iii-univ-of-madrid-co
- lmenarejo-campus/events/317598343/\n\nMás información: https://todothon.
- es/evento/hackathon-aws-x-sea-2026
-URL:https://www.meetup.com/aws-sbg-at-charles-iii-univ-of-madrid-colmenarej
- o-campus/events/317598343/
-END:VEVENT
-BEGIN:VEVENT
 UID:42-46293@todothon.es
-DTSTAMP:20261204T060904Z
+DTSTAMP:20261205T143210Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF
@@ -33,7 +19,7 @@ URL:http://www.42madrid.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:eventbrite-2005653694190@todothon.es
-DTSTAMP:20261204T060904Z
+DTSTAMP:20261205T143210Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Exposición de videojuegos | VIII Game Jam Madrid Crea
@@ -47,7 +33,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-12-11-claude-community-nova-hackathon-reinventing-networki
  ng@todothon.es
-DTSTAMP:20261204T060904Z
+DTSTAMP:20261205T143210Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Claude Community × Nova Hackathon — Reinventing Networking
@@ -59,7 +45,7 @@ URL:https://luma.com/claude-xmxw
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-11-03-hackathon-renfe-digital@todothon.es
-DTSTAMP:20261204T060904Z
+DTSTAMP:20261205T143210Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Hackathon Renfe Digital
@@ -70,7 +56,7 @@ URL:https://data.renfe.com/hackathon/
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-hackathon-salud-2026-2026-12-15@todothon.es
-DTSTAMP:20261204T060904Z
+DTSTAMP:20261205T143210Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Hackathon Salud 2026
@@ -81,7 +67,7 @@ URL:https://hackathonsalud.com/final-del-hackathon-salud-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-universidad-francisco-de-vitoria@todothon.es
-DTSTAMP:20261204T060904Z
+DTSTAMP:20261205T143210Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Universidad Francisco de Vitoria
@@ -94,7 +80,7 @@ URL:https://forms.cloud.microsoft/e/s2VspApNTX
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-19-hackon-2027@todothon.es
-DTSTAMP:20261204T060904Z
+DTSTAMP:20261205T143210Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:HackOn 2027
@@ -106,7 +92,7 @@ URL:https://hackon.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-19-hackuc3m-27@todothon.es
-DTSTAMP:20261204T060904Z
+DTSTAMP:20261205T143210Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:HackUC3M'27
@@ -119,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-04-16-hsil-hackathon-2027-building-high-value-health-syste
  ms-madrid@todothon.es
-DTSTAMP:20261204T060904Z
+DTSTAMP:20261205T143210Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:HSIL Hackathon 2027: Building High-Value Health Systems: Leveraging
@@ -133,7 +119,7 @@ URL:https://airtable.com/appNA0PjzuuL7gcjs/pagyDjANA7F1fJYcV/form
 END:VEVENT
 BEGIN:VEVENT
 UID:luma-evt-lqBgUD9WX1tg5aW@todothon.es
-DTSTAMP:20261204T060904Z
+DTSTAMP:20261205T143210Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Tech Riders League | Hackathon Final

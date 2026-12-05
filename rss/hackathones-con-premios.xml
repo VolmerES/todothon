@@ -7,12 +7,6 @@
   <description>Todothon · Hackathones con premios: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>LaunchPad Hacks (580k In Prizes!)</title>
-    <link>https://todothon.es/evento/launchpad-hacks-580k-in-prizes-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/launchpad-hacks-580k-in-prizes-2026</guid>
-    <description>16 oct – 4 dic 2026 · Online · Hack4TodayOrg</description>
-  </item>
-  <item>
     <title>SafeSpace Hacks - Judges Needed</title>
     <link>https://todothon.es/evento/safespace-hacks-judges-needed-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/safespace-hacks-judges-needed-2026</guid>
@@ -41,12 +35,6 @@
     <link>https://todothon.es/evento/codegeist-2026-build-with-context-ship-with-confidence</link>
     <guid isPermaLink="true">https://todothon.es/evento/codegeist-2026-build-with-context-ship-with-confidence</guid>
     <description>27 oct – 22 dic 2026 · Online · Atlassian</description>
-  </item>
-  <item>
-    <title>Kiroween 2026</title>
-    <link>https://todothon.es/evento/kiroween-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/kiroween-2026</guid>
-    <description>30 oct – 4 dic 2026 · Online · Kiro</description>
   </item>
   <item>
     <title>GenHacks</title>
@@ -241,6 +229,12 @@
     <description>19 dic 2026 – 18 ene 2027 · Online · Cosmo Hacks</description>
   </item>
   <item>
+    <title>ForgeHacks December 2026</title>
+    <link>https://todothon.es/evento/forgehacks-december-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/forgehacks-december-2026</guid>
+    <description>20–27 dic 2026 · Online · ForgeHacks</description>
+  </item>
+  <item>
     <title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS</title>
     <link>https://todothon.es/evento/the-final-exploit-ctf-2026-qualifiers</link>
     <guid isPermaLink="true">https://todothon.es/evento/the-final-exploit-ctf-2026-qualifiers</guid>
@@ -301,10 +295,10 @@
     <description>5–12 feb 2027 · Online · BurHacks</description>
   </item>
   <item>
-    <title>AI for Human Impact: A Global BASIS Hackathon</title>
-    <link>https://todothon.es/evento/ai-for-human-impact-a-global-basis-hackathon-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/ai-for-human-impact-a-global-basis-hackathon-2027</guid>
-    <description>6–13 feb 2027 · Online · BASIS Independent Silicon Valley</description>
+    <title>AI for Human Impact</title>
+    <link>https://todothon.es/evento/ai-for-human-impact-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/ai-for-human-impact-2027</guid>
+    <description>6–13 feb 2027 · Online · AI for Human Impact</description>
   </item>
   <item>
     <title>barcelonahackathon</title>

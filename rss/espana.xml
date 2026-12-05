@@ -13,18 +13,6 @@
     <description>25 nov 2026 – 3 feb 2027 · A Coruña · Facultad de Informática de la Universidade da Coruña (UDC)</description>
   </item>
   <item>
-    <title>Hackathon AWS x SEA</title>
-    <link>https://todothon.es/evento/hackathon-aws-x-sea-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackathon-aws-x-sea-2026</guid>
-    <description>4 dic 2026 · Madrid · AWS SBG at Charles III Univ of Madrid - Colmenarejo Campus</description>
-  </item>
-  <item>
-    <title>AI Builders Hacksprint Barcelona</title>
-    <link>https://todothon.es/evento/ai-builders-hacksprint-barcelona-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/ai-builders-hacksprint-barcelona-2026</guid>
-    <description>4 dic 2026 · Barcelona · Joshua Vasilda y Narci Joy</description>
-  </item>
-  <item>
     <title>[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF</title>
     <link>https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2</link>
     <guid isPermaLink="true">https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2</guid>
@@ -89,6 +77,12 @@
     <link>https://todothon.es/evento/hack-your-gift-hacknight-powered-by-lovable-and-hanse-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hack-your-gift-hacknight-powered-by-lovable-and-hanse-2026</guid>
     <description>14 dic 2026 · Barcelona · HackBarna</description>
+  </item>
+  <item>
+    <title>[🧳] Encuentro Comunidad Secur0 — Primer CTF Oficial</title>
+    <link>https://todothon.es/evento/encuentro-comunidad-secur0-primer-ctf-oficial-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/encuentro-comunidad-secur0-primer-ctf-oficial-2026</guid>
+    <description>15 dic 2026 · Malaga · 42 Malaga</description>
   </item>
   <item>
     <title>Hackathon Salud 2026</title>

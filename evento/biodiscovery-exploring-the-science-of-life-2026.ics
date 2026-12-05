@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BioDiscovery: Exploring the Science of Life
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32334@todothon.es
+DTSTAMP:20261205T143210Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261227
+SUMMARY:BioDiscovery: Exploring the Science of Life
+LOCATION:Online
+DESCRIPTION:https://biodiscovery.devpost.com/\n\nMás información: https:/
+ /todothon.es/evento/biodiscovery-exploring-the-science-of-life-2026
+URL:https://biodiscovery.devpost.com/
+END:VEVENT
+END:VCALENDAR
