@@ -7,7 +7,7 @@ X-WR-CALNAME:Todothon · Hackathones en Barcelona
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:devevents-barcelona-hackathon-2026-2026-12-11@todothon.es
-DTSTAMP:20261205T143210Z
+DTSTAMP:20261206T143342Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Barcelona Hackathon 2026
@@ -19,7 +19,7 @@ URL:https://dev.events/conferences/barcelona-hackathon-2026-8m03sfmf
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-12-11-aina-hack-2026-2a-edicio@todothon.es
-DTSTAMP:20261205T143210Z
+DTSTAMP:20261206T143342Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261213
 SUMMARY:Aina Hack 2026 | 2a edició
@@ -32,7 +32,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-12-11-agent-attribution-research-sprint-barcelona@todothon
  .es
-DTSTAMP:20261205T143210Z
+DTSTAMP:20261206T143342Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Agent Attribution Research Sprint — Barcelona
@@ -45,7 +45,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-12-14-hack-your-gift-hacknight-powered-by-lovable-and-hans
  e@todothon.es
-DTSTAMP:20261205T143210Z
+DTSTAMP:20261206T143342Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Hack Your Gift HackNight powered by Lovable and Hanse
@@ -55,8 +55,19 @@ DESCRIPTION:https://luma.com/yhqk9e81\n\nMás información: https://todotho
 URL:https://luma.com/yhqk9e81
 END:VEVENT
 BEGIN:VEVENT
+UID:saraoia-2027-01-29-ggj27-neapolis-emaid@todothon.es
+DTSTAMP:20261206T143342Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:GGJ27 Neàpolis-EMAiD
+LOCATION:Neàpolis\, Neàpolis\, Rambla de l'Exposició 59\, Barcelona
+DESCRIPTION:https://globalgamejam.org/jam-sites/2027/ggj27-neapolis-emaid\n
+ \nMás información: https://todothon.es/evento/ggj27-neapolis-emaid-2027
+URL:https://globalgamejam.org/jam-sites/2027/ggj27-neapolis-emaid
+END:VEVENT
+BEGIN:VEVENT
 UID:saraoia-2027-02-12-barcelonahackathon@todothon.es
-DTSTAMP:20261205T143210Z
+DTSTAMP:20261206T143342Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:barcelonahackathon
@@ -68,7 +79,7 @@ URL:https://www.barcelonahackathon.com/es/
 END:VEVENT
 BEGIN:VEVENT
 UID:hackathonhub-barcelona-hackathon-barcelona-2027@todothon.es
-DTSTAMP:20261205T143210Z
+DTSTAMP:20261206T143342Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:Barcelona Hackathon
@@ -79,7 +90,7 @@ URL:https://www.barcelonahackathon.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-talent-arena-ctf-2027-2027-03-01@todothon.es
-DTSTAMP:20261205T143210Z
+DTSTAMP:20261206T143342Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 SUMMARY:Talent Arena CTF 2027

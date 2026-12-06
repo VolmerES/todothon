@@ -3,17 +3,18 @@ VERSION:2.0
 PRODID:-//Todothon//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:CodeTheCure Winter Hackathon
+X-WR-CALNAME:CodeTheCure Winter Hackathon: Advancing the Future of Oncology
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:devpost-32062@todothon.es
-DTSTAMP:20261205T143210Z
+DTSTAMP:20261206T143342Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270107
-SUMMARY:CodeTheCure Winter Hackathon
+SUMMARY:CodeTheCure Winter Hackathon: Advancing the Future of Oncology
 LOCATION:Online
 DESCRIPTION:https://codethecure-winter-hackathon.devpost.com/\n\nMás infor
- mación: https://todothon.es/evento/codethecure-winter-hackathon-2026
+ mación: https://todothon.es/evento/codethecure-winter-hackathon-advancing
+ -the-future-of-oncology-2026
 URL:https://codethecure-winter-hackathon.devpost.com/
 END:VEVENT
 END:VCALENDAR

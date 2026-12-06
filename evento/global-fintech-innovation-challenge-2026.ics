@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Global FinTech Innovation Challenge 2026
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32284@todothon.es
+DTSTAMP:20261206T143342Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261228
+SUMMARY:Global FinTech Innovation Challenge 2026
+LOCATION:Online
+DESCRIPTION:https://global-fintech-2026.devpost.com/\n\nMás información: 
+ https://todothon.es/evento/global-fintech-innovation-challenge-2026
+URL:https://global-fintech-2026.devpost.com/
+END:VEVENT
+END:VCALENDAR

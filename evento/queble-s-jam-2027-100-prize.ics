@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Queble's Jam - 2027 ($100 prize)
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-quebles-jam-2027@todothon.es
+DTSTAMP:20261206T143342Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270118
+SUMMARY:Queble's Jam - 2027 ($100 prize)
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/quebles-jam-2027\n\nMás información: http
+ s://todothon.es/evento/queble-s-jam-2027-100-prize
+URL:https://itch.io/jam/quebles-jam-2027
+END:VEVENT
+END:VCALENDAR

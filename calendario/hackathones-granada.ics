@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Todothon · Hackathones en Granada
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-01-29-gg27-granada-jam@todothon.es
+DTSTAMP:20261206T143342Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:GG27 - Granada Jam
+LOCATION:IES Politécnico Hermenegildo Lanz\, IES Politécnico Hermenegildo
+  Lanz\, C. Albondón 12\, Granada
+DESCRIPTION:https://globalgamejam.org/jam-sites/2027/gg27-granada-jam\n\nM
+ ás información: https://todothon.es/evento/gg27-granada-jam-2027
+URL:https://globalgamejam.org/jam-sites/2027/gg27-granada-jam
+END:VEVENT
+END:VCALENDAR

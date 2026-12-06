@@ -7,9 +7,9 @@ X-WR-CALNAME:Zyrelyx Global AI Hackathon
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:devpost-32231@todothon.es
-DTSTAMP:20261205T143210Z
+DTSTAMP:20261206T143342Z
 DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270101
 SUMMARY:Zyrelyx Global AI Hackathon
 LOCATION:Online
 DESCRIPTION:https://zyrelyx-global-ai-hackathon.devpost.com/\n\nMás inform

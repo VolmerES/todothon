@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Minimalist Hack
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32326@todothon.es
+DTSTAMP:20261206T143342Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261208
+SUMMARY:Minimalist Hack
+LOCATION:Online
+DESCRIPTION:https://minimum-hack.devpost.com/\n\nMás información: https:/
+ /todothon.es/evento/minimalist-hack-2026
+URL:https://minimum-hack.devpost.com/
+END:VEVENT
+END:VCALENDAR

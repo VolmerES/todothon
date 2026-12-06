@@ -169,16 +169,16 @@
     <description>4–7 dic 2026 · Online · Zero-G CAD</description>
   </item>
   <item>
+    <title>BUILD 4 ALL</title>
+    <link>https://todothon.es/evento/build-4-all-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/build-4-all-2026</guid>
+    <description>5–12 dic 2026 · Online · CS4ALL</description>
+  </item>
+  <item>
     <title>AI for Humanity</title>
     <link>https://todothon.es/evento/ai-for-humanity-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-for-humanity-2026</guid>
     <description>5–27 dic 2026 · Online · GlobalInnovationLeague</description>
-  </item>
-  <item>
-    <title>Westlake_Chaparrals_Hack</title>
-    <link>https://todothon.es/evento/westlake-chaparrals-hack-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/westlake-chaparrals-hack-2026</guid>
-    <description>5–12 dic 2026 · Online · Westlake High School</description>
   </item>
   <item>
     <title>GenomeX: Decoding the Blueprint of Life</title>
@@ -193,10 +193,22 @@
     <description>5–26 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
-    <title>BUILD 4 ALL</title>
-    <link>https://todothon.es/evento/build-4-all-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/build-4-all-2026</guid>
-    <description>5–12 dic 2026 · Online · CS4ALL</description>
+    <title>Hack Cats 2026</title>
+    <link>https://todothon.es/evento/hack-cats-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hack-cats-2026</guid>
+    <description>5–6 dic 2026 · Online · ACM</description>
+  </item>
+  <item>
+    <title>Minimalist Hack</title>
+    <link>https://todothon.es/evento/minimalist-hack-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/minimalist-hack-2026</guid>
+    <description>5–7 dic 2026 · Online · GlushkovCompany</description>
+  </item>
+  <item>
+    <title>Westlake_Chaparrals_Hack</title>
+    <link>https://todothon.es/evento/westlake-chaparrals-hack-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/westlake-chaparrals-hack-2026</guid>
+    <description>5–12 dic 2026 · Online · Westlake High School</description>
   </item>
   <item>
     <title>Hackstead: Winterfest</title>
@@ -235,6 +247,12 @@
     <description>10–17 dic 2026 · Online · Arioron</description>
   </item>
   <item>
+    <title>Meltdown Hacks</title>
+    <link>https://todothon.es/evento/meltdown-hacks-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/meltdown-hacks-2026</guid>
+    <description>10–16 dic 2026 · Online · Markham Hackers</description>
+  </item>
+  <item>
     <title>bitsxlaMarató 2026</title>
     <link>https://todothon.es/evento/bitsxlamarato-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/bitsxlamarato-2026</guid>
@@ -265,10 +283,22 @@
     <description>19 dic 2026 – 18 ene 2027 · Online · Cosmo Hacks</description>
   </item>
   <item>
+    <title>CodeTheCure Winter Hackathon: Advancing the Future of Oncology</title>
+    <link>https://todothon.es/evento/codethecure-winter-hackathon-advancing-the-future-of-oncology-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/codethecure-winter-hackathon-advancing-the-future-of-oncology-2026</guid>
+    <description>19 dic 2026 – 6 ene 2027 · Online · CodeTheCure</description>
+  </item>
+  <item>
     <title>ForgeHacks December 2026</title>
     <link>https://todothon.es/evento/forgehacks-december-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/forgehacks-december-2026</guid>
     <description>20–27 dic 2026 · Online · ForgeHacks</description>
+  </item>
+  <item>
+    <title>Global FinTech Innovation Challenge 2026</title>
+    <link>https://todothon.es/evento/global-fintech-innovation-challenge-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/global-fintech-innovation-challenge-2026</guid>
+    <description>20–27 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
     <title>JanHacks™ 2027</title>
@@ -287,6 +317,12 @@
     <link>https://todothon.es/evento/steel-city-codes-healthcare-hackathon-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/steel-city-codes-healthcare-hackathon-2027</guid>
     <description>1–15 ene 2027 · Online · Steel City Codes</description>
+  </item>
+  <item>
+    <title>FrostByte</title>
+    <link>https://todothon.es/evento/frostbyte-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/frostbyte-2027</guid>
+    <description>2–17 ene 2027 · Online · FrostByte</description>
   </item>
   <item>
     <title>SunnyHacks Jan 2027</title>

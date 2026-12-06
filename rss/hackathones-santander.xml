@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Todothon · Hackathones en Santander</title>
+  <link>https://todothon.es/</link>
+  <atom:link href="https://todothon.es/rss/hackathones-santander.xml" rel="self" type="application/rss+xml" />
+  <description>Todothon · Hackathones en Santander: hackathones, game jams y CTF, actualizado cada día.</description>
+  <language>es</language>
+  <item>
+    <title>GGJ27 - GameDev Cantabria Jam</title>
+    <link>https://todothon.es/evento/ggj27-gamedev-cantabria-jam-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/ggj27-gamedev-cantabria-jam-2027</guid>
+    <description>29–31 ene 2027 · Santander · GameDev Cantabria</description>
+  </item>
+</channel>
+</rss>

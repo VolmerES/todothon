@@ -7,12 +7,6 @@
   <description>Todothon · Game jams: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>The MFG Gambler&apos;s Jam</title>
-    <link>https://todothon.es/evento/the-mfg-gambler-s-jam-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/the-mfg-gambler-s-jam-2026</guid>
-    <description>5–12 dic 2026 · Online · augie , RetroCrow , Hack Club</description>
-  </item>
-  <item>
     <title>Exposición de videojuegos | VIII Game Jam Madrid Crea</title>
     <link>https://todothon.es/evento/exposicion-de-videojuegos-viii-game-jam-madrid-crea-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/exposicion-de-videojuegos-viii-game-jam-madrid-crea-2026</guid>
@@ -43,6 +37,12 @@
     <description>9–23 ene 2027 · Online · Macrow</description>
   </item>
   <item>
+    <title>Queble&apos;s Jam - 2027 ($100 prize)</title>
+    <link>https://todothon.es/evento/queble-s-jam-2027-100-prize</link>
+    <guid isPermaLink="true">https://todothon.es/evento/queble-s-jam-2027-100-prize</guid>
+    <description>9–17 ene 2027 · Online · Queble</description>
+  </item>
+  <item>
     <title>Global Game Jam 2027 (sedes en España)</title>
     <link>https://todothon.es/evento/global-game-jam-2027-sedes-en-espana</link>
     <guid isPermaLink="true">https://todothon.es/evento/global-game-jam-2027-sedes-en-espana</guid>
@@ -55,6 +55,12 @@
     <description>29–31 ene 2027 · San Vicente del Raspeig · Multitec UA</description>
   </item>
   <item>
+    <title>GGJ27 Neàpolis-EMAiD</title>
+    <link>https://todothon.es/evento/ggj27-neapolis-emaid-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/ggj27-neapolis-emaid-2027</guid>
+    <description>29–31 ene 2027 · Barcelona · Neàpolis y EMAiD</description>
+  </item>
+  <item>
     <title>GGJ27 Machanguito Jam 2027 Tenerife</title>
     <link>https://todothon.es/evento/ggj27-machanguito-jam-2027-tenerife</link>
     <guid isPermaLink="true">https://todothon.es/evento/ggj27-machanguito-jam-2027-tenerife</guid>
@@ -65,6 +71,12 @@
     <link>https://todothon.es/evento/ggj27-jaenjam-3-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/ggj27-jaenjam-3-2027</guid>
     <description>29–31 ene 2027 · Jaén · JaénJam</description>
+  </item>
+  <item>
+    <title>GG27 - Granada Jam</title>
+    <link>https://todothon.es/evento/gg27-granada-jam-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/gg27-granada-jam-2027</guid>
+    <description>29–31 ene 2027 · Granada · Granada Jam</description>
   </item>
   <item>
     <title>GGJ27 Universidad Francisco de Vitoria</title>
@@ -107,6 +119,12 @@
     <link>https://todothon.es/evento/gg27-gandia-game-jam-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/gg27-gandia-game-jam-2027</guid>
     <description>29–31 ene 2027 · Valencia · Gandia Game Jam (UPV)</description>
+  </item>
+  <item>
+    <title>GGJ27 - GameDev Cantabria Jam</title>
+    <link>https://todothon.es/evento/ggj27-gamedev-cantabria-jam-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/ggj27-gamedev-cantabria-jam-2027</guid>
+    <description>29–31 ene 2027 · Santander · GameDev Cantabria</description>
   </item>
   <item>
     <title>Brackeys Game Jam 2027.1</title>
