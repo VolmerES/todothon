@@ -112,5 +112,12 @@
  "Edificio Vera, Edificio Vera, C. Juan Sebastián Elcano, Ramal 2, Sevilla": null,
  "Centro Sur, Centro Sur, Rúa Josefa Vázquez Juncal, Pontevedra": null,
  "Universidad Complutense de Madrid (sede por concretar), Universidad Complutense de Madrid (sede por concretar), Madrid": null,
- "42 Studio + C2, malaga street, 29000, Malaga": null
+ "42 Studio + C2, malaga street, 29000, Malaga": null,
+ "Neàpolis, Neàpolis, Rambla de l'Exposició 59, Barcelona": {
+  "lat": 41.223215,
+  "lon": 1.7335,
+  "nombre": "Alemany Real Estate, 59, Rambla de l'Exposició, Barri de Mar, Vilanova i la Geltrú, Garraf, Barcelona, Catalunya, 08800, España"
+ },
+ "IES Politécnico Hermenegildo Lanz, IES Politécnico Hermenegildo Lanz, C. Albondón 12, Granada": null,
+ "Espacio Joven Santander, Espacio Joven Santander, Calle Cuesta del Hospital 10, Santander": null
 }
