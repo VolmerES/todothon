@@ -80,5 +80,26 @@
   "descripcion": "La digitalización abre nuevas oportunidades para empresas, pymes y startups, pero también aumenta su exposición a riesgos como el phishing, el fraude, el robo de credenciales, la suplantación de identidad o la pérdida de información. Muchas organizaciones no disponen de recursos especializados para prevenir estas amenazas o responder eficazmente ante ellas.",
   "fuente": "Todothon",
   "urlFuente": "https://www.comunidad.madrid/actividades/2026/cyberguard-innovacion-proteccion-digital-empresas"
+ },
+ {
+  "id": "todothon-642dbb6c34d9",
+  "nombre": "Speed Demon II: Golden Gate Grand Prix",
+  "tipo": "hackathon",
+  "inicio": "2027-01-29",
+  "fin": "2027-02-01",
+  "plazo": "2027-01-30",
+  "modalidad": "online",
+  "ciudad": null,
+  "direccion": null,
+  "pais": null,
+  "url": "https://speeddemon.dev/2027/?utm_source=todothon",
+  "imagen": "https://speeddemon.dev/2027/img/r-start-1920.jpg",
+  "premio": "2.000 $ en efectivo + 9.000 $ en premios de partners",
+  "gratis": true,
+  "requisitos": [
+   "Abierto a todos: equipos de 1 a 4 con sus agentes de código, 26 lenguajes"
+  ],
+  "fuente": "Todothon",
+  "urlFuente": "https://speeddemon.dev/2027/?utm_source=todothon"
  }
 ]
