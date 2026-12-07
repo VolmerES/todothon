@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Codeathon '27
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32309@todothon.es
+DTSTAMP:20261207T161630Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20270107
+SUMMARY:Codeathon '27
+LOCATION:Online
+DESCRIPTION:https://codeathon-27.devpost.com/\n\nMás información: https:/
+ /todothon.es/evento/codeathon-27-2026
+URL:https://codeathon-27.devpost.com/
+END:VEVENT
+END:VCALENDAR

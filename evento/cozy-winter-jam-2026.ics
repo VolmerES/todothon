@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cozy Winter Jam 2026 ⛄
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-cozy-winter-jam-2026@todothon.es
+DTSTAMP:20261207T161630Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261221
+SUMMARY:Cozy Winter Jam 2026 ⛄
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/cozy-winter-jam-2026\n\nMás información: 
+ https://todothon.es/evento/cozy-winter-jam-2026
+URL:https://itch.io/jam/cozy-winter-jam-2026
+END:VEVENT
+END:VCALENDAR

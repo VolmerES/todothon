@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI Sprouts Winter Hackathon
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32272@todothon.es
+DTSTAMP:20261207T161630Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:AI Sprouts Winter Hackathon
+LOCATION:Online
+DESCRIPTION:https://ai-sprouts-winter-hackathon.devpost.com/\n\nMás inform
+ ación: https://todothon.es/evento/ai-sprouts-winter-hackathon-2026
+URL:https://ai-sprouts-winter-hackathon.devpost.com/
+END:VEVENT
+END:VCALENDAR

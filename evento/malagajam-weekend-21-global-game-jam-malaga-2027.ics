@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MálagaJam Weekend 21 (Global Game Jam Málaga)
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:ia-malagajam-weekend-21-global-game-jam-malaga-2027-01-29@todothon.es
+DTSTAMP:20261207T161630Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:MálagaJam Weekend 21 (Global Game Jam Málaga)
+LOCATION:Polo Nacional de Contenidos Digitales\, Av. de Sor Teresa Prat\, 1
+ 5\, Málaga
+DESCRIPTION:https://malagajam.com/\n\nMás información: https://todothon.e
+ s/evento/malagajam-weekend-21-global-game-jam-malaga-2027
+URL:https://malagajam.com/
+END:VEVENT
+END:VCALENDAR

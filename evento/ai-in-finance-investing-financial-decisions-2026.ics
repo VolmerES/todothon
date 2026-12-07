@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI in Finance: Investing & Financial Decisions
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32343@todothon.es
+DTSTAMP:20261207T161630Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20270111
+SUMMARY:AI in Finance: Investing & Financial Decisions
+LOCATION:Online
+DESCRIPTION:https://ai-in-finance-investing.devpost.com/\n\nMás informaci
+ ón: https://todothon.es/evento/ai-in-finance-investing-financial-decision
+ s-2026
+URL:https://ai-in-finance-investing.devpost.com/
+END:VEVENT
+END:VCALENDAR

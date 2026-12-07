@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tech for Pets: webs for animal shelters
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-02-06-tech-for-pets-webs-for-animal-shelters@todothon.es
+DTSTAMP:20261207T161630Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Tech for Pets: webs for animal shelters
+LOCATION:Le Wagon Barcelona\, Le Wagon Barcelona\, Carrer de la Diputació\
+ , 409\, Barcelona
+DESCRIPTION:https://luma.com/9gpg3yth\n\nMás información: https://todotho
+ n.es/evento/tech-for-pets-webs-for-animal-shelters-2027
+URL:https://luma.com/9gpg3yth
+END:VEVENT
+END:VCALENDAR

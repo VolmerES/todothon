@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NullOrigin CTF Qualifier 2027: Space Edition 
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:ctftime-3528@todothon.es
+DTSTAMP:20261207T161630Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:NullOrigin CTF Qualifier 2027: Space Edition 
+LOCATION:Online
+DESCRIPTION:https://cyberhx.com/events/beyond-the-earth\n\nMás informació
+ n: https://todothon.es/evento/nullorigin-ctf-qualifier-2027-space-edition
+URL:https://cyberhx.com/events/beyond-the-earth
+END:VEVENT
+END:VCALENDAR
