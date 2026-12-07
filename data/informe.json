@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-07T16:12:39.021Z",
+ "fecha": "2026-12-07T17:12:10.614Z",
  "fuentes": {
   "42": 5,
   "devpost": 94,
   "mlh": 0,
   "ctftime": 16,
-  "itch": 10,
+  "itch": 0,
   "eventbrite": 2,
   "devevents": 1,
   "GDG": 1,
@@ -16,7 +16,10 @@
   "manuales": 3,
   "Búsqueda IA": 12
  },
- "avisos": [],
+ "avisos": [
+  "itch ha fallado: https://itch.io/jams/upcoming?page=4 → HTTP 429",
+  "itch ha pasado de 10 eventos a 0"
+ ],
  "total": 165,
  "espana": 43
 }
