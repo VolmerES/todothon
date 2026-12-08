@@ -1,5 +1,32 @@
 [
  {
+  "id": "42-46293",
+  "nombre": "[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF",
+  "tipo": "ctf",
+  "inicio": "2026-12-07",
+  "fin": "2026-12-07",
+  "plazo": null,
+  "modalidad": "presencial",
+  "ciudad": "Madrid",
+  "direccion": "Cluster 3, Distrito Telefónica - Edificio Norte 3, Ronda de la Comunicación, s/n, 28050, Madrid",
+  "pais": "ES",
+  "lat": null,
+  "lon": null,
+  "url": "http://www.42madrid.com/",
+  "imagen": null,
+  "organizador": "42 Madrid",
+  "temas": [],
+  "premio": null,
+  "gratis": null,
+  "requisitos": [
+   "Pensado para estudiantes de 42: mira en la web del campus si está abierto a más gente"
+  ],
+  "descripcion": "Continuando con nuestro **curso de aprendizaje de cero a PRO**. Tenemos tareas ofensivas de ciberseguridad esperando para ser resueltas. Esta es tu oportunidad de convertirte en un verdadero hacker . Y recuerda... ojos que no ven, hacker que... ¡encuentra el hueco! Happy hunting!",
+  "fuente": "42",
+  "urlFuente": "https://profile.intra.42.fr/events/46293",
+  "slug": "netrunners-practica-semanal-de-hacking-ctf-2026-2"
+ },
+ {
   "id": "meetup-317598343",
   "nombre": "Hackathon AWS x SEA",
   "tipo": "hackathon",
