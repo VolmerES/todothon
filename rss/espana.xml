@@ -13,12 +13,6 @@
     <description>25 nov 2026 – 3 feb 2027 · A Coruña · Facultad de Informática de la Universidade da Coruña (UDC)</description>
   </item>
   <item>
-    <title>[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF</title>
-    <link>https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2</link>
-    <guid isPermaLink="true">https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2</guid>
-    <description>7 dic 2026 · Madrid · 42 Madrid</description>
-  </item>
-  <item>
     <title>Exposición de videojuegos | VIII Game Jam Madrid Crea</title>
     <link>https://todothon.es/evento/exposicion-de-videojuegos-viii-game-jam-madrid-crea-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/exposicion-de-videojuegos-viii-game-jam-madrid-crea-2026</guid>
@@ -59,6 +53,12 @@
     <link>https://todothon.es/evento/hackday-d-ia-local-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackday-d-ia-local-2026</guid>
     <description>12 dic 2026 · Vilablareix · GeeksCAT</description>
+  </item>
+  <item>
+    <title>[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF</title>
+    <link>https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2-2</link>
+    <guid isPermaLink="true">https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2-2</guid>
+    <description>14 dic 2026 · Madrid · 42 Madrid</description>
   </item>
   <item>
     <title>Hackathon Renfe Digital</title>

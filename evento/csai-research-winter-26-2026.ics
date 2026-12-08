@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CSAI RESEARCH | WINTER 26
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32350@todothon.es
+DTSTAMP:20261208T165538Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270101
+SUMMARY:CSAI RESEARCH | WINTER 26
+LOCATION:Online
+DESCRIPTION:https://csai-research-winter-26.devpost.com/\n\nMás informaci
+ ón: https://todothon.es/evento/csai-research-winter-26-2026
+URL:https://csai-research-winter-26.devpost.com/
+END:VEVENT
+END:VCALENDAR

@@ -7,12 +7,6 @@
   <description>Todothon · Hackathones en Madrid: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF</title>
-    <link>https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2</link>
-    <guid isPermaLink="true">https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2</guid>
-    <description>7 dic 2026 · Madrid · 42 Madrid</description>
-  </item>
-  <item>
     <title>Exposición de videojuegos | VIII Game Jam Madrid Crea</title>
     <link>https://todothon.es/evento/exposicion-de-videojuegos-viii-game-jam-madrid-crea-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/exposicion-de-videojuegos-viii-game-jam-madrid-crea-2026</guid>
@@ -23,6 +17,12 @@
     <link>https://todothon.es/evento/claude-community-nova-hackathon-reinventing-networking-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/claude-community-nova-hackathon-reinventing-networking-2026</guid>
     <description>11–13 dic 2026 · Madrid · Claude Community Events y Nova</description>
+  </item>
+  <item>
+    <title>[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF</title>
+    <link>https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2-2</link>
+    <guid isPermaLink="true">https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2-2</guid>
+    <description>14 dic 2026 · Madrid · 42 Madrid</description>
   </item>
   <item>
     <title>Hackathon Renfe Digital</title>
