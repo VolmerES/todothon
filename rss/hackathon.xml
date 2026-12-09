@@ -157,12 +157,6 @@
     <description>11 nov 2026 – 11 ene 2027 · Online · Cognizant</description>
   </item>
   <item>
-    <title>Reddit’s Game of the Day Hackathon</title>
-    <link>https://todothon.es/evento/reddit-s-game-of-the-day-hackathon-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/reddit-s-game-of-the-day-hackathon-2026</guid>
-    <description>11 nov – 8 dic 2026 · Online · reddit</description>
-  </item>
-  <item>
     <title>Relate by Neo4j Hackathon</title>
     <link>https://todothon.es/evento/relate-by-neo4j-hackathon-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/relate-by-neo4j-hackathon-2026</guid>
@@ -313,12 +307,6 @@
     <description>6–20 dic 2026 · Online · Hackstead</description>
   </item>
   <item>
-    <title>TechArenaX Vibe Coding Challenge — Season 01</title>
-    <link>https://todothon.es/evento/techarenax-vibe-coding-challenge-season-01-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/techarenax-vibe-coding-challenge-season-01-2026</guid>
-    <description>6–9 dic 2026 · Online · TecharenaX</description>
-  </item>
-  <item>
     <title>Hack4Service: AcessHack</title>
     <link>https://todothon.es/evento/hack4service-acesshack-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hack4service-acesshack-2026</guid>
@@ -337,16 +325,16 @@
     <description>8–31 dic 2026 · Online · AI SKILLS LAB KIET</description>
   </item>
   <item>
+    <title>ConstructEd 2026</title>
+    <link>https://todothon.es/evento/constructed-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/constructed-2026</guid>
+    <description>8–29 dic 2026 · Online · LeapOn</description>
+  </item>
+  <item>
     <title>CSAI RESEARCH | WINTER 26</title>
     <link>https://todothon.es/evento/csai-research-winter-26-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/csai-research-winter-26-2026</guid>
     <description>8–31 dic 2026 · Online · Cal Poly San Luis Obispo</description>
-  </item>
-  <item>
-    <title>PromptWarsXSyntaxSquad</title>
-    <link>https://todothon.es/evento/promptwarsxsyntaxsquad-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/promptwarsxsyntaxsquad-2026</guid>
-    <description>9 dic 2026 · Online · syntaxsquad</description>
   </item>
   <item>
     <title>Ryze Hacks 2026</title>
@@ -361,16 +349,16 @@
     <description>10–17 dic 2026 · Online · Arioron</description>
   </item>
   <item>
-    <title>Meltdown Hacks</title>
-    <link>https://todothon.es/evento/meltdown-hacks-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/meltdown-hacks-2026</guid>
-    <description>10–16 dic 2026 · Online · Markham Hackers</description>
-  </item>
-  <item>
     <title>AI in Finance: Investing &amp; Financial Decisions</title>
     <link>https://todothon.es/evento/ai-in-finance-investing-financial-decisions-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-in-finance-investing-financial-decisions-2026</guid>
     <description>10 dic 2026 – 10 ene 2027 · Online · Open Health AI Collective</description>
+  </item>
+  <item>
+    <title>Meltdown Hacks</title>
+    <link>https://todothon.es/evento/meltdown-hacks-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/meltdown-hacks-2026</guid>
+    <description>10–16 dic 2026 · Online · Markham Hackers</description>
   </item>
   <item>
     <title>bitsxlaMarató 2026</title>
@@ -605,6 +593,18 @@
     <link>https://todothon.es/evento/ai-for-human-impact-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-for-human-impact-2027</guid>
     <description>6–13 feb 2027 · Online · AI for Human Impact</description>
+  </item>
+  <item>
+    <title>Tech for Pets: webs for animal shelters</title>
+    <link>https://todothon.es/evento/tech-for-pets-webs-for-animal-shelters-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/tech-for-pets-webs-for-animal-shelters-2027</guid>
+    <description>6 feb 2027 · Barcelona · Tech for Pets y Le Wagon</description>
+  </item>
+  <item>
+    <title>BeyondCode Hackaton</title>
+    <link>https://todothon.es/evento/beyondcode-hackaton-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/beyondcode-hackaton-2027</guid>
+    <description>8–12 feb 2027 · Fuenlabrada · BeyondCode</description>
   </item>
 </channel>
 </rss>

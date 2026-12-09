@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:saraoia-2026-12-11-agent-attribution-research-sprint-barcelona@todothon
  .es
-DTSTAMP:20261208T165538Z
+DTSTAMP:20261209T190804Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Agent Attribution Research Sprint — Barcelona

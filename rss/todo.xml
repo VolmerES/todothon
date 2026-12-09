@@ -157,12 +157,6 @@
     <description>11 nov 2026 – 11 ene 2027 · Online · Cognizant</description>
   </item>
   <item>
-    <title>Reddit’s Game of the Day Hackathon</title>
-    <link>https://todothon.es/evento/reddit-s-game-of-the-day-hackathon-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/reddit-s-game-of-the-day-hackathon-2026</guid>
-    <description>11 nov – 8 dic 2026 · Online · reddit</description>
-  </item>
-  <item>
     <title>Relate by Neo4j Hackathon</title>
     <link>https://todothon.es/evento/relate-by-neo4j-hackathon-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/relate-by-neo4j-hackathon-2026</guid>
@@ -325,12 +319,6 @@
     <description>6–20 dic 2026 · Online · Hackstead</description>
   </item>
   <item>
-    <title>TechArenaX Vibe Coding Challenge — Season 01</title>
-    <link>https://todothon.es/evento/techarenax-vibe-coding-challenge-season-01-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/techarenax-vibe-coding-challenge-season-01-2026</guid>
-    <description>6–9 dic 2026 · Online · TecharenaX</description>
-  </item>
-  <item>
     <title>Hack4Service: AcessHack</title>
     <link>https://todothon.es/evento/hack4service-acesshack-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hack4service-acesshack-2026</guid>
@@ -349,16 +337,16 @@
     <description>8–31 dic 2026 · Online · AI SKILLS LAB KIET</description>
   </item>
   <item>
+    <title>ConstructEd 2026</title>
+    <link>https://todothon.es/evento/constructed-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/constructed-2026</guid>
+    <description>8–29 dic 2026 · Online · LeapOn</description>
+  </item>
+  <item>
     <title>CSAI RESEARCH | WINTER 26</title>
     <link>https://todothon.es/evento/csai-research-winter-26-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/csai-research-winter-26-2026</guid>
     <description>8–31 dic 2026 · Online · Cal Poly San Luis Obispo</description>
-  </item>
-  <item>
-    <title>PromptWarsXSyntaxSquad</title>
-    <link>https://todothon.es/evento/promptwarsxsyntaxsquad-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/promptwarsxsyntaxsquad-2026</guid>
-    <description>9 dic 2026 · Online · syntaxsquad</description>
   </item>
   <item>
     <title>ERUA iDeaThon 2026</title>
@@ -379,16 +367,16 @@
     <description>10–17 dic 2026 · Online · Arioron</description>
   </item>
   <item>
-    <title>Meltdown Hacks</title>
-    <link>https://todothon.es/evento/meltdown-hacks-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/meltdown-hacks-2026</guid>
-    <description>10–16 dic 2026 · Online · Markham Hackers</description>
-  </item>
-  <item>
     <title>AI in Finance: Investing &amp; Financial Decisions</title>
     <link>https://todothon.es/evento/ai-in-finance-investing-financial-decisions-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-in-finance-investing-financial-decisions-2026</guid>
     <description>10 dic 2026 – 10 ene 2027 · Online · Open Health AI Collective</description>
+  </item>
+  <item>
+    <title>Meltdown Hacks</title>
+    <link>https://todothon.es/evento/meltdown-hacks-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/meltdown-hacks-2026</guid>
+    <description>10–16 dic 2026 · Online · Markham Hackers</description>
   </item>
   <item>
     <title>Exposición de videojuegos | VIII Game Jam Madrid Crea</title>
@@ -605,6 +593,18 @@
     <link>https://todothon.es/evento/evensonarisnord-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/evensonarisnord-2026</guid>
     <description>31 dic 2026 · Online · HoustonHacks2026</description>
+  </item>
+  <item>
+    <title>MACHINE AGE</title>
+    <link>https://todothon.es/evento/machine-age-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/machine-age-2027</guid>
+    <description>1 ene – 31 mar 2027 · Online · Paramam</description>
+  </item>
+  <item>
+    <title>JanHacks™ 2027</title>
+    <link>https://todothon.es/evento/janhacks-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/janhacks-2027</guid>
+    <description>1 ene – 1 mar 2027 · Online · JanHacks</description>
   </item>
 </channel>
 </rss>

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hack-Nation 8th Global AI Hackathon (Madrid)
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-02-27-hack-nation-8th-global-ai-hackathon-madrid@todothon.
+ es
+DTSTAMP:20261209T190804Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Hack-Nation 8th Global AI Hackathon (Madrid)
+LOCATION:Focus Lab (dirección al inscribirse)\, Focus Lab (dirección al i
+ nscribirse)\, Madrid
+DESCRIPTION:https://luma.com/9j6zoc6n\n\nMás información: https://todotho
+ n.es/evento/hack-nation-8th-global-ai-hackathon-madrid-2027
+URL:https://luma.com/9j6zoc6n
+END:VEVENT
+END:VCALENDAR

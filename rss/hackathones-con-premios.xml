@@ -103,12 +103,6 @@
     <description>11 nov 2026 – 11 ene 2027 · Online · Cognizant</description>
   </item>
   <item>
-    <title>Reddit’s Game of the Day Hackathon</title>
-    <link>https://todothon.es/evento/reddit-s-game-of-the-day-hackathon-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/reddit-s-game-of-the-day-hackathon-2026</guid>
-    <description>11 nov – 8 dic 2026 · Online · reddit</description>
-  </item>
-  <item>
     <title>Cloud9 x JetBrains: Sky&apos;s The Limit Hackathon 2026</title>
     <link>https://todothon.es/evento/cloud9-x-jetbrains-sky-s-the-limit-hackathon-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/cloud9-x-jetbrains-sky-s-the-limit-hackathon-2026</guid>
@@ -163,12 +157,6 @@
     <description>6–20 dic 2026 · Online · Hackstead</description>
   </item>
   <item>
-    <title>TechArenaX Vibe Coding Challenge — Season 01</title>
-    <link>https://todothon.es/evento/techarenax-vibe-coding-challenge-season-01-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/techarenax-vibe-coding-challenge-season-01-2026</guid>
-    <description>6–9 dic 2026 · Online · TecharenaX</description>
-  </item>
-  <item>
     <title>Hack4Service: AcessHack</title>
     <link>https://todothon.es/evento/hack4service-acesshack-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hack4service-acesshack-2026</guid>
@@ -187,16 +175,16 @@
     <description>8–31 dic 2026 · Online · AI SKILLS LAB KIET</description>
   </item>
   <item>
+    <title>ConstructEd 2026</title>
+    <link>https://todothon.es/evento/constructed-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/constructed-2026</guid>
+    <description>8–29 dic 2026 · Online · LeapOn</description>
+  </item>
+  <item>
     <title>CSAI RESEARCH | WINTER 26</title>
     <link>https://todothon.es/evento/csai-research-winter-26-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/csai-research-winter-26-2026</guid>
     <description>8–31 dic 2026 · Online · Cal Poly San Luis Obispo</description>
-  </item>
-  <item>
-    <title>PromptWarsXSyntaxSquad</title>
-    <link>https://todothon.es/evento/promptwarsxsyntaxsquad-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/promptwarsxsyntaxsquad-2026</guid>
-    <description>9 dic 2026 · Online · syntaxsquad</description>
   </item>
   <item>
     <title>Ryze Hacks 2026</title>
@@ -241,16 +229,16 @@
     <description>19 dic 2026 – 18 ene 2027 · Online · Cosmo Hacks</description>
   </item>
   <item>
-    <title>CodeTheCure Winter Hackathon: Advancing the Future of Oncology</title>
-    <link>https://todothon.es/evento/codethecure-winter-hackathon-advancing-the-future-of-oncology-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/codethecure-winter-hackathon-advancing-the-future-of-oncology-2026</guid>
-    <description>19 dic 2026 – 6 ene 2027 · Online · CodeTheCure</description>
-  </item>
-  <item>
     <title>ForgeHacks December 2026</title>
     <link>https://todothon.es/evento/forgehacks-december-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/forgehacks-december-2026</guid>
     <description>20–27 dic 2026 · Online · ForgeHacks</description>
+  </item>
+  <item>
+    <title>CrackleHacks</title>
+    <link>https://todothon.es/evento/cracklehacks-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/cracklehacks-2026</guid>
+    <description>20–30 dic 2026 · Online · Hyperlattice</description>
   </item>
   <item>
     <title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS</title>

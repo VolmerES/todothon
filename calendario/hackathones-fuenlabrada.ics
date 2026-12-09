@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Todothon · Hackathones en Fuenlabrada
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:luma-evt-81yLkL0OHVuUXSz@todothon.es
+DTSTAMP:20261209T190804Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:BeyondCode Hackaton
+LOCATION:Universidad Rey Juan Carlos Campus de Fuenlabrada\, Cam. del Molin
+ o\, 5\, 28942 Fuenlabrada\, Madrid\, España
+DESCRIPTION:https://luma.com/6hfklip9\n\nMás información: https://todotho
+ n.es/evento/beyondcode-hackaton-2027
+URL:https://luma.com/6hfklip9
+END:VEVENT
+END:VCALENDAR
