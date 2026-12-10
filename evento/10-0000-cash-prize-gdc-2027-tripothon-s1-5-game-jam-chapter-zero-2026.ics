@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:[$10\,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Ch
+ apter Zero
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-tripo-game-jam-chapter-zero@todothon.es
+DTSTAMP:20261210T210237Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270131
+SUMMARY:[$10\,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter
+  Zero
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/tripo-game-jam-chapter-zero\n\nMás informa
+ ción: https://todothon.es/evento/10-0000-cash-prize-gdc-2027-tripothon-s1
+ -5-game-jam-chapter-zero-2026
+URL:https://itch.io/jam/tripo-game-jam-chapter-zero
+END:VEVENT
+END:VCALENDAR

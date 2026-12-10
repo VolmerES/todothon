@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Computational Science Challenge
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32369@todothon.es
+DTSTAMP:20261210T210237Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261227
+SUMMARY:Computational Science Challenge
+LOCATION:Online
+DESCRIPTION:https://computational-science.devpost.com/\n\nMás información
+ : https://todothon.es/evento/computational-science-challenge-2026
+URL:https://computational-science.devpost.com/
+END:VEVENT
+END:VCALENDAR

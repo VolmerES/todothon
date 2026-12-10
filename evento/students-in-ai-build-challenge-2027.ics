@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Students in AI Build Challenge
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32360@todothon.es
+DTSTAMP:20261210T210237Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270202
+SUMMARY:Students in AI Build Challenge
+LOCATION:Online
+DESCRIPTION:https://students-in-ai-build-challenge.devpost.com/\n\nMás inf
+ ormación: https://todothon.es/evento/students-in-ai-build-challenge-2027
+URL:https://students-in-ai-build-challenge.devpost.com/
+END:VEVENT
+END:VCALENDAR

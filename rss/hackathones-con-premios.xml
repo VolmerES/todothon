@@ -7,12 +7,6 @@
   <description>Todothon · Hackathones con premios: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>SafeSpace Hacks - Judges Needed</title>
-    <link>https://todothon.es/evento/safespace-hacks-judges-needed-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/safespace-hacks-judges-needed-2026</guid>
-    <description>17 oct – 9 dic 2026 · Online · SafeSpace</description>
-  </item>
-  <item>
     <title>AccessED Hacks</title>
     <link>https://todothon.es/evento/accessed-hacks-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/accessed-hacks-2026</guid>
@@ -163,12 +157,6 @@
     <description>7–18 dic 2026 · Online · Hack4Service</description>
   </item>
   <item>
-    <title>Codeathon &apos;27</title>
-    <link>https://todothon.es/evento/codeathon-27-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/codeathon-27-2026</guid>
-    <description>7 dic 2026 – 6 ene 2027 · Online · SECE</description>
-  </item>
-  <item>
     <title>HackTheFashion Global&apos;26</title>
     <link>https://todothon.es/evento/hackthefashion-global-26-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackthefashion-global-26-2026</guid>
@@ -217,10 +205,22 @@
     <description>12–13 dic 2026 · Online · AI Sprouts</description>
   </item>
   <item>
+    <title>Micro Jam 071: Coffee ($350+ Prizes!)</title>
+    <link>https://todothon.es/evento/micro-jam-071-coffee-350-prizes-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/micro-jam-071-coffee-350-prizes-2026</guid>
+    <description>12–14 dic 2026 · Online · tommy</description>
+  </item>
+  <item>
     <title>Women in Data 2026</title>
     <link>https://todothon.es/evento/women-in-data-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/women-in-data-2026</guid>
     <description>15–18 dic 2026 · Online · women in data</description>
+  </item>
+  <item>
+    <title>TechFiesta&apos;27</title>
+    <link>https://todothon.es/evento/techfiesta-27-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/techfiesta-27-2026</guid>
+    <description>15–20 dic 2026 · Online · Pune Institute of Computer Technology</description>
   </item>
   <item>
     <title>Cosmo Hacks 2026</title>
@@ -251,6 +251,12 @@
     <link>https://todothon.es/evento/evensonarisnord-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/evensonarisnord-2026</guid>
     <description>31 dic 2026 · Online · HoustonHacks2026</description>
+  </item>
+  <item>
+    <title>[$10,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero</title>
+    <link>https://todothon.es/evento/10-0000-cash-prize-gdc-2027-tripothon-s1-5-game-jam-chapter-zero-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/10-0000-cash-prize-gdc-2027-tripothon-s1-5-game-jam-chapter-zero-2026</guid>
+    <description>31 dic 2026 – 30 ene 2027 · Online · Tripoai</description>
   </item>
   <item>
     <title>MACHINE AGE</title>

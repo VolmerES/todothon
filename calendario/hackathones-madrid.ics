@@ -6,22 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Todothon · Hackathones en Madrid
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:eventbrite-2005653694190@todothon.es
-DTSTAMP:20261209T190804Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Exposición de videojuegos | VIII Game Jam Madrid Crea
-LOCATION:C. Alcalá\, 31\, 31 Calle Alcalá\, 28014\, Madrid
-DESCRIPTION:https://www.eventbrite.es/e/entradas-exposicion-de-videojuegos-
- viii-game-jam-madrid-crea-2005653694190\n\nMás información: https://todo
- thon.es/evento/exposicion-de-videojuegos-viii-game-jam-madrid-crea-2026
-URL:https://www.eventbrite.es/e/entradas-exposicion-de-videojuegos-viii-gam
- e-jam-madrid-crea-2005653694190
-END:VEVENT
-BEGIN:VEVENT
 UID:saraoia-2026-12-11-claude-community-nova-hackathon-reinventing-networki
  ng@todothon.es
-DTSTAMP:20261209T190804Z
+DTSTAMP:20261210T210237Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Claude Community × Nova Hackathon — Reinventing Networking
@@ -33,7 +20,7 @@ URL:https://luma.com/claude-xmxw
 END:VEVENT
 BEGIN:VEVENT
 UID:42-46294@todothon.es
-DTSTAMP:20261209T190804Z
+DTSTAMP:20261210T210237Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF
@@ -45,7 +32,7 @@ URL:http://www.42madrid.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-11-03-hackathon-renfe-digital@todothon.es
-DTSTAMP:20261209T190804Z
+DTSTAMP:20261210T210237Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Hackathon Renfe Digital
@@ -56,7 +43,7 @@ URL:https://data.renfe.com/hackathon/
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-hackathon-salud-2026-2026-12-15@todothon.es
-DTSTAMP:20261209T190804Z
+DTSTAMP:20261210T210237Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Hackathon Salud 2026
@@ -67,7 +54,7 @@ URL:https://hackathonsalud.com/final-del-hackathon-salud-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-universidad-francisco-de-vitoria@todothon.es
-DTSTAMP:20261209T190804Z
+DTSTAMP:20261210T210237Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Universidad Francisco de Vitoria
@@ -80,7 +67,7 @@ URL:https://forms.cloud.microsoft/e/s2VspApNTX
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-19-hackon-2027@todothon.es
-DTSTAMP:20261209T190804Z
+DTSTAMP:20261210T210237Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:HackOn 2027
@@ -92,7 +79,7 @@ URL:https://hackon.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-19-hackuc3m-27@todothon.es
-DTSTAMP:20261209T190804Z
+DTSTAMP:20261210T210237Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:HackUC3M'27
@@ -105,7 +92,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-27-hack-nation-8th-global-ai-hackathon-madrid@todothon.
  es
-DTSTAMP:20261209T190804Z
+DTSTAMP:20261210T210237Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Hack-Nation 8th Global AI Hackathon (Madrid)
@@ -118,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-04-16-hsil-hackathon-2027-building-high-value-health-syste
  ms-madrid@todothon.es
-DTSTAMP:20261209T190804Z
+DTSTAMP:20261210T210237Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:HSIL Hackathon 2027: Building High-Value Health Systems: Leveraging
@@ -132,7 +119,7 @@ URL:https://airtable.com/appNA0PjzuuL7gcjs/pagyDjANA7F1fJYcV/form
 END:VEVENT
 BEGIN:VEVENT
 UID:luma-evt-lqBgUD9WX1tg5aW@todothon.es
-DTSTAMP:20261209T190804Z
+DTSTAMP:20261210T210237Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Tech Riders League | Hackathon Final
