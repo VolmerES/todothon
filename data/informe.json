@@ -1,13 +1,13 @@
 {
- "fecha": "2026-12-09T19:05:47.218Z",
+ "fecha": "2026-12-10T20:59:12.413Z",
  "fuentes": {
-  "42": 0,
-  "devpost": 92,
+  "42": 4,
+  "devpost": 94,
   "mlh": 0,
   "ctftime": 16,
-  "itch": 10,
-  "eventbrite": 0,
-  "devevents": 0,
+  "itch": 13,
+  "eventbrite": 1,
+  "devevents": 1,
   "GDG": 1,
   "Luma": 2,
   "Meetup": 0,
@@ -16,13 +16,7 @@
   "manuales": 3,
   "Búsqueda IA": 12
  },
- "avisos": [
-  "eventbrite ha pasado de 2 eventos a 0",
-  "devevents ha fallado: fetch failed",
-  "devevents ha pasado de 1 eventos a 0",
-  "42 ha fallado: fetch failed",
-  "42 ha pasado de 4 eventos a 0"
- ],
- "total": 165,
- "espana": 45
+ "avisos": [],
+ "total": 169,
+ "espana": 44
 }
