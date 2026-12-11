@@ -6,6 +6,11 @@
   <atom:link href="https://todothon.es/rss/hackathones-bilbao.xml" rel="self" type="application/rss+xml" />
   <description>Todothon · Hackathones en Bilbao: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
-
+  <item>
+    <title>GGJ27 - 42 Urduliz Bizkaia</title>
+    <link>https://todothon.es/evento/ggj27-42-urduliz-bizkaia-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/ggj27-42-urduliz-bizkaia-2027</guid>
+    <description>29–31 ene 2027 · Bilbao · 42 Urduliz Bizkaia</description>
+  </item>
 </channel>
 </rss>

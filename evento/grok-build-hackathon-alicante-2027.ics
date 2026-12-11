@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grok Build Hackathon Alicante
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:hackathonhub-grok-build-hackathon-alicante-alicante-2027@todothon.es
+DTSTAMP:20261211T220913Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Grok Build Hackathon Alicante
+LOCATION:Alicante\, Alicante
+DESCRIPTION:https://luma.com/spacexai-yc1v\n\nMás información: https://to
+ dothon.es/evento/grok-build-hackathon-alicante-2027
+URL:https://luma.com/spacexai-yc1v
+END:VEVENT
+END:VCALENDAR

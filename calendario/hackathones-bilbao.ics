@@ -5,4 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Todothon · Hackathones en Bilbao
 X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-01-29-ggj27-42-urduliz-bizkaia@todothon.es
+DTSTAMP:20261211T220913Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:GGJ27 - 42 Urduliz Bizkaia
+LOCATION:42 Urduliz\, 42 Urduliz\, Torre Urduliz\, Aita Gotzon kalea 37\, B
+ ilbao
+DESCRIPTION:https://www.eventbrite.es/e/entradas-global-game-jam-en-42-urdu
+ liz-bizkaia-2006054443843\n\nMás información: https://todothon.es/evento
+ /ggj27-42-urduliz-bizkaia-2027
+URL:https://www.eventbrite.es/e/entradas-global-game-jam-en-42-urduliz-bizk
+ aia-2006054443843
+END:VEVENT
 END:VCALENDAR

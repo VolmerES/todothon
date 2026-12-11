@@ -6,14 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Claude Community × Nova Hackathon — Reinventing Networking
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:saraoia-2026-12-11-claude-community-nova-hackathon-reinventing-networki
- ng@todothon.es
-DTSTAMP:20261210T210237Z
+UID:luma-evt-iwcSa9WHke6emTH@todothon.es
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Claude Community × Nova Hackathon — Reinventing Networking
-LOCATION:Oficina de Nova Talent en Madrid\, Oficina de Nova Talent en Madri
- d\, Madrid
+LOCATION:C/ de Aranjuez\, 2\, Tetuán\, 28039 Madrid\, España
 DESCRIPTION:https://luma.com/claude-xmxw\n\nMás información: https://todo
  thon.es/evento/claude-community-nova-hackathon-reinventing-networking-2026
 URL:https://luma.com/claude-xmxw

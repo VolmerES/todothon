@@ -7,7 +7,7 @@ X-WR-CALNAME:Todothon · Hackathones en España
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:devpost-32279@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:bitsxlaMarató 2026
@@ -18,7 +18,7 @@ URL:https://bitsxlamarato-2026.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devevents-barcelona-hackathon-2026-2026-12-11@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Barcelona Hackathon 2026
@@ -29,8 +29,19 @@ DESCRIPTION:https://dev.events/conferences/barcelona-hackathon-2026-8m03sfm
 URL:https://dev.events/conferences/barcelona-hackathon-2026-8m03sfmf
 END:VEVENT
 BEGIN:VEVENT
+UID:luma-evt-iwcSa9WHke6emTH@todothon.es
+DTSTAMP:20261211T220913Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:Claude Community × Nova Hackathon — Reinventing Networking
+LOCATION:C/ de Aranjuez\, 2\, Tetuán\, 28039 Madrid\, España
+DESCRIPTION:https://luma.com/claude-xmxw\n\nMás información: https://todo
+ thon.es/evento/claude-community-nova-hackathon-reinventing-networking-2026
+URL:https://luma.com/claude-xmxw
+END:VEVENT
+BEGIN:VEVENT
 UID:saraoia-2026-12-11-aina-hack-2026-2a-edicio@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261213
 SUMMARY:Aina Hack 2026 | 2a edició
@@ -43,7 +54,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-12-11-agent-attribution-research-sprint-barcelona@todothon
  .es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Agent Attribution Research Sprint — Barcelona
@@ -54,21 +65,8 @@ DESCRIPTION:https://luma.com/m002hlek\n\nMás información: https://todotho
 URL:https://luma.com/m002hlek
 END:VEVENT
 BEGIN:VEVENT
-UID:saraoia-2026-12-11-claude-community-nova-hackathon-reinventing-networki
- ng@todothon.es
-DTSTAMP:20261210T210236Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261214
-SUMMARY:Claude Community × Nova Hackathon — Reinventing Networking
-LOCATION:Oficina de Nova Talent en Madrid\, Oficina de Nova Talent en Madri
- d\, Madrid
-DESCRIPTION:https://luma.com/claude-xmxw\n\nMás información: https://todo
- thon.es/evento/claude-community-nova-hackathon-reinventing-networking-2026
-URL:https://luma.com/claude-xmxw
-END:VEVENT
-BEGIN:VEVENT
 UID:saraoia-2026-12-12-hackday-d-ia-local@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Hackday d'IA Local
@@ -80,7 +78,7 @@ URL:https://luma.com/aub7iofx
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-11-03-hackathon-renfe-digital@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Hackathon Renfe Digital
@@ -92,7 +90,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-12-14-hackathon-in-def-hackathon-de-innovacion-abierta-par
  a-la-ind@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261216
 SUMMARY:Hackathon IN+DEF. Hackathon de innovación abierta para la industri
@@ -107,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2026-12-14-hack-your-gift-hacknight-powered-by-lovable-and-hans
  e@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Hack Your Gift HackNight powered by Lovable and Hanse
@@ -118,7 +116,7 @@ URL:https://luma.com/yhqk9e81
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-hackathon-salud-2026-2026-12-15@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Hackathon Salud 2026
@@ -129,7 +127,7 @@ URL:https://hackathonsalud.com/final-del-hackathon-salud-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-25-etsiidia-2027@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:ETSIIdIA 2027
@@ -141,7 +139,7 @@ URL:https://etsiidia.asociacioniacus.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-30-hackasturias@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:HackAsturIAs
@@ -153,7 +151,7 @@ URL:https://hackasturias.com/signup
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-ise-hackathon-2027-2027-02-02@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:ISE Hackathon 2027
@@ -165,7 +163,7 @@ URL:https://www.iseurope.org/ise-hackathon
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-06-tech-for-pets-webs-for-animal-shelters@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Tech for Pets: webs for animal shelters
@@ -177,7 +175,7 @@ URL:https://luma.com/9gpg3yth
 END:VEVENT
 BEGIN:VEVENT
 UID:luma-evt-81yLkL0OHVuUXSz@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270213
 SUMMARY:BeyondCode Hackaton
@@ -189,7 +187,7 @@ URL:https://luma.com/6hfklip9
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-12-barcelonahackathon@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:barcelonahackathon
@@ -201,7 +199,7 @@ URL:https://www.barcelonahackathon.com/es/
 END:VEVENT
 BEGIN:VEVENT
 UID:hackathonhub-barcelona-hackathon-barcelona-2027@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:Barcelona Hackathon
@@ -212,7 +210,7 @@ URL:https://www.barcelonahackathon.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-19-hackuc3m-27@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:HackUC3M'27
@@ -223,8 +221,19 @@ DESCRIPTION:https://www.hackuc3m.com/\n\nMás información: https://todotho
 URL:https://www.hackuc3m.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:hackathonhub-grok-build-hackathon-alicante-alicante-2027@todothon.es
+DTSTAMP:20261211T220913Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Grok Build Hackathon Alicante
+LOCATION:Alicante\, Alicante
+DESCRIPTION:https://luma.com/spacexai-yc1v\n\nMás información: https://to
+ dothon.es/evento/grok-build-hackathon-alicante-2027
+URL:https://luma.com/spacexai-yc1v
+END:VEVENT
+BEGIN:VEVENT
 UID:saraoia-2027-02-26-hackudc-2027@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:HackUDC 2027
@@ -237,7 +246,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-27-hack-nation-8th-global-ai-hackathon-madrid@todothon.
  es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Hack-Nation 8th Global AI Hackathon (Madrid)
@@ -250,7 +259,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ia-hackathon-resolviendo-problemas-reales-de-empresas-sesion-4-de-marzo
  -d-2027-03-04@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Hackathon: resolviendo problemas reales de empresas (sesión 4 de m
@@ -265,7 +274,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-04-16-hsil-hackathon-2027-building-high-value-health-syste
  ms-madrid@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:HSIL Hackathon 2027: Building High-Value Health Systems: Leveraging
@@ -280,7 +289,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ia-hackathon-resolviendo-problemas-reales-de-empresas-sesion-22-de-abri
  l--2027-04-22@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Hackathon: resolviendo problemas reales de empresas (sesión 22 de 
@@ -294,7 +303,7 @@ URL:https://www.urjc.es/grado/9268-hackathon-resolviendo-problemas-reales-d
 END:VEVENT
 BEGIN:VEVENT
 UID:luma-evt-lqBgUD9WX1tg5aW@todothon.es
-DTSTAMP:20261210T210236Z
+DTSTAMP:20261211T220913Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Tech Riders League | Hackathon Final

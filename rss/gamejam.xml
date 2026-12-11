@@ -7,18 +7,6 @@
   <description>Todothon · Game jam: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>Godot Wild Jam #100</title>
-    <link>https://todothon.es/evento/godot-wild-jam-100-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/godot-wild-jam-100-2026</guid>
-    <description>11–20 dic 2026 · Online · Godot Wild Jam</description>
-  </item>
-  <item>
-    <title>Mini Jame Gam #62</title>
-    <link>https://todothon.es/evento/mini-jame-gam-62-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/mini-jame-gam-62-2026</guid>
-    <description>11–13 dic 2026 · Online · Jame Gam , tiimo , AcidBurritos , AmiableVegetable</description>
-  </item>
-  <item>
     <title>Micro Jam 071: Coffee ($350+ Prizes!)</title>
     <link>https://todothon.es/evento/micro-jam-071-coffee-350-prizes-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/micro-jam-071-coffee-350-prizes-2026</guid>
@@ -143,6 +131,12 @@
     <link>https://todothon.es/evento/gg27-gandia-game-jam-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/gg27-gandia-game-jam-2027</guid>
     <description>29–31 ene 2027 · Valencia · Gandia Game Jam (UPV)</description>
+  </item>
+  <item>
+    <title>GGJ27 - 42 Urduliz Bizkaia</title>
+    <link>https://todothon.es/evento/ggj27-42-urduliz-bizkaia-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/ggj27-42-urduliz-bizkaia-2027</guid>
+    <description>29–31 ene 2027 · Bilbao · 42 Urduliz Bizkaia</description>
   </item>
   <item>
     <title>GGJ27 - GameDev Cantabria Jam</title>
