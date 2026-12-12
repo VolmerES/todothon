@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NeuroAI Hackathon
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32274@todothon.es
+DTSTAMP:20261212T205505Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261228
+SUMMARY:NeuroAI Hackathon
+LOCATION:Online
+DESCRIPTION:https://neuroai-hackathon.devpost.com/\n\nMás información: ht
+ tps://todothon.es/evento/neuroai-hackathon-2026
+URL:https://neuroai-hackathon.devpost.com/
+END:VEVENT
+END:VCALENDAR
