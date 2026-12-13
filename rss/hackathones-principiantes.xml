@@ -121,12 +121,6 @@
     <description>4–24 dic 2026 · Online · LoveHack</description>
   </item>
   <item>
-    <title>BUILD 4 ALL</title>
-    <link>https://todothon.es/evento/build-4-all-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/build-4-all-2026</guid>
-    <description>5–12 dic 2026 · Online · CS4ALL</description>
-  </item>
-  <item>
     <title>AI for Humanity</title>
     <link>https://todothon.es/evento/ai-for-humanity-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-for-humanity-2026</guid>
@@ -143,12 +137,6 @@
     <link>https://todothon.es/evento/biodiscovery-exploring-the-science-of-life-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/biodiscovery-exploring-the-science-of-life-2026</guid>
     <description>5–26 dic 2026 · Online · GlobalInnovationLeague</description>
-  </item>
-  <item>
-    <title>Westlake_Chaparrals_Hack</title>
-    <link>https://todothon.es/evento/westlake-chaparrals-hack-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/westlake-chaparrals-hack-2026</guid>
-    <description>5–12 dic 2026 · Online · Westlake High School</description>
   </item>
   <item>
     <title>Hackstead: Winterfest</title>
@@ -175,12 +163,6 @@
     <description>10–26 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
-    <title>Meltdown Hacks</title>
-    <link>https://todothon.es/evento/meltdown-hacks-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/meltdown-hacks-2026</guid>
-    <description>10–16 dic 2026 · Online · Markham Hackers</description>
-  </item>
-  <item>
     <title>Future Materials</title>
     <link>https://todothon.es/evento/future-materials-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/future-materials-2026</guid>
@@ -193,6 +175,12 @@
     <description>10–26 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
+    <title>Meltdown Hacks</title>
+    <link>https://todothon.es/evento/meltdown-hacks-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/meltdown-hacks-2026</guid>
+    <description>10–16 dic 2026 · Online · Markham Hackers</description>
+  </item>
+  <item>
     <title>AI in Finance: Investing &amp; Financial Decisions</title>
     <link>https://todothon.es/evento/ai-in-finance-investing-financial-decisions-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-in-finance-investing-financial-decisions-2026</guid>
@@ -203,18 +191,6 @@
     <link>https://todothon.es/evento/arioron-think-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/arioron-think-2026</guid>
     <description>10–17 dic 2026 · Online · Arioron</description>
-  </item>
-  <item>
-    <title>bitsxlaMarató 2026</title>
-    <link>https://todothon.es/evento/bitsxlamarato-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/bitsxlamarato-2026</guid>
-    <description>11–13 dic 2026 · FIB(Facultat d&apos;Informàtica de Barcelona) · Hackers@UPC</description>
-  </item>
-  <item>
-    <title>Global AI and Robotics Hackathon 2026</title>
-    <link>https://todothon.es/evento/global-ai-and-robotics-hackathon-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/global-ai-and-robotics-hackathon-2026</guid>
-    <description>12–13 dic 2026 · Online · IEEE RAS Studendent Branch at COMSAT ATD</description>
   </item>
   <item>
     <title>AI Sprouts Winter Hackathon</title>
@@ -257,6 +233,12 @@
     <link>https://todothon.es/evento/global-fintech-innovation-challenge-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/global-fintech-innovation-challenge-2026</guid>
     <description>20–27 dic 2026 · Online · GlobalInnovationLeague</description>
+  </item>
+  <item>
+    <title>12 days of AI</title>
+    <link>https://todothon.es/evento/12-days-of-ai-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/12-days-of-ai-2026</guid>
+    <description>25 dic 2026 – 14 ene 2027 · Online · Westwood AI Club</description>
   </item>
   <item>
     <title>JanHacks™ 2027</title>

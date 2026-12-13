@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Larpathon
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32390@todothon.es
+DTSTAMP:20261213T200527Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Larpathon
+LOCATION:Online
+DESCRIPTION:https://larpathon1.devpost.com/\n\nMás información: https://t
+ odothon.es/evento/larpathon-2026
+URL:https://larpathon1.devpost.com/
+END:VEVENT
+END:VCALENDAR

@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Grok Build Hackathon Alicante
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:hackathonhub-grok-build-hackathon-alicante-alicante-2027@todothon.es
-DTSTAMP:20261212T205506Z
+UID:saraoia-2027-02-20-grok-build-hackathon-alicante@todothon.es
+DTSTAMP:20261213T200527Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Grok Build Hackathon Alicante
-LOCATION:Alicante\, Alicante
+LOCATION:ULab\, ULab\, Plaça de San Cristóbal\, 14\, Alicante
 DESCRIPTION:https://luma.com/spacexai-yc1v\n\nMás información: https://to
  dothon.es/evento/grok-build-hackathon-alicante-2027
 URL:https://luma.com/spacexai-yc1v
