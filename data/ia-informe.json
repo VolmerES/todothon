@@ -1,6 +1,17 @@
 {
- "total": 1.4645,
+ "total": 1.7536,
  "pasadas": [
+  {
+   "fecha": "2026-12-14T21:32:20.563Z",
+   "modelo": "claude-haiku-5-5",
+   "busquedas": 25,
+   "tokensEntrada": 356596,
+   "tokensSalida": 6924,
+   "coste": 0.2891,
+   "propuestos": 1,
+   "aceptados": 1,
+   "descartados": []
+  },
   {
    "fecha": "2026-12-07T16:12:18.215Z",
    "modelo": "claude-haiku-5-5",
