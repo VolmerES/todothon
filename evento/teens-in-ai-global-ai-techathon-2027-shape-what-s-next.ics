@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Teens in AI Global AI Techathon 2027 - Shape What’s Next
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devevents-teens-in-ai-global-ai-techathon-2027-shape-what-s-next-2027-0
+ 1-18@todothon.es
+DTSTAMP:20261214T213614Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270423
+SUMMARY:Teens in AI Global AI Techathon 2027 - Shape What’s Next
+LOCATION:Online
+DESCRIPTION:https://dev.events/conferences/teens-in-ai-global-ai-techathon-
+ 2027-shape-what-s-next-vaczvswe\n\nMás información: https://todothon.es/
+ evento/teens-in-ai-global-ai-techathon-2027-shape-what-s-next
+URL:https://dev.events/conferences/teens-in-ai-global-ai-techathon-2027-sha
+ pe-what-s-next-vaczvswe
+END:VEVENT
+END:VCALENDAR

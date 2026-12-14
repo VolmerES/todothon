@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cortensor Hackathon #5
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devevents-cortensor-hackathon-5-2026-10-16@todothon.es
+DTSTAMP:20261214T213614Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261220
+SUMMARY:Cortensor Hackathon #5
+LOCATION:Online
+DESCRIPTION:https://dev.events/conferences/cortensor-hackathon-5-zd681le\n\
+ nMás información: https://todothon.es/evento/cortensor-hackathon-5-2026
+URL:https://dev.events/conferences/cortensor-hackathon-5-zd681le
+END:VEVENT
+END:VCALENDAR

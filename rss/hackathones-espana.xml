@@ -7,12 +7,6 @@
   <description>Todothon · Hackathones en España: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>Barcelona Hackathon 2026</title>
-    <link>https://todothon.es/evento/barcelona-hackathon-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/barcelona-hackathon-2026</guid>
-    <description>11–13 dic 2026 · Barcelona</description>
-  </item>
-  <item>
     <title>Hackathon Renfe Digital</title>
     <link>https://todothon.es/evento/hackathon-renfe-digital-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackathon-renfe-digital-2026</guid>
@@ -35,6 +29,12 @@
     <link>https://todothon.es/evento/hackathon-salud-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackathon-salud-2026</guid>
     <description>15 dic 2026 · Madrid</description>
+  </item>
+  <item>
+    <title>Buildathon · Crea una herramienta para tu empresa con IA</title>
+    <link>https://todothon.es/evento/buildathon-crea-una-herramienta-para-tu-empresa-con-ia-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/buildathon-crea-una-herramienta-para-tu-empresa-con-ia-2026</guid>
+    <description>27 dic 2026 · Barcelona · Innovació Foment</description>
   </item>
   <item>
     <title>ETSIIdIA 2027</title>

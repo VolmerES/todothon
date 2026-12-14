@@ -7,12 +7,6 @@
   <description>Todothon · CTF: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF</title>
-    <link>https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2-2</link>
-    <guid isPermaLink="true">https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2-2</guid>
-    <description>14 dic 2026 · Madrid · 42 Madrid</description>
-  </item>
-  <item>
     <title>[🧳] Encuentro Comunidad Secur0 — Primer CTF Oficial</title>
     <link>https://todothon.es/evento/encuentro-comunidad-secur0-primer-ctf-oficial-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/encuentro-comunidad-secur0-primer-ctf-oficial-2026</guid>
@@ -29,6 +23,12 @@
     <link>https://todothon.es/evento/backdoorctf-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/backdoorctf-2026</guid>
     <description>19–20 dic 2026 · Online · InfoSecIITR</description>
+  </item>
+  <item>
+    <title>[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF</title>
+    <link>https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2-2</link>
+    <guid isPermaLink="true">https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2-2</guid>
+    <description>21 dic 2026 · Madrid · 42 Madrid</description>
   </item>
   <item>
     <title>idktheCTF 2026</title>
@@ -61,10 +61,22 @@
     <description>2–3 ene 2027 · Online · GaianSpace</description>
   </item>
   <item>
+    <title>BearcatCTF 2027</title>
+    <link>https://todothon.es/evento/bearcatctf-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/bearcatctf-2027</guid>
+    <description>6–7 ene 2027 · Online · Cyber@UC</description>
+  </item>
+  <item>
     <title>UofTCTF 2027</title>
     <link>https://todothon.es/evento/uoftctf-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/uoftctf-2027</guid>
     <description>9–11 ene 2027 · Online · UofTCTF</description>
+  </item>
+  <item>
+    <title>JordanSec CTF 2027</title>
+    <link>https://todothon.es/evento/jordansec-ctf-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/jordansec-ctf-2027</guid>
+    <description>15–16 ene 2027 · Online · JordanSec</description>
   </item>
   <item>
     <title>Rawstrix CTF 2027</title>

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Archil Holidya Hackathon
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devevents-archil-holidya-hackathon-2026-12-01@todothon.es
+DTSTAMP:20261214T213614Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261215
+SUMMARY:Archil Holidya Hackathon
+LOCATION:Online
+DESCRIPTION:https://dev.events/conferences/archil-holidya-hackathon-krtn5ve
+ 2\n\nMás información: https://todothon.es/evento/archil-holidya-hackatho
+ n-2026
+URL:https://dev.events/conferences/archil-holidya-hackathon-krtn5ve2
+END:VEVENT
+END:VCALENDAR

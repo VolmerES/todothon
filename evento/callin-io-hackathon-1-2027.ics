@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Callin.io Hackathon #1
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devevents-callin-io-hackathon-1-2027-01-08@todothon.es
+DTSTAMP:20261214T213614Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Callin.io Hackathon #1
+LOCATION:Online
+DESCRIPTION:https://dev.events/conferences/callin-io-hackathon-1-0qznrph2\n
+ \nMás información: https://todothon.es/evento/callin-io-hackathon-1-2027
+URL:https://dev.events/conferences/callin-io-hackathon-1-0qznrph2
+END:VEVENT
+END:VCALENDAR

@@ -157,22 +157,16 @@
     <description>10–18 dic 2026 · Online · ryze</description>
   </item>
   <item>
-    <title>AI Sprouts Winter Hackathon</title>
-    <link>https://todothon.es/evento/ai-sprouts-winter-hackathon-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/ai-sprouts-winter-hackathon-2026</guid>
-    <description>12–13 dic 2026 · Online · AI Sprouts</description>
-  </item>
-  <item>
     <title>NeuroAI Hackathon</title>
     <link>https://todothon.es/evento/neuroai-hackathon-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/neuroai-hackathon-2026</guid>
     <description>13–27 dic 2026 · Online · NeuroAI Initiative</description>
   </item>
   <item>
-    <title>TechFiesta&apos;27</title>
-    <link>https://todothon.es/evento/techfiesta-27-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/techfiesta-27-2026</guid>
-    <description>15–20 dic 2026 · Online · Pune Institute of Computer Technology</description>
+    <title>Syntax Hacks 2026</title>
+    <link>https://todothon.es/evento/syntax-hacks-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/syntax-hacks-2026</guid>
+    <description>14 dic 2026 – 17 ene 2027 · Online · Syntax Hacks Team</description>
   </item>
   <item>
     <title>Cosmo Hacks 2026</title>
@@ -223,10 +217,22 @@
     <description>2–3 ene 2027 · Online · GaianSpace</description>
   </item>
   <item>
+    <title>BearcatCTF 2027</title>
+    <link>https://todothon.es/evento/bearcatctf-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/bearcatctf-2027</guid>
+    <description>6–7 ene 2027 · Online · Cyber@UC</description>
+  </item>
+  <item>
     <title>checkpoint 1 — games for good</title>
     <link>https://todothon.es/evento/checkpoint-1-games-for-good-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/checkpoint-1-games-for-good-2027</guid>
     <description>8–10 ene 2027 · Online · Checkpoint</description>
+  </item>
+  <item>
+    <title>JordanSec CTF 2027</title>
+    <link>https://todothon.es/evento/jordansec-ctf-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/jordansec-ctf-2027</guid>
+    <description>15–16 ene 2027 · Online · JordanSec</description>
   </item>
   <item>
     <title>Women in Data 2026</title>

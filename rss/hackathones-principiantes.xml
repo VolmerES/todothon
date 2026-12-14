@@ -67,12 +67,6 @@
     <description>8 nov – 15 dic 2026 · Online · Silicon Hacks Team</description>
   </item>
   <item>
-    <title>InnovateHER Hackathon: Girls Who Code</title>
-    <link>https://todothon.es/evento/innovateher-hackathon-girls-who-code-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/innovateher-hackathon-girls-who-code-2026</guid>
-    <description>10 nov – 13 dic 2026 · Online · Girls Who Code</description>
-  </item>
-  <item>
     <title>Teens in AI Global Challenge 2027</title>
     <link>https://todothon.es/evento/teens-in-ai-global-challenge-2027-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/teens-in-ai-global-challenge-2027-2026</guid>
@@ -193,12 +187,6 @@
     <description>10–17 dic 2026 · Online · Arioron</description>
   </item>
   <item>
-    <title>AI Sprouts Winter Hackathon</title>
-    <link>https://todothon.es/evento/ai-sprouts-winter-hackathon-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/ai-sprouts-winter-hackathon-2026</guid>
-    <description>12–13 dic 2026 · Online · AI Sprouts</description>
-  </item>
-  <item>
     <title>OVO Hack 48</title>
     <link>https://todothon.es/evento/ovo-hack-48-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ovo-hack-48-2026</guid>
@@ -235,6 +223,12 @@
     <description>20–27 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
+    <title>checkpoint x lineage — unfinished business</title>
+    <link>https://todothon.es/evento/checkpoint-x-lineage-unfinished-business-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/checkpoint-x-lineage-unfinished-business-2026</guid>
+    <description>21–27 dic 2026 · Online · Checkpoint</description>
+  </item>
+  <item>
     <title>12 days of AI</title>
     <link>https://todothon.es/evento/12-days-of-ai-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/12-days-of-ai-2026</guid>
@@ -263,6 +257,12 @@
     <link>https://todothon.es/evento/frostbyte-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/frostbyte-2027</guid>
     <description>2–17 ene 2027 · Online · FrostByte</description>
+  </item>
+  <item>
+    <title>BearcatCTF 2027</title>
+    <link>https://todothon.es/evento/bearcatctf-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/bearcatctf-2027</guid>
+    <description>6–7 ene 2027 · Online · Cyber@UC</description>
   </item>
   <item>
     <title>Students in AI Build Challenge</title>
@@ -319,12 +319,6 @@
     <description>14–21 feb 2027 · Online · MegaHackathonLeague</description>
   </item>
   <item>
-    <title>delete</title>
-    <link>https://todothon.es/evento/delete-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/delete-2027</guid>
-    <description>27–28 feb 2027 · Online · Build305</description>
-  </item>
-  <item>
     <title>WiCS Hackathon</title>
     <link>https://todothon.es/evento/wics-hackathon-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/wics-hackathon-2027</guid>
@@ -347,6 +341,12 @@
     <link>https://todothon.es/evento/knightlytics-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/knightlytics-2027</guid>
     <description>9–11 abr 2027 · Online · UCF</description>
+  </item>
+  <item>
+    <title>checkpoint 2 — build it better</title>
+    <link>https://todothon.es/evento/checkpoint-2-build-it-better-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/checkpoint-2-build-it-better-2027</guid>
+    <description>9–11 jul 2027 · Online · Checkpoint</description>
   </item>
 </channel>
 </rss>
