@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-14T21:32:47.381Z",
+ "fecha": "2026-12-14T22:53:48.514Z",
  "fuentes": {
   "42": 3,
-  "devpost": 85,
+  "devpost": 83,
   "mlh": 0,
   "ctftime": 17,
   "itch": 0,
@@ -17,8 +17,8 @@
   "Búsqueda IA": 12
  },
  "avisos": [
-  "itch ha fallado: https://itch.io/jams/upcoming?page=3 → HTTP 429"
+  "itch ha fallado: https://itch.io/jams/upcoming → HTTP 429"
  ],
- "total": 154,
+ "total": 152,
  "espana": 42
 }
