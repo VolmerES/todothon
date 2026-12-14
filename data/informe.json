@@ -1,15 +1,15 @@
 {
- "fecha": "2026-12-13T20:02:00.700Z",
+ "fecha": "2026-12-14T21:32:47.381Z",
  "fuentes": {
-  "42": 4,
-  "devpost": 87,
+  "42": 3,
+  "devpost": 85,
   "mlh": 0,
-  "ctftime": 15,
+  "ctftime": 17,
   "itch": 0,
   "eventbrite": 1,
-  "devevents": 1,
+  "devevents": 10,
   "GDG": 0,
-  "Luma": 2,
+  "Luma": 3,
   "Meetup": 0,
   "saraoia": 31,
   "Hackathon Hub": 7,
@@ -17,8 +17,8 @@
   "Búsqueda IA": 12
  },
  "avisos": [
-  "itch ha fallado: https://itch.io/jams/upcoming → HTTP 429"
+  "itch ha fallado: https://itch.io/jams/upcoming?page=3 → HTTP 429"
  ],
- "total": 145,
+ "total": 154,
  "espana": 42
 }
