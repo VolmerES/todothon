@@ -139,12 +139,6 @@
     <description>18 nov 2026 – 1 feb 2027 · Online · XR Bootcamp</description>
   </item>
   <item>
-    <title>Creators AI Winter Challenge </title>
-    <link>https://todothon.es/evento/creators-ai-winter-challenge-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/creators-ai-winter-challenge-2026</guid>
-    <description>19 nov – 14 dic 2026 · Online · Creators AI </description>
-  </item>
-  <item>
     <title>Global Perceive Drawing Challenge  </title>
     <link>https://todothon.es/evento/global-perceive-drawing-challenge-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/global-perceive-drawing-challenge-2026</guid>
@@ -209,12 +203,6 @@
     <link>https://todothon.es/evento/archil-holidya-hackathon-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/archil-holidya-hackathon-2026</guid>
     <description>1–14 dic 2026 · Online</description>
-  </item>
-  <item>
-    <title>Dev Winter of Creativity</title>
-    <link>https://todothon.es/evento/dev-winter-of-creativity-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/dev-winter-of-creativity-2026</guid>
-    <description>2–14 dic 2026 · Online · Hackspire AI</description>
   </item>
   <item>
     <title>FRONTIER//26</title>
@@ -605,6 +593,18 @@
     <link>https://todothon.es/evento/hackuc3m-27-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackuc3m-27-2027</guid>
     <description>19 feb 2027 · Madrid · AI Student Collective Madrid y UC3M</description>
+  </item>
+  <item>
+    <title>Grok Build Hackathon Alicante</title>
+    <link>https://todothon.es/evento/grok-build-hackathon-alicante-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/grok-build-hackathon-alicante-2027</guid>
+    <description>20 feb 2027 · Alicante · SpaceXSI Alicante</description>
+  </item>
+  <item>
+    <title>HackUDC 2027</title>
+    <link>https://todothon.es/evento/hackudc-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackudc-2027</guid>
+    <description>26 feb 2027 · A Coruña · GPUL</description>
   </item>
 </channel>
 </rss>
