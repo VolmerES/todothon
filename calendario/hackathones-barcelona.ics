@@ -6,20 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Todothon · Hackathones en Barcelona
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:saraoia-2026-12-14-hack-your-gift-hacknight-powered-by-lovable-and-hans
- e@todothon.es
-DTSTAMP:20261214T225701Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Hack Your Gift HackNight powered by Lovable and Hanse
-LOCATION:Itnig\, Itnig\, C. de Pujades 100\, Barcelona
-DESCRIPTION:https://luma.com/yhqk9e81\n\nMás información: https://todotho
- n.es/evento/hack-your-gift-hacknight-powered-by-lovable-and-hanse-2026
-URL:https://luma.com/yhqk9e81
-END:VEVENT
-BEGIN:VEVENT
 UID:luma-evt-mAwrYdH3IiHarvN@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Buildathon · Crea una herramienta para tu empresa con IA
@@ -31,7 +19,7 @@ URL:https://luma.com/hg4tuyvc
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-neapolis-emaid@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Neàpolis-EMAiD
@@ -42,7 +30,7 @@ URL:https://globalgamejam.org/jam-sites/2027/ggj27-neapolis-emaid
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-06-tech-for-pets-webs-for-animal-shelters@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Tech for Pets: webs for animal shelters
@@ -54,7 +42,7 @@ URL:https://luma.com/9gpg3yth
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-12-barcelonahackathon@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:barcelonahackathon
@@ -66,7 +54,7 @@ URL:https://www.barcelonahackathon.com/es/
 END:VEVENT
 BEGIN:VEVENT
 UID:hackathonhub-barcelona-hackathon-barcelona-2027@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:Barcelona Hackathon
@@ -77,7 +65,7 @@ URL:https://www.barcelonahackathon.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-talent-arena-ctf-2027-2027-03-01@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 SUMMARY:Talent Arena CTF 2027
@@ -88,7 +76,7 @@ URL:https://talentarena.tech/capture-the-flag/
 END:VEVENT
 BEGIN:VEVENT
 UID:hackathonhub-open-gateway-hackathon-barcelona-2027@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270304
 SUMMARY:Open Gateway Hackathon

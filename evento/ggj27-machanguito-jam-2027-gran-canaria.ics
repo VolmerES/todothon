@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GGJ27 Machanguito Jam 2027 Gran Canaria
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-01-29-ggj27-machanguito-jam-2027-gran-canaria@todothon.es
+DTSTAMP:20261215T123633Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:GGJ27 Machanguito Jam 2027 Gran Canaria
+LOCATION:Museo Elder\, Museo Elder\, Parque de Santa Catalina s/n\, Las Pal
+ mas de Gran Canaria
+DESCRIPTION:https://globalgamejam.org/jam-sites/2027/ggj27-machanguito-jam-
+ 2027-gran-canaria\n\nMás información: https://todothon.es/evento/ggj27-m
+ achanguito-jam-2027-gran-canaria
+URL:https://globalgamejam.org/jam-sites/2027/ggj27-machanguito-jam-2027-gra
+ n-canaria
+END:VEVENT
+END:VCALENDAR

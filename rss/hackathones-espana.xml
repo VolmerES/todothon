@@ -7,24 +7,6 @@
   <description>Todothon · Hackathones en España: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>Hackathon Renfe Digital</title>
-    <link>https://todothon.es/evento/hackathon-renfe-digital-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackathon-renfe-digital-2026</guid>
-    <description>14 dic 2026 · Madrid · Renfe</description>
-  </item>
-  <item>
-    <title>Hackathon IN+DEF. Hackathon de innovación abierta para la industria de la defensa</title>
-    <link>https://todothon.es/evento/hackathon-in-def-hackathon-de-innovacion-abierta-para-la-industria-de-</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackathon-in-def-hackathon-de-innovacion-abierta-para-la-industria-de-</guid>
-    <description>14–15 dic 2026 · Sevilla · Fundación EOI e ieteam_</description>
-  </item>
-  <item>
-    <title>Hack Your Gift HackNight powered by Lovable and Hanse</title>
-    <link>https://todothon.es/evento/hack-your-gift-hacknight-powered-by-lovable-and-hanse-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hack-your-gift-hacknight-powered-by-lovable-and-hanse-2026</guid>
-    <description>14 dic 2026 · Barcelona · HackBarna</description>
-  </item>
-  <item>
     <title>Hackathon Salud 2026</title>
     <link>https://todothon.es/evento/hackathon-salud-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackathon-salud-2026</guid>
@@ -89,6 +71,12 @@
     <link>https://todothon.es/evento/grok-build-hackathon-alicante-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/grok-build-hackathon-alicante-2027</guid>
     <description>20 feb 2027 · Alicante · SpaceXSI Alicante</description>
+  </item>
+  <item>
+    <title>Human AI · La Cultura del Talento</title>
+    <link>https://todothon.es/evento/human-ai-la-cultura-del-talento-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/human-ai-la-cultura-del-talento-2027</guid>
+    <description>25 feb 2027 · Madrid · Fundación Banco Sabadell, TFCoop y Solsticio</description>
   </item>
   <item>
     <title>HackUDC 2027</title>

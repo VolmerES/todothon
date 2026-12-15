@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Human AI · La Cultura del Talento
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-02-25-human-ai-la-cultura-del-talento@todothon.es
+DTSTAMP:20261215T123634Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Human AI · La Cultura del Talento
+LOCATION:Círculo de Bellas Artes\, Círculo de Bellas Artes\, Madrid
+DESCRIPTION:https://tally.so/r/Pdab0V\n\nMás información: https://todotho
+ n.es/evento/human-ai-la-cultura-del-talento-2027
+URL:https://tally.so/r/Pdab0V
+END:VEVENT
+END:VCALENDAR

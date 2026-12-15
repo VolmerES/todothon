@@ -7,12 +7,6 @@
   <description>Todothon · Hackathones en Madrid: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>Hackathon Renfe Digital</title>
-    <link>https://todothon.es/evento/hackathon-renfe-digital-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackathon-renfe-digital-2026</guid>
-    <description>14 dic 2026 · Madrid · Renfe</description>
-  </item>
-  <item>
     <title>Hackathon Salud 2026</title>
     <link>https://todothon.es/evento/hackathon-salud-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackathon-salud-2026</guid>
@@ -41,6 +35,12 @@
     <link>https://todothon.es/evento/hackuc3m-27-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackuc3m-27-2027</guid>
     <description>19 feb 2027 · Madrid · AI Student Collective Madrid y UC3M</description>
+  </item>
+  <item>
+    <title>Human AI · La Cultura del Talento</title>
+    <link>https://todothon.es/evento/human-ai-la-cultura-del-talento-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/human-ai-la-cultura-del-talento-2027</guid>
+    <description>25 feb 2027 · Madrid · Fundación Banco Sabadell, TFCoop y Solsticio</description>
   </item>
   <item>
     <title>Hack-Nation 8th Global AI Hackathon (Madrid)</title>

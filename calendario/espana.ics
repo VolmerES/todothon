@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:ia-o-camino-dos-datos-ii-datathon-universitario-udc-2026-11-25@todothon
  .es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20270204
 SUMMARY:O Camiño dos Datos (II Datathon universitario\, UDC)
@@ -18,46 +18,8 @@ DESCRIPTION:https://www.fic.udc.es/\n\nMás información: https://todothon.
 URL:https://www.fic.udc.es/
 END:VEVENT
 BEGIN:VEVENT
-UID:saraoia-2026-11-03-hackathon-renfe-digital@todothon.es
-DTSTAMP:20261214T225701Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Hackathon Renfe Digital
-LOCATION:TheCUBE Suanzes\, TheCUBE Suanzes\, Madrid
-DESCRIPTION:https://data.renfe.com/hackathon/\n\nMás información: https:/
- /todothon.es/evento/hackathon-renfe-digital-2026
-URL:https://data.renfe.com/hackathon/
-END:VEVENT
-BEGIN:VEVENT
-UID:saraoia-2026-12-14-hackathon-in-def-hackathon-de-innovacion-abierta-par
- a-la-ind@todothon.es
-DTSTAMP:20261214T225701Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261216
-SUMMARY:Hackathon IN+DEF. Hackathon de innovación abierta para la industri
- a de la defensa
-LOCATION:EOI Escuela de Organización Industrial\, EOI Escuela de Organizac
- ión Industrial\, C. Leonardo da Vinci 12\, Sevilla
-DESCRIPTION:https://in-def.netlify.app/\n\nMás información: https://todot
- hon.es/evento/hackathon-in-def-hackathon-de-innovacion-abierta-para-la-ind
- ustria-de-
-URL:https://in-def.netlify.app/
-END:VEVENT
-BEGIN:VEVENT
-UID:saraoia-2026-12-14-hack-your-gift-hacknight-powered-by-lovable-and-hans
- e@todothon.es
-DTSTAMP:20261214T225701Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Hack Your Gift HackNight powered by Lovable and Hanse
-LOCATION:Itnig\, Itnig\, C. de Pujades 100\, Barcelona
-DESCRIPTION:https://luma.com/yhqk9e81\n\nMás información: https://todotho
- n.es/evento/hack-your-gift-hacknight-powered-by-lovable-and-hanse-2026
-URL:https://luma.com/yhqk9e81
-END:VEVENT
-BEGIN:VEVENT
 UID:42-46357@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[🧳] Encuentro Comunidad Secur0 — Primer CTF Oficial
@@ -68,7 +30,7 @@ URL:http://www.42malaga.com
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-hackathon-salud-2026-2026-12-15@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Hackathon Salud 2026
@@ -79,7 +41,7 @@ URL:https://hackathonsalud.com/final-del-hackathon-salud-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:42-46295@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF
@@ -91,7 +53,7 @@ URL:http://www.42madrid.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:luma-evt-mAwrYdH3IiHarvN@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Buildathon · Crea una herramienta para tu empresa con IA
@@ -103,7 +65,7 @@ URL:https://luma.com/hg4tuyvc
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-25-etsiidia-2027@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:ETSIIdIA 2027
@@ -115,7 +77,7 @@ URL:https://etsiidia.asociacioniacus.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-global-game-jam-2027-sedes-en-espana-2027-01-25@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270201
 SUMMARY:Global Game Jam 2027 (sedes en España)
@@ -126,7 +88,7 @@ URL:https://globalgamejam.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:eventbrite-2004863390370@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:Gamejam Alicante 2027
@@ -138,8 +100,22 @@ DESCRIPTION:https://www.eventbrite.es/e/gamejam-alicante-2027-tickets-20048
 URL:https://www.eventbrite.es/e/gamejam-alicante-2027-tickets-2004863390370
 END:VEVENT
 BEGIN:VEVENT
+UID:saraoia-2027-01-29-ggj27-machanguito-jam-2027-gran-canaria@todothon.es
+DTSTAMP:20261215T123633Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:GGJ27 Machanguito Jam 2027 Gran Canaria
+LOCATION:Museo Elder\, Museo Elder\, Parque de Santa Catalina s/n\, Las Pal
+ mas de Gran Canaria
+DESCRIPTION:https://globalgamejam.org/jam-sites/2027/ggj27-machanguito-jam-
+ 2027-gran-canaria\n\nMás información: https://todothon.es/evento/ggj27-m
+ achanguito-jam-2027-gran-canaria
+URL:https://globalgamejam.org/jam-sites/2027/ggj27-machanguito-jam-2027-gra
+ n-canaria
+END:VEVENT
+BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-neapolis-emaid@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Neàpolis-EMAiD
@@ -150,7 +126,7 @@ URL:https://globalgamejam.org/jam-sites/2027/ggj27-neapolis-emaid
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-machanguito-jam-2027-tenerife@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Machanguito Jam 2027 Tenerife
@@ -164,7 +140,7 @@ URL:https://globalgamejam.org/jam-sites/2027/ggj27-machanguito-jam-2027-ten
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-jaenjam-3@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 - JaénJam 3
@@ -176,7 +152,7 @@ URL:https://globalgamejam.org/jam-sites/2027/ggj27-jaenjam-3
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-gg27-granada-jam@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GG27 - Granada Jam
@@ -188,7 +164,7 @@ URL:https://globalgamejam.org/jam-sites/2027/gg27-granada-jam
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-universidad-francisco-de-vitoria@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Universidad Francisco de Vitoria
@@ -201,7 +177,7 @@ URL:https://forms.cloud.microsoft/e/s2VspApNTX
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-gamedevs-asturias-x-esdac@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 GameDevs Asturias x ESDAC
@@ -215,7 +191,7 @@ URL:https://globalgamejam.org/jam-sites/2027/ggj27-gamedevs-asturias-x-esda
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-florida-universitaria@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Florida Universitaria
@@ -229,7 +205,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-global-game-jam-aragon-2027-sede-de-teruel@todothon.
  es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:Global Game Jam Aragón 2027 - Sede de Teruel
@@ -242,7 +218,7 @@ URL:https://aydinteractivo.unizar.es/GGJ27.php
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-sevillajam@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:GGJ27 SevillaJam
@@ -254,7 +230,7 @@ URL:https://globalgamejam.org/jam-sites/2027/ggj27-sevillajam
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-gg27-hobbypont@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:GG27 - HobbyPont
@@ -265,7 +241,7 @@ URL:https://globalgamejam.org/jam-sites/2027/gg27-hobbypont
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-gg27-gandia-game-jam@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GG27 - Gandia Game Jam
@@ -278,7 +254,7 @@ URL:https://globalgamejam.org/jam-sites/2027/gg27-gandia-game-jam
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-42-urduliz-bizkaia@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 - 42 Urduliz Bizkaia
@@ -292,7 +268,7 @@ URL:https://www.eventbrite.es/e/entradas-global-game-jam-en-42-urduliz-bizk
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-gamedev-cantabria-jam@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 - GameDev Cantabria Jam
@@ -305,7 +281,7 @@ URL:https://globalgamejam.org/jam-sites/2027/ggj27-gamedev-cantabria-jam
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-malagajam-weekend-21-global-game-jam-malaga-2027-01-29@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:MálagaJam Weekend 21 (Global Game Jam Málaga)
@@ -317,7 +293,7 @@ URL:https://malagajam.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-30-hackasturias@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:HackAsturIAs
@@ -329,7 +305,7 @@ URL:https://hackasturias.com/signup
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-ise-hackathon-2027-2027-02-02@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:ISE Hackathon 2027
@@ -341,7 +317,7 @@ URL:https://www.iseurope.org/ise-hackathon
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-06-tech-for-pets-webs-for-animal-shelters@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Tech for Pets: webs for animal shelters
@@ -353,7 +329,7 @@ URL:https://luma.com/9gpg3yth
 END:VEVENT
 BEGIN:VEVENT
 UID:luma-evt-81yLkL0OHVuUXSz@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270213
 SUMMARY:BeyondCode Hackaton
@@ -365,7 +341,7 @@ URL:https://luma.com/6hfklip9
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-12-barcelonahackathon@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:barcelonahackathon
@@ -377,7 +353,7 @@ URL:https://www.barcelonahackathon.com/es/
 END:VEVENT
 BEGIN:VEVENT
 UID:hackathonhub-barcelona-hackathon-barcelona-2027@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:Barcelona Hackathon
@@ -388,7 +364,7 @@ URL:https://www.barcelonahackathon.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-19-hackon-2027@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:HackOn 2027
@@ -400,7 +376,7 @@ URL:https://hackon.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-19-hackuc3m-27@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:HackUC3M'27
@@ -412,7 +388,7 @@ URL:https://www.hackuc3m.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-20-grok-build-hackathon-alicante@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Grok Build Hackathon Alicante
@@ -422,8 +398,19 @@ DESCRIPTION:https://luma.com/spacexai-yc1v\n\nMás información: https://to
 URL:https://luma.com/spacexai-yc1v
 END:VEVENT
 BEGIN:VEVENT
+UID:saraoia-2027-02-25-human-ai-la-cultura-del-talento@todothon.es
+DTSTAMP:20261215T123633Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Human AI · La Cultura del Talento
+LOCATION:Círculo de Bellas Artes\, Círculo de Bellas Artes\, Madrid
+DESCRIPTION:https://tally.so/r/Pdab0V\n\nMás información: https://todotho
+ n.es/evento/human-ai-la-cultura-del-talento-2027
+URL:https://tally.so/r/Pdab0V
+END:VEVENT
+BEGIN:VEVENT
 UID:saraoia-2027-02-26-hackudc-2027@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:HackUDC 2027
@@ -436,7 +423,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-27-hack-nation-8th-global-ai-hackathon-madrid@todothon.
  es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Hack-Nation 8th Global AI Hackathon (Madrid)
@@ -448,7 +435,7 @@ URL:https://luma.com/9j6zoc6n
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-talent-arena-ctf-2027-2027-03-01@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 SUMMARY:Talent Arena CTF 2027
@@ -459,7 +446,7 @@ URL:https://talentarena.tech/capture-the-flag/
 END:VEVENT
 BEGIN:VEVENT
 UID:hackathonhub-open-gateway-hackathon-barcelona-2027@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270304
 SUMMARY:Open Gateway Hackathon
@@ -471,7 +458,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ia-hackathon-resolviendo-problemas-reales-de-empresas-sesion-4-de-marzo
  -d-2027-03-04@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Hackathon: resolviendo problemas reales de empresas (sesión 4 de m
@@ -486,7 +473,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-04-16-hsil-hackathon-2027-building-high-value-health-syste
  ms-madrid@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:HSIL Hackathon 2027: Building High-Value Health Systems: Leveraging
@@ -501,7 +488,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ia-hackathon-resolviendo-problemas-reales-de-empresas-sesion-22-de-abri
  l--2027-04-22@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Hackathon: resolviendo problemas reales de empresas (sesión 22 de 
@@ -515,7 +502,7 @@ URL:https://www.urjc.es/grado/9268-hackathon-resolviendo-problemas-reales-d
 END:VEVENT
 BEGIN:VEVENT
 UID:luma-evt-lqBgUD9WX1tg5aW@todothon.es
-DTSTAMP:20261214T225701Z
+DTSTAMP:20261215T123633Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Tech Riders League | Hackathon Final
