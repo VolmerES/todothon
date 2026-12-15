@@ -1,12 +1,13 @@
 ---
 import Cartel from './Cartel.astro';
 import { TIPOS } from '../config';
-import { rangoFechas, ciudadCorta, modalidadTexto, plazoInfo, type Evento } from '../lib/formato';
+import { rangoFechas, ciudadCorta, modalidadTexto, plazoInfo, esNuevo, type Evento } from '../lib/formato';
 
 interface Props { evento: Evento }
 const { evento: e } = Astro.props;
 const tipo = TIPOS[e.tipo] || TIPOS.otro;
 const plazo = plazoInfo(e);
+const nuevo = esNuevo(e);
 const texto = [e.nombre, e.organizador, e.ciudad, ...(e.temas || []), tipo.nombre].filter(Boolean).join(' ').toLowerCase();
 ---
 <a
@@ -23,9 +24,11 @@ const texto = [e.nombre, e.organizador, e.ciudad, ...(e.temas || []), tipo.nombr
   data-gratis={e.gratis === true ? '1' : '0'}
   data-premio={e.premio ? '1' : '0'}
   data-texto={texto}
+  data-nuevo={nuevo ? '1' : '0'}
 >
   <div class="tarjeta__cartel">
     <Cartel evento={e} />
+    {nuevo && <span class="tarjeta__nuevo">Nuevo</span>}
     <span class="tarjeta__tipo" style={`background: ${tipo.color}`}>{tipo.nombre}</span>
   </div>
   <div class="tarjeta__datos">
@@ -59,6 +62,14 @@ const texto = [e.nombre, e.organizador, e.ciudad, ...(e.temas || []), tipo.nombr
     border: 2px solid var(--linea); border-radius: 999px; padding: 4px 12px;
     font-weight: 800; font-size: 14px; color: var(--sobre-color); transform: rotate(5deg);
   }
+  .tarjeta__nuevo {
+    position: absolute; z-index: 2; left: -8px; top: -10px;
+    border: 2px solid var(--linea); border-radius: 999px; padding: 3px 11px;
+    font-family: var(--mono); font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: .04em;
+    background: var(--rosa); color: var(--sobre-color); transform: rotate(-6deg); box-shadow: 2px 2px 0 var(--sombra);
+  }
+  .tarjeta:hover .tarjeta__nuevo { transform: rotate(-2deg) scale(1.08); }
+  .tarjeta__nuevo { transition: transform .3s var(--rebote); }
   .tarjeta__datos { display: flex; flex-direction: column; gap: 6px; }
   h3 { margin: 0; font-size: 21px; line-height: 1.2; font-weight: 800; overflow-wrap: anywhere; }
   p { margin: 0; }

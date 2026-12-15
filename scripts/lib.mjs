@@ -2,10 +2,28 @@
 
 export const UA = 'Todothon/0.1 (+https://todothon.es)';
 
+// Un 429 (demasiadas peticiones), un 5xx o un corte de red suelen ser pasajeros: se reintenta dos veces,
+// esperando lo que pida Retry-After (hasta un minuto) o 10 s y 30 s. Así un mal momento de itch.io o
+// del hosting no deja la ejecución del día en rojo.
+const ESPERAS = [10000, 30000];
 export async function traer(url, { json = false, cabeceras = {} } = {}) {
-  const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'es-ES,es;q=0.9,en;q=0.8', ...cabeceras } });
-  if (!r.ok) throw new Error(`${url} → HTTP ${r.status}`);
-  return json ? r.json() : r.text();
+  for (let intento = 0; ; intento++) {
+    let r;
+    try {
+      r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'es-ES,es;q=0.9,en;q=0.8', ...cabeceras } });
+    } catch (err) {
+      if (intento >= ESPERAS.length) throw err;
+      await esperar(ESPERAS[intento]);
+      continue;
+    }
+    if (r.ok) return json ? r.json() : r.text();
+    if ((r.status === 429 || r.status >= 500) && intento < ESPERAS.length) {
+      const pide = Number(r.headers.get('retry-after')) * 1000;
+      await esperar(pide > 0 ? Math.min(pide, 60000) : ESPERAS[intento]);
+      continue;
+    }
+    throw new Error(`${url} → HTTP ${r.status}`);
+  }
 }
 
 export const esperar = (ms) => new Promise((ok) => setTimeout(ok, ms));

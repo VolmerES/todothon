@@ -96,6 +96,9 @@ function ponerSlugs(eventos, reservados = new Set()) {
   }
 }
 
+// Por debajo de esto, quedarse a cero no se considera avería.
+const MIN_PARA_AVISAR = 3;
+
 async function main() {
   await mkdir(ruta('data/'), { recursive: true });
   await mkdir(ruta('src/data/'), { recursive: true });
@@ -115,8 +118,11 @@ async function main() {
       informe.avisos.push(`${f.nombre} ha fallado: ${err.message}`);
       console.error(`${f.nombre} FALLA: ${err.message}`);
     }
-    if (informe.fuentes[f.nombre] === 0 && (informePrevio.fuentes[f.nombre] || 0) > 0) {
-      informe.avisos.push(`${f.nombre} ha pasado de ${informePrevio.fuentes[f.nombre]} eventos a 0`);
+    const antes = informePrevio.fuentes[f.nombre] || 0;
+    if (informe.fuentes[f.nombre] === 0 && antes > 0) {
+      // Una fuente pequeña que pasa de 1 o 2 a 0 suele ser que su único evento ya ha pasado: no se avisa
+      // (antes dejaba la ejecución en rojo cada pocos días). Si ha fallado, el aviso de arriba salta igual.
+      if (antes >= MIN_PARA_AVISAR) informe.avisos.push(`${f.nombre} ha pasado de ${antes} eventos a 0`);
       // Para no perder sus eventos mientras se arregla, se reutilizan los de la última vez
       // (los ids de cada fuente empiezan por su nombre). El aviso salta igual.
       const deAntes = previos.filter((e) => String(e.id).startsWith(`${f.nombre}-`));
@@ -154,6 +160,18 @@ async function main() {
   await geolocalizar(todos);
   todos.sort((a, b) => (a.inicio || '9999').localeCompare(b.inicio || '9999'));
   ponerSlugs(todos, archivados);
+
+  // Primera vez que se vio cada evento (por id y por slug: al juntar duplicados el id puede cambiar).
+  // La web marca «Nuevo» los de la última tanda (ver src/lib/formato.ts). No se borra nada de aquí,
+  // para que un evento que desaparece un día y vuelve no salga como nuevo otra vez.
+  const vistos = await leerJson('data/vistos.json', {});
+  for (const e of todos) {
+    const fecha = vistos[e.id] || vistos[`slug:${e.slug}`] || hoy;
+    e.visto = fecha;
+    vistos[e.id] ??= fecha;
+    vistos[`slug:${e.slug}`] ??= fecha;
+  }
+  await writeFile(ruta('data/vistos.json'), JSON.stringify(Object.fromEntries(Object.entries(vistos).sort()), null, 1));
 
   informe.total = todos.length;
   informe.espana = todos.filter((e) => e.pais === 'ES').length;

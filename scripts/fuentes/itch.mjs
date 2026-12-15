@@ -19,7 +19,16 @@ function duracionEnDias(texto = '') {
 export async function recoger() {
   const salida = [];
   for (let pagina = 1; pagina <= 4; pagina++) {
-    const html = await traer(`https://itch.io/jams/upcoming${pagina > 1 ? `?page=${pagina}` : ''}`);
+    let html;
+    try {
+      html = await traer(`https://itch.io/jams/upcoming${pagina > 1 ? `?page=${pagina}` : ''}`);
+    } catch (err) {
+      // itch.io corta con HTTP 429 de vez en cuando. Si la primera página ya ha llegado, se sigue con lo
+      // que haya: las jams grandes salen arriba y lo que falta llegará mañana.
+      if (pagina === 1) throw err;
+      console.error(`itch: página ${pagina} sin leer (${err.message}); se sigue con ${salida.length}`);
+      break;
+    }
     const bloques = html.split('<div class="jam">').slice(1);
     if (bloques.length === 0) break;
     for (const b of bloques) {
@@ -51,7 +60,7 @@ export async function recoger() {
         urlFuente: `https://itch.io${enlace[1]}`,
       }));
     }
-    await esperar(800);
+    await esperar(3000);
   }
   return salida;
 }

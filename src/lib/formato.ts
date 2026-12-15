@@ -1,5 +1,7 @@
 // Formato de fechas y textos para las tarjetas y las fichas.
 
+import datos from '../data/eventos.json';
+
 export interface Evento {
   id: string; slug: string; nombre: string; tipo: string;
   inicio: string | null; fin: string | null; plazo: string | null;
@@ -9,6 +11,7 @@ export interface Evento {
   url: string | null; imagen: string | null; organizador: string | null;
   temas: string[]; premio: string | null; gratis: boolean | null;
   requisitos: string[]; descripcion: string | null; fuente: string; urlFuente: string | null;
+  visto?: string; // primer día en que lo encontró el recolector
 }
 
 const dia = new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'short', timeZone: 'UTC' });
@@ -72,4 +75,16 @@ export function etiquetas(e: Evento): string[] {
   if (/estudiante|universitari|student|alumn/.test(texto)) salida.push('Para estudiantes');
   if (/menores|secundaria|bachillerato|high school|13 a 18|de 14 a/.test(texto)) salida.push('Para jóvenes');
   return salida;
+}
+
+// «Nuevo»: los que entraron en la última semana con novedades. La semana se cuenta hacia atrás desde el
+// último día en que apareció algo, no desde hoy: si pasan días sin eventos nuevos, la última tanda sigue
+// marcada, y en cuanto llegan otros, los viejos la pierden.
+const DIAS_NUEVO = 7;
+const ultimoVisto = (datos as Evento[]).reduce((m, e) => (e.visto && e.visto > m ? e.visto : m), '');
+const desdeNuevo = ultimoVisto
+  ? new Date(fecha(ultimoVisto).getTime() - (DIAS_NUEVO - 1) * 86400000).toISOString().slice(0, 10)
+  : '9999';
+export function esNuevo(e: Evento): boolean {
+  return !!e.visto && e.visto >= desdeNuevo;
 }
