@@ -31,12 +31,6 @@
     <description>1 nov – 26 dic 2026 · Online · Shail &amp; Sharaf</description>
   </item>
   <item>
-    <title>ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)</title>
-    <link>https://todothon.es/evento/ml-empowerment-build-challenge-4-0-250k-in-prizes-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/ml-empowerment-build-challenge-4-0-250k-in-prizes-2026</guid>
-    <description>1 nov – 16 dic 2026 · Online · ML Empowerment Foundation</description>
-  </item>
-  <item>
     <title>HackOut! 2027</title>
     <link>https://todothon.es/evento/hackout-2027-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackout-2027-2026</guid>
@@ -223,6 +217,12 @@
     <description>21–27 dic 2026 · Online · Checkpoint</description>
   </item>
   <item>
+    <title>Larpathon</title>
+    <link>https://todothon.es/evento/larpathon-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/larpathon-2026</guid>
+    <description>22 dic 2026 · Online · Ronak Sarda</description>
+  </item>
+  <item>
     <title>12 days of AI</title>
     <link>https://todothon.es/evento/12-days-of-ai-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/12-days-of-ai-2026</guid>
@@ -259,6 +259,12 @@
     <description>6–7 ene 2027 · Online · Cyber@UC</description>
   </item>
   <item>
+    <title>LyfeHacks 2027</title>
+    <link>https://todothon.es/evento/lyfehacks-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/lyfehacks-2027</guid>
+    <description>8–10 ene 2027 · Online · Nerds Room Singapore</description>
+  </item>
+  <item>
     <title>Students in AI Build Challenge</title>
     <link>https://todothon.es/evento/students-in-ai-build-challenge-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/students-in-ai-build-challenge-2027</guid>
@@ -269,6 +275,18 @@
     <link>https://todothon.es/evento/innovation-ai-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/innovation-ai-2027</guid>
     <description>15–22 ene 2027 · Online · Butt Networks</description>
+  </item>
+  <item>
+    <title>Entropy CTF</title>
+    <link>https://todothon.es/evento/entropy-ctf-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/entropy-ctf-2027</guid>
+    <description>16–17 ene 2027 · Online · Rare Byte Hub</description>
+  </item>
+  <item>
+    <title>QUESTCON CTF 2027</title>
+    <link>https://todothon.es/evento/questcon-ctf-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/questcon-ctf-2027</guid>
+    <description>23–24 ene 2027 · Online · OWASP_PCCOE-CORE</description>
   </item>
   <item>
     <title>SunnyHacks Jan 2027</title>

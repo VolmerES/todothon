@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GLOBAL GAME JAM 2027 | 42 Barcelona
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:eventbrite-2006916658751@todothon.es
+DTSTAMP:20261216T160858Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:GLOBAL GAME JAM 2027 | 42 Barcelona
+LOCATION:42 Barcelona\, 11 Carrer d'Albert Einstein\, 08042\, Barcelona
+DESCRIPTION:https://www.eventbrite.es/e/global-game-jam-2027-42-barcelona-t
+ ickets-2006916658751\n\nMás información: https://todothon.es/evento/glob
+ al-game-jam-2027-42-barcelona
+URL:https://www.eventbrite.es/e/global-game-jam-2027-42-barcelona-tickets-2
+ 006916658751
+END:VEVENT
+END:VCALENDAR

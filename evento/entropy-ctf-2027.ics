@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Entropy CTF
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:ctftime-3544@todothon.es
+DTSTAMP:20261216T160858Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Entropy CTF
+LOCATION:Online
+DESCRIPTION:https://ctf.rarebytehub.com/events/entropy\n\nMás información
+ : https://todothon.es/evento/entropy-ctf-2027
+URL:https://ctf.rarebytehub.com/events/entropy
+END:VEVENT
+END:VCALENDAR

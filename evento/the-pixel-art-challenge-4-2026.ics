@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Pixel Art Challenge #4
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-the-pixel-art-challenge-4@todothon.es
+DTSTAMP:20261216T160858Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:The Pixel Art Challenge #4
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/the-pixel-art-challenge-4\n\nMás informaci
+ ón: https://todothon.es/evento/the-pixel-art-challenge-4-2026
+URL:https://itch.io/jam/the-pixel-art-challenge-4
+END:VEVENT
+END:VCALENDAR

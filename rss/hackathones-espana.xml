@@ -7,16 +7,16 @@
   <description>Todothon · Hackathones en España: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>Buildathon · Crea una herramienta para tu empresa con IA</title>
-    <link>https://todothon.es/evento/buildathon-crea-una-herramienta-para-tu-empresa-con-ia-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/buildathon-crea-una-herramienta-para-tu-empresa-con-ia-2026</guid>
-    <description>27 dic 2026 · Barcelona · Innovació Foment</description>
-  </item>
-  <item>
     <title>ETSIIdIA 2027</title>
     <link>https://todothon.es/evento/etsiidia-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/etsiidia-2027</guid>
     <description>25 ene 2027 · Sevilla · IACUS (asociación de IA de estudiantes de la US)</description>
+  </item>
+  <item>
+    <title>Buildathon · Crea una herramienta para tu empresa con IA</title>
+    <link>https://todothon.es/evento/buildathon-crea-una-herramienta-para-tu-empresa-con-ia-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/buildathon-crea-una-herramienta-para-tu-empresa-con-ia-2027</guid>
+    <description>27 ene 2027 · Barcelona · Innovació Foment</description>
   </item>
   <item>
     <title>HackAsturIAs</title>

@@ -7,14 +7,14 @@ X-WR-CALNAME:Buildathon · Crea una herramienta para tu empresa con IA
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:luma-evt-mAwrYdH3IiHarvN@todothon.es
-DTSTAMP:20261216T012431Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
+DTSTAMP:20261216T160858Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
 SUMMARY:Buildathon · Crea una herramienta para tu empresa con IA
 LOCATION:Foment del Treball Nacional\, Via Laietana\, 32\, Ciutat Vella\, 0
  8003 Barcelona\, España
 DESCRIPTION:https://luma.com/hg4tuyvc\n\nMás información: https://todotho
- n.es/evento/buildathon-crea-una-herramienta-para-tu-empresa-con-ia-2026
+ n.es/evento/buildathon-crea-una-herramienta-para-tu-empresa-con-ia-2027
 URL:https://luma.com/hg4tuyvc
 END:VEVENT
 END:VCALENDAR

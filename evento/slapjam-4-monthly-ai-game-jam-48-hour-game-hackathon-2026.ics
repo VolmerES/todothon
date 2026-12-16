@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Slapjam #4: Monthly AI Game Jam (48-hour game hackathon)
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-slapjam-ai-4@todothon.es
+DTSTAMP:20261216T160858Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20270101
+SUMMARY:Slapjam #4: Monthly AI Game Jam (48-hour game hackathon)
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/slapjam-ai-4\n\nMás información: https://
+ todothon.es/evento/slapjam-4-monthly-ai-game-jam-48-hour-game-hackathon-20
+ 26
+URL:https://itch.io/jam/slapjam-ai-4
+END:VEVENT
+END:VCALENDAR
