@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-16T01:20:39.458Z",
+ "fecha": "2026-12-16T16:04:53.931Z",
  "fuentes": {
-  "42": 2,
-  "devpost": 82,
+  "42": 0,
+  "devpost": 84,
   "mlh": 0,
-  "ctftime": 17,
-  "itch": 0,
-  "eventbrite": 1,
+  "ctftime": 20,
+  "itch": 13,
+  "eventbrite": 2,
   "devevents": 6,
   "GDG": 0,
   "Luma": 3,
@@ -17,8 +17,8 @@
   "Búsqueda IA": 12
  },
  "avisos": [
-  "itch ha fallado: https://itch.io/jams/upcoming → HTTP 429"
+  "42 ha fallado: https://todothon.volmer.es/api/traer.php?f=42 → HTTP 502"
  ],
- "total": 145,
- "espana": 39
+ "total": 165,
+ "espana": 40
 }
