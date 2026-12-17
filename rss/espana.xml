@@ -13,12 +13,6 @@
     <description>25 nov 2026 – 3 feb 2027 · A Coruña · Facultad de Informática de la Universidade da Coruña (UDC)</description>
   </item>
   <item>
-    <title>[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF</title>
-    <link>https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2-2</link>
-    <guid isPermaLink="true">https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2-2</guid>
-    <description>21 dic 2026 · Madrid · 42 Madrid</description>
-  </item>
-  <item>
     <title>ETSIIdIA 2027</title>
     <link>https://todothon.es/evento/etsiidia-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/etsiidia-2027</guid>
@@ -40,7 +34,7 @@
     <title>GLOBAL GAME JAM 2027 | 42 Barcelona</title>
     <link>https://todothon.es/evento/global-game-jam-2027-42-barcelona</link>
     <guid isPermaLink="true">https://todothon.es/evento/global-game-jam-2027-42-barcelona</guid>
-    <description>29–31 ene 2027 · Barcelona</description>
+    <description>29–31 ene 2027 · Barcelona · 42 Barcelona</description>
   </item>
   <item>
     <title>Gamejam Alicante 2027</title>
@@ -71,6 +65,12 @@
     <link>https://todothon.es/evento/ggj27-jaenjam-3-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/ggj27-jaenjam-3-2027</guid>
     <description>29–31 ene 2027 · Jaén · JaénJam</description>
+  </item>
+  <item>
+    <title>ZamJam 2027</title>
+    <link>https://todothon.es/evento/zamjam-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/zamjam-2027</guid>
+    <description>29 ene 2027 · Zamora · ZamJam</description>
   </item>
   <item>
     <title>GG27 - Granada Jam</title>

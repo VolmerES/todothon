@@ -145,21 +145,15 @@
     <description>10–26 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
-    <title>Meltdown Hacks</title>
-    <link>https://todothon.es/evento/meltdown-hacks-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/meltdown-hacks-2026</guid>
-    <description>10–16 dic 2026 · Online · Markham Hackers</description>
+    <title>Smart Infrastructure</title>
+    <link>https://todothon.es/evento/smart-infrastructure-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/smart-infrastructure-2026</guid>
+    <description>10–26 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
     <title>Future Materials</title>
     <link>https://todothon.es/evento/future-materials-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/future-materials-2026</guid>
-    <description>10–26 dic 2026 · Online · GlobalInnovationLeague</description>
-  </item>
-  <item>
-    <title>Smart Infrastructure</title>
-    <link>https://todothon.es/evento/smart-infrastructure-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/smart-infrastructure-2026</guid>
     <description>10–26 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
@@ -169,22 +163,10 @@
     <description>10 dic 2026 – 10 ene 2027 · Online · Open Health AI Collective</description>
   </item>
   <item>
-    <title>Arioron Think 2026</title>
-    <link>https://todothon.es/evento/arioron-think-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/arioron-think-2026</guid>
-    <description>10–17 dic 2026 · Online · Arioron</description>
-  </item>
-  <item>
     <title>OVO Hack 48</title>
     <link>https://todothon.es/evento/ovo-hack-48-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ovo-hack-48-2026</guid>
     <description>18–20 dic 2026 · Online · Ovo Talent</description>
-  </item>
-  <item>
-    <title>hack55</title>
-    <link>https://todothon.es/evento/hack55-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hack55-2026</guid>
-    <description>18–21 dic 2026 · Online · hack55</description>
   </item>
   <item>
     <title>Cosmo Hacks 2026</title>
@@ -235,16 +217,16 @@
     <description>1 ene – 1 mar 2027 · Online · JanHacks</description>
   </item>
   <item>
-    <title>Steel City Codes Healthcare Hackathon</title>
-    <link>https://todothon.es/evento/steel-city-codes-healthcare-hackathon-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/steel-city-codes-healthcare-hackathon-2027</guid>
-    <description>1–15 ene 2027 · Online · Steel City Codes</description>
-  </item>
-  <item>
     <title>MOROCCO DEV CHALLENGE 2027</title>
     <link>https://todothon.es/evento/morocco-dev-challenge-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/morocco-dev-challenge-2027</guid>
     <description>1–8 ene 2027 · Online · Independent Student Organizer</description>
+  </item>
+  <item>
+    <title>Steel City Codes Healthcare Hackathon</title>
+    <link>https://todothon.es/evento/steel-city-codes-healthcare-hackathon-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/steel-city-codes-healthcare-hackathon-2027</guid>
+    <description>1–15 ene 2027 · Online · Steel City Codes</description>
   </item>
   <item>
     <title>FrostByte</title>
@@ -305,6 +287,12 @@
     <link>https://todothon.es/evento/launchly-project-sprint-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/launchly-project-sprint-2027</guid>
     <description>27 ene – 24 feb 2027 · Online · Launchly</description>
+  </item>
+  <item>
+    <title>hack55</title>
+    <link>https://todothon.es/evento/hack55-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hack55-2027</guid>
+    <description>29 ene – 1 feb 2027 · Online · hack55</description>
   </item>
   <item>
     <title>HackTitan</title>

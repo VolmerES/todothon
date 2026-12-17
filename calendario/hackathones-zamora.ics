@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Todothon · Hackathones en Zamora
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-01-29-zamjam-2027@todothon.es
+DTSTAMP:20261217T115034Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:ZamJam 2027
+LOCATION:Synergias\, Synergias\, Calle Candelaria Ruiz del Árbol 51\, Zamo
+ ra
+DESCRIPTION:https://www.eventbrite.com/e/zamjam-2027-tickets-2004488568267\
+ n\nMás información: https://todothon.es/evento/zamjam-2027
+URL:https://www.eventbrite.com/e/zamjam-2027-tickets-2004488568267
+END:VEVENT
+END:VCALENDAR

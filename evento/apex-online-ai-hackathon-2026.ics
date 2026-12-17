@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APEX Online AI Hackathon 2026
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devevents-apex-online-ai-hackathon-2026-2026-12-14@todothon.es
+DTSTAMP:20261217T115034Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261227
+SUMMARY:APEX Online AI Hackathon 2026
+LOCATION:Online
+DESCRIPTION:https://dev.events/conferences/apex-online-ai-hackathon-2026-4n
+ n2t-a\n\nMás información: https://todothon.es/evento/apex-online-ai-hack
+ athon-2026
+URL:https://dev.events/conferences/apex-online-ai-hackathon-2026-4nn2t-a
+END:VEVENT
+END:VCALENDAR

@@ -283,10 +283,10 @@
     <description>10–26 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
-    <title>Meltdown Hacks</title>
-    <link>https://todothon.es/evento/meltdown-hacks-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/meltdown-hacks-2026</guid>
-    <description>10–16 dic 2026 · Online · Markham Hackers</description>
+    <title>Smart Infrastructure</title>
+    <link>https://todothon.es/evento/smart-infrastructure-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/smart-infrastructure-2026</guid>
+    <description>10–26 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
     <title>Future Materials</title>
@@ -295,22 +295,10 @@
     <description>10–26 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
-    <title>Smart Infrastructure</title>
-    <link>https://todothon.es/evento/smart-infrastructure-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/smart-infrastructure-2026</guid>
-    <description>10–26 dic 2026 · Online · GlobalInnovationLeague</description>
-  </item>
-  <item>
     <title>AI in Finance: Investing &amp; Financial Decisions</title>
     <link>https://todothon.es/evento/ai-in-finance-investing-financial-decisions-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-in-finance-investing-financial-decisions-2026</guid>
     <description>10 dic 2026 – 10 ene 2027 · Online · Open Health AI Collective</description>
-  </item>
-  <item>
-    <title>Arioron Think 2026</title>
-    <link>https://todothon.es/evento/arioron-think-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/arioron-think-2026</guid>
-    <description>10–17 dic 2026 · Online · Arioron</description>
   </item>
   <item>
     <title>NeuroAI Hackathon</title>
@@ -325,6 +313,12 @@
     <description>14 dic 2026 – 17 ene 2027 · Online · Syntax Hacks Team</description>
   </item>
   <item>
+    <title>APEX Online AI Hackathon 2026</title>
+    <link>https://todothon.es/evento/apex-online-ai-hackathon-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/apex-online-ai-hackathon-2026</guid>
+    <description>14–26 dic 2026 · Online</description>
+  </item>
+  <item>
     <title>Game Jam No te hagas rosca 2027</title>
     <link>https://todothon.es/evento/game-jam-no-te-hagas-rosca-2027-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/game-jam-no-te-hagas-rosca-2027-2026</guid>
@@ -335,6 +329,12 @@
     <link>https://todothon.es/evento/ai-agentathon-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-agentathon-2026</guid>
     <description>16 dic 2026 – 18 ene 2027 · Online · Artificial Intelligence Society</description>
+  </item>
+  <item>
+    <title>Bytex Open-Source Trading Engine Hackathon</title>
+    <link>https://todothon.es/evento/bytex-open-source-trading-engine-hackathon-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/bytex-open-source-trading-engine-hackathon-2026</guid>
+    <description>16 dic 2026 – 6 ene 2027 · Online</description>
   </item>
   <item>
     <title>BSides Algiers 2026</title>
@@ -353,12 +353,6 @@
     <link>https://todothon.es/evento/ovo-hack-48-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ovo-hack-48-2026</guid>
     <description>18–20 dic 2026 · Online · Ovo Talent</description>
-  </item>
-  <item>
-    <title>hack55</title>
-    <link>https://todothon.es/evento/hack55-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hack55-2026</guid>
-    <description>18–21 dic 2026 · Online · hack55</description>
   </item>
   <item>
     <title>TOY BOX JAM 2026</title>
@@ -427,12 +421,6 @@
     <description>21–27 dic 2026 · Online · Checkpoint</description>
   </item>
   <item>
-    <title>[ 🔒 NETRUNNERS ] Práctica semanal de hacking CTF</title>
-    <link>https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2-2</link>
-    <guid isPermaLink="true">https://todothon.es/evento/netrunners-practica-semanal-de-hacking-ctf-2026-2-2</guid>
-    <description>21 dic 2026 · Madrid · 42 Madrid</description>
-  </item>
-  <item>
     <title>Larpathon</title>
     <link>https://todothon.es/evento/larpathon-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/larpathon-2026</guid>
@@ -499,16 +487,16 @@
     <description>1 ene – 1 mar 2027 · Online · JanHacks</description>
   </item>
   <item>
-    <title>Steel City Codes Healthcare Hackathon</title>
-    <link>https://todothon.es/evento/steel-city-codes-healthcare-hackathon-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/steel-city-codes-healthcare-hackathon-2027</guid>
-    <description>1–15 ene 2027 · Online · Steel City Codes</description>
-  </item>
-  <item>
     <title>MOROCCO DEV CHALLENGE 2027</title>
     <link>https://todothon.es/evento/morocco-dev-challenge-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/morocco-dev-challenge-2027</guid>
     <description>1–8 ene 2027 · Online · Independent Student Organizer</description>
+  </item>
+  <item>
+    <title>Steel City Codes Healthcare Hackathon</title>
+    <link>https://todothon.es/evento/steel-city-codes-healthcare-hackathon-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/steel-city-codes-healthcare-hackathon-2027</guid>
+    <description>1–15 ene 2027 · Online · Steel City Codes</description>
   </item>
   <item>
     <title>GDKO 2027 Round 1</title>
@@ -605,6 +593,18 @@
     <link>https://todothon.es/evento/entropy-ctf-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/entropy-ctf-2027</guid>
     <description>16–17 ene 2027 · Online · Rare Byte Hub</description>
+  </item>
+  <item>
+    <title>Sycora AI Hackathon</title>
+    <link>https://todothon.es/evento/sycora-ai-hackathon-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/sycora-ai-hackathon-2027</guid>
+    <description>16–31 ene 2027 · Online</description>
+  </item>
+  <item>
+    <title>Teens in AI Global AI Techathon 2027 - Shape What’s Next</title>
+    <link>https://todothon.es/evento/teens-in-ai-global-ai-techathon-2027-shape-what-s-next</link>
+    <guid isPermaLink="true">https://todothon.es/evento/teens-in-ai-global-ai-techathon-2027-shape-what-s-next</guid>
+    <description>18 ene – 22 abr 2027 · Online</description>
   </item>
 </channel>
 </rss>

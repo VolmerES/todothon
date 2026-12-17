@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bytex Open-Source Trading Engine Hackathon
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devevents-bytex-open-source-trading-engine-hackathon-2026-12-16@todotho
+ n.es
+DTSTAMP:20261217T115034Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270107
+SUMMARY:Bytex Open-Source Trading Engine Hackathon
+LOCATION:Online
+DESCRIPTION:https://dev.events/conferences/bytex-open-source-trading-engine
+ -hackathon-esg3j5p2\n\nMás información: https://todothon.es/evento/bytex
+ -open-source-trading-engine-hackathon-2026
+URL:https://dev.events/conferences/bytex-open-source-trading-engine-hackath
+ on-esg3j5p2
+END:VEVENT
+END:VCALENDAR

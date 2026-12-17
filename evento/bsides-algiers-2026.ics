@@ -7,13 +7,13 @@ X-WR-CALNAME:BSides Algiers 2026
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:ctftime-3475@todothon.es
-DTSTAMP:20261216T160858Z
+DTSTAMP:20261217T115034Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261220
 SUMMARY:BSides Algiers 2026
 LOCATION:Online
-DESCRIPTION:https://bsides-algiers-2k26.shellmates.club/\n\nMás informaci
- ón: https://todothon.es/evento/bsides-algiers-2026
-URL:https://bsides-algiers-2k26.shellmates.club/
+DESCRIPTION:https://bsides.shellmates.club/\n\nMás información: https://t
+ odothon.es/evento/bsides-algiers-2026
+URL:https://bsides.shellmates.club/
 END:VEVENT
 END:VCALENDAR
