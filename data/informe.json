@@ -1,24 +1,24 @@
 {
- "fecha": "2026-12-18T11:26:47.953Z",
+ "fecha": "2026-12-19T10:51:54.374Z",
  "fuentes": {
   "42": 0,
-  "devpost": 80,
+  "devpost": 78,
   "mlh": 0,
   "ctftime": 19,
-  "itch": 12,
+  "itch": 10,
   "eventbrite": 2,
   "devevents": 8,
   "GDG": 0,
   "Luma": 3,
   "Meetup": 0,
   "saraoia": 33,
-  "Hackathon Hub": 6,
+  "Hackathon Hub": 14,
   "manuales": 3,
   "Búsqueda IA": 12
  },
  "avisos": [
   "42 ha fallado: https://todothon.volmer.es/api/traer.php?f=42 → HTTP 502"
  ],
- "total": 161,
+ "total": 156,
  "espana": 40
 }
