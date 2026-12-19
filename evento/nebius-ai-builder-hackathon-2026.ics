@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nebius AI Builder Hackathon
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32197@todothon.es
+DTSTAMP:20261219T105606Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270312
+SUMMARY:Nebius AI Builder Hackathon
+LOCATION:Online
+DESCRIPTION:https://nebiusaibuilderhackathon.devpost.com/\n\nMás informaci
+ ón: https://todothon.es/evento/nebius-ai-builder-hackathon-2026
+URL:https://nebiusaibuilderhackathon.devpost.com/
+END:VEVENT
+END:VCALENDAR
