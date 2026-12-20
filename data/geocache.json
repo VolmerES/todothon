@@ -132,5 +132,12 @@
  "ULab, ULab, Plaça de San Cristóbal, 14, Alicante": null,
  "Museo Elder, Museo Elder, Parque de Santa Catalina s/n, Las Palmas de Gran Canaria": null,
  "Círculo de Bellas Artes, Círculo de Bellas Artes, Madrid": null,
- "Synergias, Synergias, Calle Candelaria Ruiz del Árbol 51, Zamora": null
+ "Synergias, Synergias, Calle Candelaria Ruiz del Árbol 51, Zamora": null,
+ "U-tad, U-tad, Calle Playa de Liencres 2 bis, Edificio Madrid, Madrid": null,
+ "Swiss Business School Barcelona Campus, Swiss Business School Barcelona Campus, Barcelona": null,
+ "Valencia, Valencia": {
+  "lat": 39.4697065,
+  "lon": -0.3763353,
+  "nombre": "València, Comarca de València, València / Valencia, Comunitat Valenciana, España"
+ }
 }
