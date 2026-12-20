@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:START Barcelona
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-02-20-start-barcelona@todothon.es
+DTSTAMP:20261220T110435Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:START Barcelona
+LOCATION:Swiss Business School Barcelona Campus\, Swiss Business School Bar
+ celona Campus\, Barcelona
+DESCRIPTION:https://hackleague.org/\n\nMás información: https://todothon.
+ es/evento/start-barcelona-2027
+URL:https://hackleague.org/
+END:VEVENT
+END:VCALENDAR

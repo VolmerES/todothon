@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VibeGame — AI Game Jam #1
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-vibegame-ai-game-jam-1@todothon.es
+DTSTAMP:20261220T110435Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:VibeGame — AI Game Jam #1
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/vibegame-ai-game-jam-1\n\nMás información
+ : https://todothon.es/evento/vibegame-ai-game-jam-1-2027
+URL:https://itch.io/jam/vibegame-ai-game-jam-1
+END:VEVENT
+END:VCALENDAR

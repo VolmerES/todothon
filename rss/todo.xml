@@ -31,12 +31,6 @@
     <description>23 ago 2026 – 2 ene 2027 · Online · Binnovative</description>
   </item>
   <item>
-    <title>Cortensor Hackathon #5</title>
-    <link>https://todothon.es/evento/cortensor-hackathon-5-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/cortensor-hackathon-5-2026</guid>
-    <description>16 oct – 19 dic 2026 · Online</description>
-  </item>
-  <item>
     <title>AccessED Hacks</title>
     <link>https://todothon.es/evento/accessed-hacks-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/accessed-hacks-2026</guid>
@@ -124,7 +118,7 @@
     <title>Global Perceive Drawing Challenge  </title>
     <link>https://todothon.es/evento/global-perceive-drawing-challenge-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/global-perceive-drawing-challenge-2026</guid>
-    <description>23 nov – 20 dic 2026 · Online · Perceive</description>
+    <description>23 nov – 26 dic 2026 · Online · Perceive</description>
   </item>
   <item>
     <title>O Camiño dos Datos (II Datathon universitario, UDC)</title>
@@ -149,12 +143,6 @@
     <link>https://todothon.es/evento/global-open-source-competition-elite-coders-winter-of-code-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/global-open-source-competition-elite-coders-winter-of-code-2026</guid>
     <description>29 nov – 31 dic 2026 · Online · elite coders</description>
-  </item>
-  <item>
-    <title>STEM For Tomorrow</title>
-    <link>https://todothon.es/evento/stem-for-tomorrow-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/stem-for-tomorrow-2026</guid>
-    <description>30 nov – 20 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
     <title>Twilio Voice AI Hackathon</title>
@@ -313,28 +301,22 @@
     <description>18–20 dic 2026 · Online · Ovo Talent</description>
   </item>
   <item>
-    <title>CodeTheCure Winter Hackathon: Advancing the Future of Oncology</title>
-    <link>https://todothon.es/evento/codethecure-winter-hackathon-advancing-the-future-of-oncology-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/codethecure-winter-hackathon-advancing-the-future-of-oncology-2026</guid>
-    <description>19 dic 2026 – 6 ene 2027 · Online · CodeTheCure</description>
-  </item>
-  <item>
     <title>Cosmo Hacks 2026</title>
     <link>https://todothon.es/evento/cosmo-hacks-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/cosmo-hacks-2026</guid>
     <description>19 dic 2026 – 18 ene 2027 · Online · Cosmo Hacks</description>
   </item>
   <item>
-    <title>BackdoorCTF 2026</title>
-    <link>https://todothon.es/evento/backdoorctf-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/backdoorctf-2026</guid>
-    <description>19–20 dic 2026 · Online · InfoSecIITR</description>
+    <title>CodeTheCure Winter Hackathon: Advancing the Future of Oncology</title>
+    <link>https://todothon.es/evento/codethecure-winter-hackathon-advancing-the-future-of-oncology-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/codethecure-winter-hackathon-advancing-the-future-of-oncology-2026</guid>
+    <description>19 dic 2026 – 6 ene 2027 · Online · CodeTheCure</description>
   </item>
   <item>
-    <title>WINTER BOB GAME JAM 2026</title>
-    <link>https://todothon.es/evento/winter-bob-game-jam-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/winter-bob-game-jam-2026</guid>
-    <description>19–26 dic 2026 · Online · EHG | bob studios</description>
+    <title>AQX Sports Analytics Data Bowl 5.0</title>
+    <link>https://todothon.es/evento/aqx-sports-analytics-data-bowl-5-0-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/aqx-sports-analytics-data-bowl-5-0-2026</guid>
+    <description>20 dic 2026 – 5 ene 2027 · Online · Devpost</description>
   </item>
   <item>
     <title>ForgeHacks December 2026</title>
@@ -355,10 +337,10 @@
     <description>20–30 dic 2026 · Online · Hyperlattice</description>
   </item>
   <item>
-    <title>Sherlock&apos;d CTF 2026 Qualifiers</title>
-    <link>https://todothon.es/evento/sherlock-d-ctf-2026-qualifiers</link>
-    <guid isPermaLink="true">https://todothon.es/evento/sherlock-d-ctf-2026-qualifiers</guid>
-    <description>20 dic 2026 · Online · GDG RVCE</description>
+    <title>Global Mathematical Modeling &amp; Innovation Challenge</title>
+    <link>https://todothon.es/evento/global-mathematical-modeling-innovation-challenge-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/global-mathematical-modeling-innovation-challenge-2026</guid>
+    <description>20–27 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
     <title>checkpoint x lineage — unfinished business</title>
@@ -383,6 +365,18 @@
     <link>https://todothon.es/evento/idkthectf-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/idkthectf-2026</guid>
     <description>26–28 dic 2026 · Online · idktheflag</description>
+  </item>
+  <item>
+    <title>BYPASS CTF 2026–27 Qualifiers</title>
+    <link>https://todothon.es/evento/bypass-ctf-2026-27-qualifiers</link>
+    <guid isPermaLink="true">https://todothon.es/evento/bypass-ctf-2026-27-qualifiers</guid>
+    <description>26–27 dic 2026 · Online · ISDF AIT</description>
+  </item>
+  <item>
+    <title>Micro Jam 072: Constellations ($350+ Prizes)</title>
+    <link>https://todothon.es/evento/micro-jam-072-constellations-350-prizes-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/micro-jam-072-constellations-350-prizes-2026</guid>
+    <description>26–28 dic 2026 · Online · tommy</description>
   </item>
   <item>
     <title>ASIS CTF Finals 2026</title>
@@ -419,6 +413,12 @@
     <link>https://todothon.es/evento/10-0000-cash-prize-gdc-2027-tripothon-s1-5-game-jam-chapter-zero-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/10-0000-cash-prize-gdc-2027-tripothon-s1-5-game-jam-chapter-zero-2026</guid>
     <description>31 dic 2026 – 30 ene 2027 · Online · Tripoai</description>
+  </item>
+  <item>
+    <title>2027 Annual Jam</title>
+    <link>https://todothon.es/evento/2027-annual-jam-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/2027-annual-jam-2026</guid>
+    <description>31 dic 2026 – 30 dic 2027 · Online · Infiland</description>
   </item>
   <item>
     <title>MACHINE AGE</title>
@@ -463,6 +463,12 @@
     <description>2–3 ene 2027 · Online · GaianSpace</description>
   </item>
   <item>
+    <title>Club Club Jam Jam 2 | $5,800+ in prizes, GDC Passes</title>
+    <link>https://todothon.es/evento/club-club-jam-jam-2-5-800-in-prizes-gdc-passes-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/club-club-jam-jam-2-5-800-in-prizes-gdc-passes-2027</guid>
+    <description>3–10 ene 2027 · Online · Game Dev Club Club</description>
+  </item>
+  <item>
     <title>BearcatCTF 2027</title>
     <link>https://todothon.es/evento/bearcatctf-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/bearcatctf-2027</guid>
@@ -505,10 +511,10 @@
     <description>9–11 ene 2027 · Online · UofTCTF</description>
   </item>
   <item>
-    <title>Comfy Jam: Winter🗻</title>
-    <link>https://todothon.es/evento/comfy-jam-winter-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/comfy-jam-winter-2027</guid>
-    <description>9–23 ene 2027 · Online · Macrow</description>
+    <title>New Year CTF 2027</title>
+    <link>https://todothon.es/evento/new-year-ctf-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/new-year-ctf-2027</guid>
+    <description>9–10 ene 2027 · Online · Beavers0</description>
   </item>
   <item>
     <title>Queble&apos;s Jam - 2027 ($100 prize)</title>
@@ -517,10 +523,22 @@
     <description>9–17 ene 2027 · Online · Queble</description>
   </item>
   <item>
+    <title>Comfy Jam: Winter🗻</title>
+    <link>https://todothon.es/evento/comfy-jam-winter-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/comfy-jam-winter-2027</guid>
+    <description>9–23 ene 2027 · Online · Macrow</description>
+  </item>
+  <item>
     <title>MEAT on MARS ($1000 in prizes)</title>
     <link>https://todothon.es/evento/meat-on-mars-1000-in-prizes-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/meat-on-mars-1000-in-prizes-2027</guid>
     <description>9–13 ene 2027 · Online · Clean Meat Alliance</description>
+  </item>
+  <item>
+    <title>VibeGame — AI Game Jam #1</title>
+    <link>https://todothon.es/evento/vibegame-ai-game-jam-1-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/vibegame-ai-game-jam-1-2027</guid>
+    <description>14–17 ene 2027 · Online · Vibe_On</description>
   </item>
   <item>
     <title>Innovation AI</title>
@@ -559,6 +577,12 @@
     <description>20–23 ene 2027 · Online · women in data</description>
   </item>
   <item>
+    <title>JerseyJam</title>
+    <link>https://todothon.es/evento/jerseyjam-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/jerseyjam-2027</guid>
+    <description>23–30 ene 2027 · Online · NJhackers</description>
+  </item>
+  <item>
     <title>QUESTCON CTF 2027</title>
     <link>https://todothon.es/evento/questcon-ctf-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/questcon-ctf-2027</guid>
@@ -581,30 +605,6 @@
     <link>https://todothon.es/evento/global-game-jam-2027-sedes-en-espana</link>
     <guid isPermaLink="true">https://todothon.es/evento/global-game-jam-2027-sedes-en-espana</guid>
     <description>25–31 ene 2027 · Lugar por confirmar · Global Game Jam, Inc.</description>
-  </item>
-  <item>
-    <title>GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships &amp; Prizes</title>
-    <link>https://todothon.es/evento/gnec-hackathon-2027-winter-compete-for-un-affiliated-ngo-internships-p</link>
-    <guid isPermaLink="true">https://todothon.es/evento/gnec-hackathon-2027-winter-compete-for-un-affiliated-ngo-internships-p</guid>
-    <description>26 ene – 26 mar 2027 · Online · Global NGO Executive Committee</description>
-  </item>
-  <item>
-    <title>Rawstrix CTF 2027</title>
-    <link>https://todothon.es/evento/rawstrix-ctf-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/rawstrix-ctf-2027</guid>
-    <description>26–27 ene 2027 · Online · Rawstrix CTF</description>
-  </item>
-  <item>
-    <title>Launchly Project Sprint</title>
-    <link>https://todothon.es/evento/launchly-project-sprint-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/launchly-project-sprint-2027</guid>
-    <description>27 ene – 24 feb 2027 · Online · Launchly</description>
-  </item>
-  <item>
-    <title>Buildathon · Crea una herramienta para tu empresa con IA</title>
-    <link>https://todothon.es/evento/buildathon-crea-una-herramienta-para-tu-empresa-con-ia-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/buildathon-crea-una-herramienta-para-tu-empresa-con-ia-2027</guid>
-    <description>27 ene 2027 · Barcelona · Innovació Foment</description>
   </item>
 </channel>
 </rss>

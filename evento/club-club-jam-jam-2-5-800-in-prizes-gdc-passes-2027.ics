@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Club Club Jam Jam 2 | $5\,800+ in prizes\, GDC Passes
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-club-club-jam-jam-2@todothon.es
+DTSTAMP:20261220T110434Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270111
+SUMMARY:Club Club Jam Jam 2 | $5\,800+ in prizes\, GDC Passes
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/club-club-jam-jam-2\n\nMás información: h
+ ttps://todothon.es/evento/club-club-jam-jam-2-5-800-in-prizes-gdc-passes-2
+ 027
+URL:https://itch.io/jam/club-club-jam-jam-2
+END:VEVENT
+END:VCALENDAR

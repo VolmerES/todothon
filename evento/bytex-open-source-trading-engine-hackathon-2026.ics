@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:devevents-bytex-open-source-trading-engine-hackathon-2026-12-16@todotho
  n.es
-DTSTAMP:20261219T105606Z
+DTSTAMP:20261220T110434Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20270107
 SUMMARY:Bytex Open-Source Trading Engine Hackathon

@@ -7,7 +7,7 @@ X-WR-CALNAME:Todothon · Hackathones en Valencia
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-florida-universitaria@todothon.es
-DTSTAMP:20261219T105606Z
+DTSTAMP:20261220T110434Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Florida Universitaria
@@ -20,7 +20,7 @@ URL:https://globalgamejam.org/jam-sites/2027/ggj27-florida-universitaria
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-gg27-gandia-game-jam@todothon.es
-DTSTAMP:20261219T105606Z
+DTSTAMP:20261220T110434Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GG27 - Gandia Game Jam
@@ -30,5 +30,17 @@ LOCATION:Escuela Politécnica Superior de Gandia (UPV)\, Escuela Politécni
 DESCRIPTION:https://globalgamejam.org/jam-sites/2027/gg27-gandia-game-jam\n
  \nMás información: https://todothon.es/evento/gg27-gandia-game-jam-2027
 URL:https://globalgamejam.org/jam-sites/2027/gg27-gandia-game-jam
+END:VEVENT
+BEGIN:VEVENT
+UID:hackathonhub-techstars-startup-weekend-valencia-valencia-2027@todothon.
+ es
+DTSTAMP:20261220T110434Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Techstars Startup Weekend Valencia
+LOCATION:Valencia\, Valencia
+DESCRIPTION:https://startupweekendvalencia.com/\n\nMás información: https
+ ://todothon.es/evento/techstars-startup-weekend-valencia-2027
+URL:https://startupweekendvalencia.com/
 END:VEVENT
 END:VCALENDAR

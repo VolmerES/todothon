@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Year CTF 2027
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:ctftime-3549@todothon.es
+DTSTAMP:20261220T110435Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:New Year CTF 2027
+LOCATION:Online
+DESCRIPTION:http://ctf-spcs.mf.grsu.by/\n\nMás información: https://todot
+ hon.es/evento/new-year-ctf-2027
+URL:http://ctf-spcs.mf.grsu.by/
+END:VEVENT
+END:VCALENDAR

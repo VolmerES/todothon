@@ -6,21 +6,24 @@ METHOD:PUBLISH
 X-WR-CALNAME:Todothon · Hackathones en Madrid
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:saraoia-2027-01-29-ggj27-universidad-francisco-de-vitoria@todothon.es
-DTSTAMP:20261219T105606Z
+UID:saraoia-2027-01-29-ggj27-u-tad-centro-universitario-de-tecnologia-y-art
+ e-digita@todothon.es
+DTSTAMP:20261220T110434Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
-SUMMARY:GGJ27 Universidad Francisco de Vitoria
-LOCATION:Universidad Francisco de Vitoria\, Universidad Francisco de Vitori
- a\, Edificio H\, primera planta\, Ctra. Pozuelo-Majadahonda km 1\,800\, Ma
- drid
-DESCRIPTION:https://forms.cloud.microsoft/e/s2VspApNTX\n\nMás información
- : https://todothon.es/evento/ggj27-universidad-francisco-de-vitoria-2027
-URL:https://forms.cloud.microsoft/e/s2VspApNTX
+SUMMARY:GGJ27 U-tad Centro Universitario de Tecnología y Arte Digital
+LOCATION:U-tad\, U-tad\, Calle Playa de Liencres 2 bis\, Edificio Madrid\, 
+ Madrid
+DESCRIPTION:https://globalgamejam.org/jam-sites/2027/ggj27-u-tad-centro-uni
+ versitario-de-tecnologia-y-arte-digital\n\nMás información: https://todo
+ thon.es/evento/ggj27-u-tad-centro-universitario-de-tecnologia-y-arte-digit
+ al-2027
+URL:https://globalgamejam.org/jam-sites/2027/ggj27-u-tad-centro-universitar
+ io-de-tecnologia-y-arte-digital
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-19-hackon-2027@todothon.es
-DTSTAMP:20261219T105606Z
+DTSTAMP:20261220T110434Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:HackOn 2027
@@ -32,7 +35,7 @@ URL:https://hackon.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-19-hackuc3m-27@todothon.es
-DTSTAMP:20261219T105606Z
+DTSTAMP:20261220T110434Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:HackUC3M'27
@@ -44,7 +47,7 @@ URL:https://www.hackuc3m.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-25-human-ai-la-cultura-del-talento@todothon.es
-DTSTAMP:20261219T105606Z
+DTSTAMP:20261220T110434Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Human AI · La Cultura del Talento
@@ -56,7 +59,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-27-hack-nation-8th-global-ai-hackathon-madrid@todothon.
  es
-DTSTAMP:20261219T105606Z
+DTSTAMP:20261220T110434Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Hack-Nation 8th Global AI Hackathon (Madrid)
@@ -69,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-04-16-hsil-hackathon-2027-building-high-value-health-syste
  ms-madrid@todothon.es
-DTSTAMP:20261219T105606Z
+DTSTAMP:20261220T110434Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:HSIL Hackathon 2027: Building High-Value Health Systems: Leveraging
@@ -83,7 +86,7 @@ URL:https://airtable.com/appNA0PjzuuL7gcjs/pagyDjANA7F1fJYcV/form
 END:VEVENT
 BEGIN:VEVENT
 UID:luma-evt-lqBgUD9WX1tg5aW@todothon.es
-DTSTAMP:20261219T105606Z
+DTSTAMP:20261220T110434Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Tech Riders League | Hackathon Final

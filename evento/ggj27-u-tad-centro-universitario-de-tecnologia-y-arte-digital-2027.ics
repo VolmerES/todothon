@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GGJ27 U-tad Centro Universitario de Tecnología y Arte Digital
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-01-29-ggj27-u-tad-centro-universitario-de-tecnologia-y-art
+ e-digita@todothon.es
+DTSTAMP:20261220T110435Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:GGJ27 U-tad Centro Universitario de Tecnología y Arte Digital
+LOCATION:U-tad\, U-tad\, Calle Playa de Liencres 2 bis\, Edificio Madrid\, 
+ Madrid
+DESCRIPTION:https://globalgamejam.org/jam-sites/2027/ggj27-u-tad-centro-uni
+ versitario-de-tecnologia-y-arte-digital\n\nMás información: https://todo
+ thon.es/evento/ggj27-u-tad-centro-universitario-de-tecnologia-y-arte-digit
+ al-2027
+URL:https://globalgamejam.org/jam-sites/2027/ggj27-u-tad-centro-universitar
+ io-de-tecnologia-y-arte-digital
+END:VEVENT
+END:VCALENDAR

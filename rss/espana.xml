@@ -55,6 +55,12 @@
     <description>29–31 ene 2027 · Barcelona · Neàpolis y EMAiD</description>
   </item>
   <item>
+    <title>GGJ27 U-tad Centro Universitario de Tecnología y Arte Digital</title>
+    <link>https://todothon.es/evento/ggj27-u-tad-centro-universitario-de-tecnologia-y-arte-digital-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/ggj27-u-tad-centro-universitario-de-tecnologia-y-arte-digital-2027</guid>
+    <description>29–31 ene 2027 · Madrid · U-tad</description>
+  </item>
+  <item>
     <title>GGJ27 Machanguito Jam 2027 Tenerife</title>
     <link>https://todothon.es/evento/ggj27-machanguito-jam-2027-tenerife</link>
     <guid isPermaLink="true">https://todothon.es/evento/ggj27-machanguito-jam-2027-tenerife</guid>
@@ -77,12 +83,6 @@
     <link>https://todothon.es/evento/gg27-granada-jam-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/gg27-granada-jam-2027</guid>
     <description>29–31 ene 2027 · Granada · Granada Jam</description>
-  </item>
-  <item>
-    <title>GGJ27 Universidad Francisco de Vitoria</title>
-    <link>https://todothon.es/evento/ggj27-universidad-francisco-de-vitoria-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/ggj27-universidad-francisco-de-vitoria-2027</guid>
-    <description>29–31 ene 2027 · Madrid · Grado en Creación y Narración de Videojuegos (UFV)</description>
   </item>
   <item>
     <title>GGJ27 GameDevs Asturias x ESDAC</title>
@@ -172,7 +172,7 @@
     <title>Barcelona Hackathon</title>
     <link>https://todothon.es/evento/barcelona-hackathon-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/barcelona-hackathon-2027</guid>
-    <description>12–14 feb 2027 · Barcelona · barcelonahackathon</description>
+    <description>12–14 feb 2027 · Barcelona · BarcelonaHackathon</description>
   </item>
   <item>
     <title>HackOn 2027</title>
@@ -185,6 +185,18 @@
     <link>https://todothon.es/evento/hackuc3m-27-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackuc3m-27-2027</guid>
     <description>19 feb 2027 · Madrid · AI Student Collective Madrid y UC3M</description>
+  </item>
+  <item>
+    <title>Techstars Startup Weekend Valencia</title>
+    <link>https://todothon.es/evento/techstars-startup-weekend-valencia-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/techstars-startup-weekend-valencia-2027</guid>
+    <description>19–21 feb 2027 · Valencia · LLUMYNOS</description>
+  </item>
+  <item>
+    <title>START Barcelona</title>
+    <link>https://todothon.es/evento/start-barcelona-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/start-barcelona-2027</guid>
+    <description>20–21 feb 2027 · Barcelona · START Hack League</description>
   </item>
   <item>
     <title>Grok Build Hackathon Alicante</title>

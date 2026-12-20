@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AQX Sports Analytics Data Bowl 5.0
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32430@todothon.es
+DTSTAMP:20261220T110434Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270106
+SUMMARY:AQX Sports Analytics Data Bowl 5.0
+LOCATION:Online
+DESCRIPTION:https://aqxanalyticsfive.devpost.com/\n\nMás información: htt
+ ps://todothon.es/evento/aqx-sports-analytics-data-bowl-5-0-2026
+URL:https://aqxanalyticsfive.devpost.com/
+END:VEVENT
+END:VCALENDAR

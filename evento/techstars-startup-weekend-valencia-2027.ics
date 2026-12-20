@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Techstars Startup Weekend Valencia
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:hackathonhub-techstars-startup-weekend-valencia-valencia-2027@todothon.
+ es
+DTSTAMP:20261220T110435Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Techstars Startup Weekend Valencia
+LOCATION:Valencia\, Valencia
+DESCRIPTION:https://startupweekendvalencia.com/\n\nMás información: https
+ ://todothon.es/evento/techstars-startup-weekend-valencia-2027
+URL:https://startupweekendvalencia.com/
+END:VEVENT
+END:VCALENDAR
