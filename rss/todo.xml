@@ -331,12 +331,6 @@
     <description>21–27 dic 2026 · Online · Checkpoint</description>
   </item>
   <item>
-    <title>Nexa Mini Jams</title>
-    <link>https://todothon.es/evento/nexa-mini-jams-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/nexa-mini-jams-2026</guid>
-    <description>21 dic 2026 – 30 nov 2027 · Online · Nexa Play</description>
-  </item>
-  <item>
     <title>Larpathon</title>
     <link>https://todothon.es/evento/larpathon-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/larpathon-2026</guid>
@@ -397,16 +391,16 @@
     <description>31 dic 2026 · Online · HoustonHacks2026</description>
   </item>
   <item>
-    <title>[$10,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero</title>
-    <link>https://todothon.es/evento/10-0000-cash-prize-gdc-2027-tripothon-s1-5-game-jam-chapter-zero-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/10-0000-cash-prize-gdc-2027-tripothon-s1-5-game-jam-chapter-zero-2026</guid>
-    <description>31 dic 2026 – 30 ene 2027 · Online · Tripoai</description>
-  </item>
-  <item>
     <title>2027 Annual Jam</title>
     <link>https://todothon.es/evento/2027-annual-jam-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/2027-annual-jam-2026</guid>
     <description>31 dic 2026 – 30 dic 2027 · Online · Infiland</description>
+  </item>
+  <item>
+    <title>[$10,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero</title>
+    <link>https://todothon.es/evento/10-0000-cash-prize-gdc-2027-tripothon-s1-5-game-jam-chapter-zero-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/10-0000-cash-prize-gdc-2027-tripothon-s1-5-game-jam-chapter-zero-2026</guid>
+    <description>31 dic 2026 – 30 ene 2027 · Online · Tripoai</description>
   </item>
   <item>
     <title>MACHINE AGE</title>
@@ -605,6 +599,12 @@
     <link>https://todothon.es/evento/etsiidia-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/etsiidia-2027</guid>
     <description>25 ene 2027 · Sevilla · IACUS (asociación de IA de estudiantes de la US)</description>
+  </item>
+  <item>
+    <title>Global Game Jam 2027 (sedes en España)</title>
+    <link>https://todothon.es/evento/global-game-jam-2027-sedes-en-espana</link>
+    <guid isPermaLink="true">https://todothon.es/evento/global-game-jam-2027-sedes-en-espana</guid>
+    <description>25–31 ene 2027 · Lugar por confirmar · Global Game Jam, Inc.</description>
   </item>
 </channel>
 </rss>
