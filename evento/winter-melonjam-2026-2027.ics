@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Winter MelonJam 2026 ❄️🍈
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-wmj2026@todothon.es
+DTSTAMP:20261221T122217Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270105
+SUMMARY:Winter MelonJam 2026 ❄️🍈
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/wmj2026\n\nMás información: https://todot
+ hon.es/evento/winter-melonjam-2026-2027
+URL:https://itch.io/jam/wmj2026
+END:VEVENT
+END:VCALENDAR

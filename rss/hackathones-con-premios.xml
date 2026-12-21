@@ -7,18 +7,6 @@
   <description>Todothon · Hackathones con premios: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>AccessED Hacks</title>
-    <link>https://todothon.es/evento/accessed-hacks-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/accessed-hacks-2026</guid>
-    <description>17 oct – 20 dic 2026 · Online · AccessEDnpo</description>
-  </item>
-  <item>
-    <title>Arbiter Hacks V1</title>
-    <link>https://todothon.es/evento/arbiter-hacks-v1-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/arbiter-hacks-v1-2026</guid>
-    <description>20 oct – 21 dic 2026 · Online · Arbiter </description>
-  </item>
-  <item>
     <title>Codegeist 2026: Build with context. Ship with confidence.</title>
     <link>https://todothon.es/evento/codegeist-2026-build-with-context-ship-with-confidence</link>
     <guid isPermaLink="true">https://todothon.es/evento/codegeist-2026-build-with-context-ship-with-confidence</guid>
@@ -91,12 +79,6 @@
     <description>1–31 dic 2026 · Online · Zyrelyx</description>
   </item>
   <item>
-    <title>Hackstead: Winterfest</title>
-    <link>https://todothon.es/evento/hackstead-winterfest-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackstead-winterfest-2026</guid>
-    <description>6–20 dic 2026 · Online · Hackstead</description>
-  </item>
-  <item>
     <title>HackTheFashion Global&apos;26</title>
     <link>https://todothon.es/evento/hackthefashion-global-26-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackthefashion-global-26-2026</guid>
@@ -151,6 +133,12 @@
     <description>20–30 dic 2026 · Online · Hyperlattice</description>
   </item>
   <item>
+    <title>CiV Advent Mini-CTF Week </title>
+    <link>https://todothon.es/evento/civ-advent-mini-ctf-week-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/civ-advent-mini-ctf-week-2026</guid>
+    <description>20–26 dic 2026 · Online · CiV</description>
+  </item>
+  <item>
     <title>checkpoint x lineage — unfinished business</title>
     <link>https://todothon.es/evento/checkpoint-x-lineage-unfinished-business-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/checkpoint-x-lineage-unfinished-business-2026</guid>
@@ -179,6 +167,12 @@
     <link>https://todothon.es/evento/micro-jam-072-constellations-350-prizes-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/micro-jam-072-constellations-350-prizes-2026</guid>
     <description>26–28 dic 2026 · Online · tommy</description>
+  </item>
+  <item>
+    <title>$40 Unremarkable Game Jam 3</title>
+    <link>https://todothon.es/evento/40-unremarkable-game-jam-3-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/40-unremarkable-game-jam-3-2026</guid>
+    <description>26 dic 2026 – 9 ene 2027 · Online · Unremarkable1</description>
   </item>
   <item>
     <title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS</title>
@@ -323,6 +317,12 @@
     <link>https://todothon.es/evento/knightlytics-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/knightlytics-2027</guid>
     <description>9–11 abr 2027 · Online · UCF</description>
+  </item>
+  <item>
+    <title>United Hacks V10</title>
+    <link>https://todothon.es/evento/united-hacks-v10-2028</link>
+    <guid isPermaLink="true">https://todothon.es/evento/united-hacks-v10-2028</guid>
+    <description>7–9 ene 2028 · Online · Hack United</description>
   </item>
   <item>
     <title>Brewing Codes 4.0</title>

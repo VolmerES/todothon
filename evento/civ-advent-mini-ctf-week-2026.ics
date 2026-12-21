@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CiV Advent Mini-CTF Week 
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32435@todothon.es
+DTSTAMP:20261221T122217Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261227
+SUMMARY:CiV Advent Mini-CTF Week 
+LOCATION:Online
+DESCRIPTION:https://civ-advent-mini-ctf-week.devpost.com/\n\nMás informaci
+ ón: https://todothon.es/evento/civ-advent-mini-ctf-week-2026
+URL:https://civ-advent-mini-ctf-week.devpost.com/
+END:VEVENT
+END:VCALENDAR

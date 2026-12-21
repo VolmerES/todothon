@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:$40 Unremarkable Game Jam 3
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-unremarkable-game-jam-3@todothon.es
+DTSTAMP:20261221T122217Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270110
+SUMMARY:$40 Unremarkable Game Jam 3
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/unremarkable-game-jam-3\n\nMás informació
+ n: https://todothon.es/evento/40-unremarkable-game-jam-3-2026
+URL:https://itch.io/jam/unremarkable-game-jam-3
+END:VEVENT
+END:VCALENDAR

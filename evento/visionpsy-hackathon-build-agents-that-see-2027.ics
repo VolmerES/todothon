@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VisionPsy Hackathon: Build Agents That See
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devevents-visionpsy-hackathon-build-agents-that-see-2027-01-11@todothon
+ .es
+DTSTAMP:20261221T122217Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270118
+SUMMARY:VisionPsy Hackathon: Build Agents That See
+LOCATION:Online
+DESCRIPTION:https://dev.events/conferences/vision-psy-hackathon-build-agent
+ s-that-see-c834x41o\n\nMás información: https://todothon.es/evento/visio
+ npsy-hackathon-build-agents-that-see-2027
+URL:https://dev.events/conferences/vision-psy-hackathon-build-agents-that-s
+ ee-c834x41o
+END:VEVENT
+END:VCALENDAR
