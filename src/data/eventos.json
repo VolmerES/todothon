@@ -450,7 +450,7 @@
   "nombre": "Creators AI Winter Challenge ",
   "tipo": "hackathon",
   "inicio": "2026-11-19",
-  "fin": "2026-12-21",
+  "fin": "2026-12-22",
   "plazo": null,
   "modalidad": "online",
   "ciudad": null,
@@ -694,9 +694,9 @@
   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/053/798/datas/medium_square.png",
   "organizador": "GlobalInnovationLeague",
   "temas": [
-   "AR/VR",
-   "Design",
-   "Education"
+   "Beginner Friendly",
+   "Machine Learning/AI",
+   "Social Good"
   ],
   "premio": null,
   "gratis": null,
@@ -742,7 +742,7 @@
   "nombre": "Dev Winter of Creativity",
   "tipo": "hackathon",
   "inicio": "2026-12-02",
-  "fin": "2026-12-21",
+  "fin": "2026-12-22",
   "plazo": null,
   "modalidad": "online",
   "ciudad": null,
@@ -844,9 +844,9 @@
   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/053/856/datas/medium_square.png",
   "organizador": "GlobalInnovationLeague",
   "temas": [
-   "AR/VR",
    "Beginner Friendly",
-   "Design"
+   "Machine Learning/AI",
+   "Social Good"
   ],
   "premio": null,
   "gratis": null,
@@ -874,8 +874,9 @@
   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/307/datas/medium_square.png",
   "organizador": "GlobalInnovationLeague",
   "temas": [
-   "Databases",
-   "Design"
+   "Beginner Friendly",
+   "Health",
+   "Machine Learning/AI"
   ],
   "premio": null,
   "gratis": null,
@@ -903,9 +904,9 @@
   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/345/datas/medium_square.png",
   "organizador": "GlobalInnovationLeague",
   "temas": [
-   "AR/VR",
    "Beginner Friendly",
-   "Education"
+   "Education",
+   "Health"
   ],
   "premio": null,
   "gratis": null,
@@ -934,8 +935,8 @@
   "organizador": "GlobalInnovationLeague",
   "temas": [
    "Beginner Friendly",
-   "COVID-19",
-   "Education"
+   "Education",
+   "Health"
   ],
   "premio": null,
   "gratis": null,
@@ -1035,36 +1036,6 @@
   "visto": "2026-12-08"
  },
  {
-  "id": "devpost-32369",
-  "nombre": "Computational Science Challenge",
-  "tipo": "hackathon",
-  "inicio": "2026-12-10",
-  "fin": "2026-12-26",
-  "plazo": null,
-  "modalidad": "online",
-  "ciudad": null,
-  "direccion": null,
-  "pais": null,
-  "lat": null,
-  "lon": null,
-  "url": "https://computational-science.devpost.com/",
-  "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/155/046/datas/medium_square.png",
-  "organizador": "GlobalInnovationLeague",
-  "temas": [
-   "Beginner Friendly",
-   "Education",
-   "Low/No Code"
-  ],
-  "premio": null,
-  "gratis": null,
-  "requisitos": [],
-  "descripcion": null,
-  "fuente": "Devpost",
-  "urlFuente": "https://computational-science.devpost.com/",
-  "slug": "computational-science-challenge-2026",
-  "visto": "2026-12-10"
- },
- {
   "id": "devpost-32343",
   "nombre": "AI in Finance: Investing & Financial Decisions",
   "tipo": "hackathon",
@@ -1095,8 +1066,8 @@
   "visto": "2026-12-07"
  },
  {
-  "id": "devpost-32372",
-  "nombre": "Smart Infrastructure",
+  "id": "devpost-32369",
+  "nombre": "Computational Science Challenge",
   "tipo": "hackathon",
   "inicio": "2026-12-10",
   "fin": "2026-12-26",
@@ -1107,21 +1078,21 @@
   "pais": null,
   "lat": null,
   "lon": null,
-  "url": "https://smart-infrastructure.devpost.com/",
-  "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/156/031/datas/medium_square.png",
+  "url": "https://computational-science.devpost.com/",
+  "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/155/046/datas/medium_square.png",
   "organizador": "GlobalInnovationLeague",
   "temas": [
    "Beginner Friendly",
    "Education",
-   "Low/No Code"
+   "Machine Learning/AI"
   ],
   "premio": null,
   "gratis": null,
   "requisitos": [],
   "descripcion": null,
   "fuente": "Devpost",
-  "urlFuente": "https://smart-infrastructure.devpost.com/",
-  "slug": "smart-infrastructure-2026",
+  "urlFuente": "https://computational-science.devpost.com/",
+  "slug": "computational-science-challenge-2026",
   "visto": "2026-12-10"
  },
  {
@@ -1143,7 +1114,7 @@
   "temas": [
    "Beginner Friendly",
    "Design",
-   "DevOps"
+   "Education"
   ],
   "premio": null,
   "gratis": null,
@@ -1152,6 +1123,36 @@
   "fuente": "Devpost",
   "urlFuente": "https://future-materials.devpost.com/",
   "slug": "future-materials-2026",
+  "visto": "2026-12-10"
+ },
+ {
+  "id": "devpost-32372",
+  "nombre": "Smart Infrastructure",
+  "tipo": "hackathon",
+  "inicio": "2026-12-10",
+  "fin": "2026-12-26",
+  "plazo": null,
+  "modalidad": "online",
+  "ciudad": null,
+  "direccion": null,
+  "pais": null,
+  "lat": null,
+  "lon": null,
+  "url": "https://smart-infrastructure.devpost.com/",
+  "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/156/031/datas/medium_square.png",
+  "organizador": "GlobalInnovationLeague",
+  "temas": [
+   "Beginner Friendly",
+   "IoT",
+   "Social Good"
+  ],
+  "premio": null,
+  "gratis": null,
+  "requisitos": [],
+  "descripcion": null,
+  "fuente": "Devpost",
+  "urlFuente": "https://smart-infrastructure.devpost.com/",
+  "slug": "smart-infrastructure-2026",
   "visto": "2026-12-10"
  },
  {
@@ -1178,8 +1179,8 @@
   "premio": "$ 50",
   "gratis": null,
   "requisitos": [],
-  "descripcion": "Artificial Intelligence (AI) hackathon Online",
-  "fuente": "Devpost, dev.events",
+  "descripcion": null,
+  "fuente": "Devpost",
   "urlFuente": "https://neuroai-hackathon.devpost.com/",
   "slug": "neuroai-hackathon-2026",
   "visto": "2026-12-12"
@@ -1203,7 +1204,7 @@
   "temas": [
    "Open Ended"
   ],
-  "premio": "$ 9,420",
+  "premio": null,
   "gratis": null,
   "requisitos": [],
   "descripcion": null,
@@ -1341,7 +1342,7 @@
    "Open Ended",
    "Education"
   ],
-  "premio": "$ 700",
+  "premio": "$ 1,700",
   "gratis": null,
   "requisitos": [],
   "descripcion": null,
@@ -1401,7 +1402,7 @@
    "Machine Learning/AI",
    "Social Good"
   ],
-  "premio": "$ 30,901",
+  "premio": "$ 33,001",
   "gratis": null,
   "requisitos": [],
   "descripcion": null,
@@ -1471,6 +1472,36 @@
   "visto": "2026-11-26"
  },
  {
+  "id": "devpost-32435",
+  "nombre": "CiV Advent Mini-CTF Week ",
+  "tipo": "ctf",
+  "inicio": "2026-12-20",
+  "fin": "2026-12-26",
+  "plazo": null,
+  "modalidad": "online",
+  "ciudad": null,
+  "direccion": null,
+  "pais": null,
+  "lat": null,
+  "lon": null,
+  "url": "https://civ-advent-mini-ctf-week.devpost.com/",
+  "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/244/727/datas/medium_square.jpeg",
+  "organizador": "CiV",
+  "temas": [
+   "Beginner Friendly",
+   "Cybersecurity",
+   "Low/No Code"
+  ],
+  "premio": "$ 10",
+  "gratis": null,
+  "requisitos": [],
+  "descripcion": null,
+  "fuente": "Devpost",
+  "urlFuente": "https://civ-advent-mini-ctf-week.devpost.com/",
+  "slug": "civ-advent-mini-ctf-week-2026",
+  "visto": "2026-12-21"
+ },
+ {
   "id": "devpost-32355",
   "nombre": "Global Mathematical Modeling & Innovation Challenge",
   "tipo": "hackathon",
@@ -1531,36 +1562,6 @@
   "visto": "2026-12-20"
  },
  {
-  "id": "devpost-32435",
-  "nombre": "CiV Advent Mini-CTF Week ",
-  "tipo": "ctf",
-  "inicio": "2026-12-20",
-  "fin": "2026-12-26",
-  "plazo": null,
-  "modalidad": "online",
-  "ciudad": null,
-  "direccion": null,
-  "pais": null,
-  "lat": null,
-  "lon": null,
-  "url": "https://civ-advent-mini-ctf-week.devpost.com/",
-  "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/244/727/datas/medium_square.jpeg",
-  "organizador": "CiV",
-  "temas": [
-   "Beginner Friendly",
-   "Cybersecurity",
-   "Low/No Code"
-  ],
-  "premio": "$ 10",
-  "gratis": null,
-  "requisitos": [],
-  "descripcion": null,
-  "fuente": "Devpost",
-  "urlFuente": "https://civ-advent-mini-ctf-week.devpost.com/",
-  "slug": "civ-advent-mini-ctf-week-2026",
-  "visto": "2026-12-21"
- },
- {
   "id": "devpost-32395",
   "nombre": "checkpoint x lineage — unfinished business",
   "tipo": "hackathon",
@@ -1591,11 +1592,11 @@
   "visto": "2026-12-14"
  },
  {
-  "id": "devpost-32390",
-  "nombre": "Larpathon",
+  "id": "devpost-32423",
+  "nombre": "Learn AR with SPECS",
   "tipo": "hackathon",
   "inicio": "2026-12-22",
-  "fin": "2026-12-22",
+  "fin": "2027-01-25",
   "plazo": null,
   "modalidad": "online",
   "ciudad": null,
@@ -1603,22 +1604,22 @@
   "pais": null,
   "lat": null,
   "lon": null,
-  "url": "https://larpathon1.devpost.com/",
-  "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/182/448/datas/medium_square.jpeg",
-  "organizador": "Ronak Sarda",
+  "url": "https://learn-specs.devpost.com/",
+  "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/224/625/datas/medium_square.png",
+  "organizador": "Devpost",
   "temas": [
+   "AR/VR",
    "Machine Learning/AI",
-   "Open Ended",
-   "Beginner Friendly"
+   "Design"
   ],
-  "premio": "$ 500",
+  "premio": "$ 2,500",
   "gratis": null,
   "requisitos": [],
   "descripcion": null,
   "fuente": "Devpost",
-  "urlFuente": "https://larpathon1.devpost.com/",
-  "slug": "larpathon-2026",
-  "visto": "2026-12-13"
+  "urlFuente": "https://learn-specs.devpost.com/",
+  "slug": "learn-ar-with-specs-2026",
+  "visto": "2026-11-18"
  },
  {
   "id": "devpost-32296",
@@ -1704,7 +1705,7 @@
  },
  {
   "id": "itch-micro-jam-072",
-  "nombre": "Micro Jam 072: Constellations ($350+ Prizes)",
+  "nombre": "Micro Jam 072: Constellations ($500+ PRIZES)",
   "tipo": "gamejam",
   "inicio": "2026-12-26",
   "fin": "2026-12-28",
@@ -1725,7 +1726,7 @@
   "descripcion": null,
   "fuente": "itch.io",
   "urlFuente": "https://itch.io/jam/micro-jam-072",
-  "slug": "micro-jam-072-constellations-350-prizes-2026",
+  "slug": "micro-jam-072-constellations-500-prizes-2026",
   "visto": "2026-12-20"
  },
  {
@@ -1753,6 +1754,36 @@
   "urlFuente": "https://itch.io/jam/unremarkable-game-jam-3",
   "slug": "40-unremarkable-game-jam-3-2026",
   "visto": "2026-12-21"
+ },
+ {
+  "id": "devpost-32067",
+  "nombre": "HackTheCure",
+  "tipo": "hackathon",
+  "inicio": "2026-12-27",
+  "fin": "2027-01-02",
+  "plazo": null,
+  "modalidad": "online",
+  "ciudad": null,
+  "direccion": null,
+  "pais": null,
+  "lat": null,
+  "lon": null,
+  "url": "https://hackthecure.devpost.com/",
+  "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/890/449/datas/medium_square.png",
+  "organizador": "HackTheCure",
+  "temas": [
+   "Beginner Friendly",
+   "Health",
+   "Social Good"
+  ],
+  "premio": "$CAD 1,540",
+  "gratis": null,
+  "requisitos": [],
+  "descripcion": null,
+  "fuente": "Devpost",
+  "urlFuente": "https://hackthecure.devpost.com/",
+  "slug": "hackthecure-2026",
+  "visto": "2026-12-22"
  },
  {
   "id": "ctftime-3516",
@@ -2252,6 +2283,34 @@
   "visto": "2026-11-18"
  },
  {
+  "id": "devpost-32340",
+  "nombre": "NUS FinTech Summit 2027",
+  "tipo": "hackathon",
+  "inicio": "2027-01-08",
+  "fin": "2027-01-12",
+  "plazo": null,
+  "modalidad": "online",
+  "ciudad": null,
+  "direccion": null,
+  "pais": null,
+  "lat": null,
+  "lon": null,
+  "url": "https://nus-fintech-summit-2027.devpost.com/",
+  "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/187/132/datas/medium_square.png",
+  "organizador": "NUS Fintech Society",
+  "temas": [
+   "Fintech"
+  ],
+  "premio": null,
+  "gratis": null,
+  "requisitos": [],
+  "descripcion": null,
+  "fuente": "Devpost",
+  "urlFuente": "https://nus-fintech-summit-2027.devpost.com/",
+  "slug": "nus-fintech-summit-2027",
+  "visto": "2026-12-21"
+ },
+ {
   "id": "devpost-32347",
   "nombre": "LyfeHacks 2027",
   "tipo": "hackathon",
@@ -2280,34 +2339,6 @@
   "urlFuente": "https://lyfehacks.devpost.com/",
   "slug": "lyfehacks-2027",
   "visto": "2026-12-16"
- },
- {
-  "id": "devpost-32340",
-  "nombre": "NUS FinTech Summit 2027",
-  "tipo": "hackathon",
-  "inicio": "2027-01-08",
-  "fin": "2027-01-12",
-  "plazo": null,
-  "modalidad": "online",
-  "ciudad": null,
-  "direccion": null,
-  "pais": null,
-  "lat": null,
-  "lon": null,
-  "url": "https://nus-fintech-summit-2027.devpost.com/",
-  "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/187/132/datas/medium_square.png",
-  "organizador": "NUS Fintech Society",
-  "temas": [
-   "Fintech"
-  ],
-  "premio": null,
-  "gratis": null,
-  "requisitos": [],
-  "descripcion": null,
-  "fuente": "Devpost",
-  "urlFuente": "https://nus-fintech-summit-2027.devpost.com/",
-  "slug": "nus-fintech-summit-2027",
-  "visto": "2026-12-21"
  },
  {
   "id": "devevents-callin-io-hackathon-1-2027-01-08",
@@ -2796,6 +2827,36 @@
   "urlFuente": "https://sunnyhacks-jan-2027.devpost.com/",
   "slug": "sunnyhacks-jan-2027",
   "visto": "2026-11-22"
+ },
+ {
+  "id": "devpost-32444",
+  "nombre": "Larpable Pitch Competition",
+  "tipo": "hackathon",
+  "inicio": "2027-01-25",
+  "fin": "2027-02-01",
+  "plazo": null,
+  "modalidad": "online",
+  "ciudad": null,
+  "direccion": null,
+  "pais": null,
+  "lat": null,
+  "lon": null,
+  "url": "https://larpable-pitch-competition.devpost.com/",
+  "imagen": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+  "organizador": "Larpable",
+  "temas": [
+   "Beginner Friendly",
+   "Low/No Code",
+   "Open Ended"
+  ],
+  "premio": "$ 150",
+  "gratis": null,
+  "requisitos": [],
+  "descripcion": null,
+  "fuente": "Devpost",
+  "urlFuente": "https://larpable-pitch-competition.devpost.com/",
+  "slug": "larpable-pitch-competition-2027",
+  "visto": "2026-12-22"
  },
  {
   "id": "saraoia-2027-01-25-etsiidia-2027",
@@ -4346,6 +4407,36 @@
   "urlFuente": "https://knightlytics.devpost.com/",
   "slug": "knightlytics-2027",
   "visto": "2026-11-18"
+ },
+ {
+  "id": "devpost-32447",
+  "nombre": "SourceHacks V2",
+  "tipo": "hackathon",
+  "inicio": "2027-04-09",
+  "fin": "2027-04-10",
+  "plazo": null,
+  "modalidad": "online",
+  "ciudad": null,
+  "direccion": null,
+  "pais": null,
+  "lat": null,
+  "lon": null,
+  "url": "https://sourcehacksv2.devpost.com/",
+  "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/257/795/datas/medium_square.png",
+  "organizador": "SourceHacks",
+  "temas": [
+   "Beginner Friendly",
+   "Education",
+   "Social Good"
+  ],
+  "premio": "$ 100",
+  "gratis": null,
+  "requisitos": [],
+  "descripcion": null,
+  "fuente": "Devpost",
+  "urlFuente": "https://sourcehacksv2.devpost.com/",
+  "slug": "sourcehacks-v2-2027",
+  "visto": "2026-12-22"
  },
  {
   "id": "saraoia-2027-04-16-hsil-hackathon-2027-building-high-value-health-systems-madrid",
