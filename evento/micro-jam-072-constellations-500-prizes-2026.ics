@@ -3,17 +3,17 @@ VERSION:2.0
 PRODID:-//Todothon//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Micro Jam 072: Constellations ($350+ Prizes)
+X-WR-CALNAME:Micro Jam 072: Constellations ($500+ PRIZES)
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:itch-micro-jam-072@todothon.es
-DTSTAMP:20261221T131550Z
+DTSTAMP:20261222T125712Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261229
-SUMMARY:Micro Jam 072: Constellations ($350+ Prizes)
+SUMMARY:Micro Jam 072: Constellations ($500+ PRIZES)
 LOCATION:Online
 DESCRIPTION:https://itch.io/jam/micro-jam-072\n\nMás información: https:/
- /todothon.es/evento/micro-jam-072-constellations-350-prizes-2026
+ /todothon.es/evento/micro-jam-072-constellations-500-prizes-2026
 URL:https://itch.io/jam/micro-jam-072
 END:VEVENT
 END:VCALENDAR

@@ -103,12 +103,6 @@
     <description>13–27 dic 2026 · Online · NeuroAI Initiative</description>
   </item>
   <item>
-    <title>Syntax Hacks 2026</title>
-    <link>https://todothon.es/evento/syntax-hacks-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/syntax-hacks-2026</guid>
-    <description>14 dic 2026 – 17 ene 2027 · Online · Syntax Hacks Team</description>
-  </item>
-  <item>
     <title>Nebius AI Builder Hackathon</title>
     <link>https://todothon.es/evento/nebius-ai-builder-hackathon-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/nebius-ai-builder-hackathon-2026</guid>
@@ -145,10 +139,10 @@
     <description>21–27 dic 2026 · Online · Checkpoint</description>
   </item>
   <item>
-    <title>Larpathon</title>
-    <link>https://todothon.es/evento/larpathon-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/larpathon-2026</guid>
-    <description>22 dic 2026 · Online · Ronak Sarda</description>
+    <title>Learn AR with SPECS</title>
+    <link>https://todothon.es/evento/learn-ar-with-specs-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/learn-ar-with-specs-2026</guid>
+    <description>22 dic 2026 – 25 ene 2027 · Online · Devpost</description>
   </item>
   <item>
     <title>12 days of AI</title>
@@ -163,9 +157,9 @@
     <description>26–28 dic 2026 · Online · idktheflag</description>
   </item>
   <item>
-    <title>Micro Jam 072: Constellations ($350+ Prizes)</title>
-    <link>https://todothon.es/evento/micro-jam-072-constellations-350-prizes-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/micro-jam-072-constellations-350-prizes-2026</guid>
+    <title>Micro Jam 072: Constellations ($500+ PRIZES)</title>
+    <link>https://todothon.es/evento/micro-jam-072-constellations-500-prizes-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/micro-jam-072-constellations-500-prizes-2026</guid>
     <description>26–28 dic 2026 · Online · tommy</description>
   </item>
   <item>
@@ -173,6 +167,12 @@
     <link>https://todothon.es/evento/40-unremarkable-game-jam-3-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/40-unremarkable-game-jam-3-2026</guid>
     <description>26 dic 2026 – 9 ene 2027 · Online · Unremarkable1</description>
+  </item>
+  <item>
+    <title>HackTheCure</title>
+    <link>https://todothon.es/evento/hackthecure-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackthecure-2026</guid>
+    <description>27 dic 2026 – 2 ene 2027 · Online · HackTheCure</description>
   </item>
   <item>
     <title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS</title>
@@ -259,6 +259,12 @@
     <description>23–30 ene 2027 · Online · NJhackers</description>
   </item>
   <item>
+    <title>Larpable Pitch Competition</title>
+    <link>https://todothon.es/evento/larpable-pitch-competition-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/larpable-pitch-competition-2027</guid>
+    <description>25 ene – 1 feb 2027 · Online · Larpable</description>
+  </item>
+  <item>
     <title>GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships &amp; Prizes</title>
     <link>https://todothon.es/evento/gnec-hackathon-2027-winter-compete-for-un-affiliated-ngo-internships-p</link>
     <guid isPermaLink="true">https://todothon.es/evento/gnec-hackathon-2027-winter-compete-for-un-affiliated-ngo-internships-p</guid>
@@ -317,6 +323,12 @@
     <link>https://todothon.es/evento/knightlytics-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/knightlytics-2027</guid>
     <description>9–11 abr 2027 · Online · UCF</description>
+  </item>
+  <item>
+    <title>SourceHacks V2</title>
+    <link>https://todothon.es/evento/sourcehacks-v2-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/sourcehacks-v2-2027</guid>
+    <description>9–10 abr 2027 · Online · SourceHacks</description>
   </item>
   <item>
     <title>United Hacks V10</title>
