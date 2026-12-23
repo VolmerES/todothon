@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B3alth Cyber Warfare 2027
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:ctftime-3560@todothon.es
+DTSTAMP:20261223T123212Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+SUMMARY:B3alth Cyber Warfare 2027
+LOCATION:Online
+DESCRIPTION:https://warfare.b3alth.space/\n\nMás información: https://tod
+ othon.es/evento/b3alth-cyber-warfare-2027
+URL:https://warfare.b3alth.space/
+END:VEVENT
+END:VCALENDAR

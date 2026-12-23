@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Todothon · Hackathones en Gijón</title>
+  <link>https://todothon.es/</link>
+  <atom:link href="https://todothon.es/rss/hackathones-gijon.xml" rel="self" type="application/rss+xml" />
+  <description>Todothon · Hackathones en Gijón: hackathones, game jams y CTF, actualizado cada día.</description>
+  <language>es</language>
+  <item>
+    <title>Hackathon Economía Plateada 2027-Memoria José Ángel García Tomás &quot;Innovar para vivir más y mejor&quot;</title>
+    <link>https://todothon.es/evento/hackathon-economia-plateada-2027-memoria-jose-angel-garcia-tomas-innov</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackathon-economia-plateada-2027-memoria-jose-angel-garcia-tomas-innov</guid>
+    <description>28 ene 2027 · Gijón · Amigos de José Ángel García Tomás, con Gijón Impulsa</description>
+  </item>
+</channel>
+</rss>

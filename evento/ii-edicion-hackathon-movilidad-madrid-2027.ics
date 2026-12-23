@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:II Edición Hackathon Movilidad Madrid 2027
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-03-12-ii-edicion-hackathon-movilidad-madrid-2027@todothon.
+ es
+DTSTAMP:20261223T123212Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:II Edición Hackathon Movilidad Madrid 2027
+LOCATION:Universidad Camilo José Cela\, Universidad Camilo José Cela\, Ma
+ drid
+DESCRIPTION:https://onklub.com/eventos/ii-edicion-hackathon-movilidad-madri
+ d-2027\n\nMás información: https://todothon.es/evento/ii-edicion-hackath
+ on-movilidad-madrid-2027
+URL:https://onklub.com/eventos/ii-edicion-hackathon-movilidad-madrid-2027
+END:VEVENT
+END:VCALENDAR

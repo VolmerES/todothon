@@ -6,8 +6,19 @@ METHOD:PUBLISH
 X-WR-CALNAME:Todothon · Hackathones en Barcelona
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+UID:luma-evt-JodX5fCrF1VLM41@todothon.es
+DTSTAMP:20261223T123212Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Claude Hackathon | Cambridge Spark España x WeWork
+LOCATION:Barcelona
+DESCRIPTION:https://luma.com/wqiyqwu5\n\nMás información: https://todotho
+ n.es/evento/claude-hackathon-cambridge-spark-espana-x-wework-2027
+URL:https://luma.com/wqiyqwu5
+END:VEVENT
+BEGIN:VEVENT
 UID:luma-evt-mAwrYdH3IiHarvN@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Buildathon · Crea una herramienta para tu empresa con IA
@@ -19,7 +30,7 @@ URL:https://luma.com/hg4tuyvc
 END:VEVENT
 BEGIN:VEVENT
 UID:eventbrite-2006916658751@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GLOBAL GAME JAM 2027 | 42 Barcelona
@@ -32,7 +43,7 @@ URL:https://www.eventbrite.es/e/global-game-jam-2027-42-barcelona-tickets-2
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-01-29-ggj27-neapolis-emaid@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:GGJ27 Neàpolis-EMAiD
@@ -43,7 +54,7 @@ URL:https://globalgamejam.org/jam-sites/2027/ggj27-neapolis-emaid
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-06-tech-for-pets-webs-for-animal-shelters@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Tech for Pets: webs for animal shelters
@@ -55,7 +66,7 @@ URL:https://luma.com/9gpg3yth
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-12-barcelonahackathon@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:barcelonahackathon
@@ -67,7 +78,7 @@ URL:https://www.barcelonahackathon.com/es/
 END:VEVENT
 BEGIN:VEVENT
 UID:hackathonhub-barcelona-hackathon-barcelona-2027@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:Barcelona Hackathon
@@ -78,7 +89,7 @@ URL:https://www.barcelonahackathon.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-20-start-barcelona@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270222
 SUMMARY:START Barcelona
@@ -90,7 +101,7 @@ URL:https://hackleague.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-talent-arena-ctf-2027-2027-03-01@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 SUMMARY:Talent Arena CTF 2027
@@ -101,7 +112,7 @@ URL:https://talentarena.tech/capture-the-flag/
 END:VEVENT
 BEGIN:VEVENT
 UID:hackathonhub-open-gateway-hackathon-barcelona-2027@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270304
 SUMMARY:Open Gateway Hackathon
@@ -109,5 +120,17 @@ LOCATION:Barcelona\, Barcelona
 DESCRIPTION:https://talentarena.tech/open-gateway-hackathon/\n\nMás inform
  ación: https://todothon.es/evento/open-gateway-hackathon-2027
 URL:https://talentarena.tech/open-gateway-hackathon/
+END:VEVENT
+BEGIN:VEVENT
+UID:saraoia-2027-03-05-tech-venture-challenge@todothon.es
+DTSTAMP:20261223T123212Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Tech Venture Challenge
+LOCATION:UPC Campus Nord\, UPC Campus Nord\, Edifici K2M\, C. de Jordi Giro
+ na\, Barcelona
+DESCRIPTION:https://luma.com/nwc04o1q\n\nMás información: https://todotho
+ n.es/evento/tech-venture-challenge-2027
+URL:https://luma.com/nwc04o1q
 END:VEVENT
 END:VCALENDAR

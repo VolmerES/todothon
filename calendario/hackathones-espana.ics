@@ -6,8 +6,19 @@ METHOD:PUBLISH
 X-WR-CALNAME:Todothon · Hackathones en España
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+UID:luma-evt-JodX5fCrF1VLM41@todothon.es
+DTSTAMP:20261223T123212Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Claude Hackathon | Cambridge Spark España x WeWork
+LOCATION:Barcelona
+DESCRIPTION:https://luma.com/wqiyqwu5\n\nMás información: https://todotho
+ n.es/evento/claude-hackathon-cambridge-spark-espana-x-wework-2027
+URL:https://luma.com/wqiyqwu5
+END:VEVENT
+BEGIN:VEVENT
 UID:saraoia-2027-01-25-etsiidia-2027@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:ETSIIdIA 2027
@@ -19,7 +30,7 @@ URL:https://etsiidia.asociacioniacus.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:luma-evt-mAwrYdH3IiHarvN@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Buildathon · Crea una herramienta para tu empresa con IA
@@ -30,8 +41,35 @@ DESCRIPTION:https://luma.com/hg4tuyvc\n\nMás información: https://todotho
 URL:https://luma.com/hg4tuyvc
 END:VEVENT
 BEGIN:VEVENT
+UID:saraoia-2027-01-28-hackathon-economia-plateada-2027-memoria-jose-angel-
+ garcia-t@todothon.es
+DTSTAMP:20261223T123212Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Hackathon Economía Plateada 2027-Memoria José Ángel García Tom
+ ás "Innovar para vivir más y mejor"
+LOCATION:Edificio Impulsa\, Edificio Impulsa\, Parque Científico Tecnológ
+ ico\, C/ Los Prados 166\, Gijón
+DESCRIPTION:https://forms.gle/ByemBSTieT7a9zVC6\n\nMás información: https
+ ://todothon.es/evento/hackathon-economia-plateada-2027-memoria-jose-angel-
+ garcia-tomas-innov
+URL:https://forms.gle/ByemBSTieT7a9zVC6
+END:VEVENT
+BEGIN:VEVENT
+UID:saraoia-2027-01-28-hackathon-in-def-edicion-vigo@todothon.es
+DTSTAMP:20261223T123212Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Hackathon IN+DEF · Edición Vigo
+LOCATION:Edificio CITEXVI\, Edificio CITEXVI\, Universidade de Vigo\, Campu
+ s de Lagoas-Marcosende\, Vigo
+DESCRIPTION:https://in-def.netlify.app/\n\nMás información: https://todot
+ hon.es/evento/hackathon-in-def-edicion-vigo-2027
+URL:https://in-def.netlify.app/
+END:VEVENT
+BEGIN:VEVENT
 UID:saraoia-2027-01-30-hackasturias@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:HackAsturIAs
@@ -43,7 +81,7 @@ URL:https://hackasturias.com/signup
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-ise-hackathon-2027-2027-02-02@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:ISE Hackathon 2027
@@ -55,7 +93,7 @@ URL:https://www.iseurope.org/ise-hackathon
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-06-tech-for-pets-webs-for-animal-shelters@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Tech for Pets: webs for animal shelters
@@ -67,7 +105,7 @@ URL:https://luma.com/9gpg3yth
 END:VEVENT
 BEGIN:VEVENT
 UID:luma-evt-81yLkL0OHVuUXSz@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270213
 SUMMARY:BeyondCode Hackaton
@@ -79,7 +117,7 @@ URL:https://luma.com/6hfklip9
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-12-barcelonahackathon@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:barcelonahackathon
@@ -91,7 +129,7 @@ URL:https://www.barcelonahackathon.com/es/
 END:VEVENT
 BEGIN:VEVENT
 UID:hackathonhub-barcelona-hackathon-barcelona-2027@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:Barcelona Hackathon
@@ -102,7 +140,7 @@ URL:https://www.barcelonahackathon.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-19-hackuc3m-27@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:HackUC3M'27
@@ -115,7 +153,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hackathonhub-techstars-startup-weekend-valencia-valencia-2027@todothon.
  es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 SUMMARY:Techstars Startup Weekend Valencia
@@ -126,7 +164,7 @@ URL:https://startupweekendvalencia.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-20-start-barcelona@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270222
 SUMMARY:START Barcelona
@@ -138,7 +176,7 @@ URL:https://hackleague.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-20-grok-build-hackathon-alicante@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Grok Build Hackathon Alicante
@@ -149,7 +187,7 @@ URL:https://luma.com/spacexai-yc1v
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-25-human-ai-la-cultura-del-talento@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Human AI · La Cultura del Talento
@@ -160,7 +198,7 @@ URL:https://tally.so/r/Pdab0V
 END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-26-hackudc-2027@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:HackUDC 2027
@@ -173,7 +211,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:saraoia-2027-02-27-hack-nation-8th-global-ai-hackathon-madrid@todothon.
  es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Hack-Nation 8th Global AI Hackathon (Madrid)
@@ -185,7 +223,7 @@ URL:https://luma.com/9j6zoc6n
 END:VEVENT
 BEGIN:VEVENT
 UID:hackathonhub-open-gateway-hackathon-barcelona-2027@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270304
 SUMMARY:Open Gateway Hackathon
@@ -197,7 +235,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ia-hackathon-resolviendo-problemas-reales-de-empresas-sesion-4-de-marzo
  -d-2027-03-04@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Hackathon: resolviendo problemas reales de empresas (sesión 4 de m
@@ -210,9 +248,35 @@ URL:https://www.urjc.es/universidad/9268-hackathon-resolviendo-problemas-re
  ales-de-empresas
 END:VEVENT
 BEGIN:VEVENT
+UID:saraoia-2027-03-05-tech-venture-challenge@todothon.es
+DTSTAMP:20261223T123212Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Tech Venture Challenge
+LOCATION:UPC Campus Nord\, UPC Campus Nord\, Edifici K2M\, C. de Jordi Giro
+ na\, Barcelona
+DESCRIPTION:https://luma.com/nwc04o1q\n\nMás información: https://todotho
+ n.es/evento/tech-venture-challenge-2027
+URL:https://luma.com/nwc04o1q
+END:VEVENT
+BEGIN:VEVENT
+UID:saraoia-2027-03-12-ii-edicion-hackathon-movilidad-madrid-2027@todothon.
+ es
+DTSTAMP:20261223T123212Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:II Edición Hackathon Movilidad Madrid 2027
+LOCATION:Universidad Camilo José Cela\, Universidad Camilo José Cela\, Ma
+ drid
+DESCRIPTION:https://onklub.com/eventos/ii-edicion-hackathon-movilidad-madri
+ d-2027\n\nMás información: https://todothon.es/evento/ii-edicion-hackath
+ on-movilidad-madrid-2027
+URL:https://onklub.com/eventos/ii-edicion-hackathon-movilidad-madrid-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:saraoia-2027-04-16-hsil-hackathon-2027-building-high-value-health-syste
  ms-madrid@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:HSIL Hackathon 2027: Building High-Value Health Systems: Leveraging
@@ -227,7 +291,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ia-hackathon-resolviendo-problemas-reales-de-empresas-sesion-22-de-abri
  l--2027-04-22@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Hackathon: resolviendo problemas reales de empresas (sesión 22 de 
@@ -241,7 +305,7 @@ URL:https://www.urjc.es/grado/9268-hackathon-resolviendo-problemas-reales-d
 END:VEVENT
 BEGIN:VEVENT
 UID:luma-evt-lqBgUD9WX1tg5aW@todothon.es
-DTSTAMP:20261222T125712Z
+DTSTAMP:20261223T123212Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Tech Riders League | Hackathon Final

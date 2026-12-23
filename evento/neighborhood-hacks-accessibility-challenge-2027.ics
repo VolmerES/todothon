@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neighborhood Hacks: Accessibility Challenge 2027
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32455@todothon.es
+DTSTAMP:20261223T123212Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270120
+SUMMARY:Neighborhood Hacks: Accessibility Challenge 2027
+LOCATION:Online
+DESCRIPTION:https://neighborhood-hacks-access-27.devpost.com/\n\nMás infor
+ mación: https://todothon.es/evento/neighborhood-hacks-accessibility-chall
+ enge-2027
+URL:https://neighborhood-hacks-access-27.devpost.com/
+END:VEVENT
+END:VCALENDAR

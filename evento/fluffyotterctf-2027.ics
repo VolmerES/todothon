@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FluffyOtterCTF
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:ctftime-3561@todothon.es
+DTSTAMP:20261223T123212Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:FluffyOtterCTF
+LOCATION:Online
+DESCRIPTION:http://fluffyotterc.tf/\n\nMás información: https://todothon.
+ es/evento/fluffyotterctf-2027
+URL:http://fluffyotterc.tf/
+END:VEVENT
+END:VCALENDAR

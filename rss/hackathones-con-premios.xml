@@ -7,12 +7,6 @@
   <description>Todothon · Hackathones con premios: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>Codegeist 2026: Build with context. Ship with confidence.</title>
-    <link>https://todothon.es/evento/codegeist-2026-build-with-context-ship-with-confidence</link>
-    <guid isPermaLink="true">https://todothon.es/evento/codegeist-2026-build-with-context-ship-with-confidence</guid>
-    <description>27 oct – 22 dic 2026 · Online · Atlassian</description>
-  </item>
-  <item>
     <title>GenHacks</title>
     <link>https://todothon.es/evento/genhacks-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/genhacks-2026</guid>
@@ -283,6 +277,12 @@
     <description>27 ene – 24 feb 2027 · Online · Launchly</description>
   </item>
   <item>
+    <title>Hackathon Economía Plateada 2027-Memoria José Ángel García Tomás &quot;Innovar para vivir más y mejor&quot;</title>
+    <link>https://todothon.es/evento/hackathon-economia-plateada-2027-memoria-jose-angel-garcia-tomas-innov</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackathon-economia-plateada-2027-memoria-jose-angel-garcia-tomas-innov</guid>
+    <description>28 ene 2027 · Gijón · Amigos de José Ángel García Tomás, con Gijón Impulsa</description>
+  </item>
+  <item>
     <title>HackTitan</title>
     <link>https://todothon.es/evento/hacktitan-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/hacktitan-2027</guid>
@@ -293,6 +293,12 @@
     <link>https://todothon.es/evento/burhacks-ai-for-the-little-things-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/burhacks-ai-for-the-little-things-2027</guid>
     <description>5–12 feb 2027 · Online · BurHacks</description>
+  </item>
+  <item>
+    <title>B3alth Cyber Warfare 2027</title>
+    <link>https://todothon.es/evento/b3alth-cyber-warfare-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/b3alth-cyber-warfare-2027</guid>
+    <description>5–6 feb 2027 · Online · B3alth S3ciety</description>
   </item>
   <item>
     <title>AI for Human Impact</title>

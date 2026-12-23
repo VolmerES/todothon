@@ -31,12 +31,6 @@
     <description>23 ago 2026 – 2 ene 2027 · Online · Binnovative</description>
   </item>
   <item>
-    <title>Codegeist 2026: Build with context. Ship with confidence.</title>
-    <link>https://todothon.es/evento/codegeist-2026-build-with-context-ship-with-confidence</link>
-    <guid isPermaLink="true">https://todothon.es/evento/codegeist-2026-build-with-context-ship-with-confidence</guid>
-    <description>27 oct – 22 dic 2026 · Online · Atlassian</description>
-  </item>
-  <item>
     <title>GenHacks</title>
     <link>https://todothon.es/evento/genhacks-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/genhacks-2026</guid>
@@ -100,7 +94,7 @@
     <title>Creators AI Winter Challenge </title>
     <link>https://todothon.es/evento/creators-ai-winter-challenge-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/creators-ai-winter-challenge-2026</guid>
-    <description>19 nov – 22 dic 2026 · Online · Creators AI </description>
+    <description>19 nov – 23 dic 2026 · Online · Creators AI </description>
   </item>
   <item>
     <title>Global Perceive Drawing Challenge  </title>
@@ -160,7 +154,7 @@
     <title>Dev Winter of Creativity</title>
     <link>https://todothon.es/evento/dev-winter-of-creativity-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/dev-winter-of-creativity-2026</guid>
-    <description>2–22 dic 2026 · Online · Hackspire AI</description>
+    <description>2–23 dic 2026 · Online · Hackspire AI</description>
   </item>
   <item>
     <title>FRONTIER//26</title>
@@ -337,6 +331,12 @@
     <description>22 dic 2026 – 25 ene 2027 · Online · Devpost</description>
   </item>
   <item>
+    <title>NUS FinTech Summit 2027</title>
+    <link>https://todothon.es/evento/nus-fintech-summit-2027-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/nus-fintech-summit-2027-2026</guid>
+    <description>23 dic 2026 – 12 ene 2027 · Online · NUS Fintech Society</description>
+  </item>
+  <item>
     <title>12 days of AI</title>
     <link>https://todothon.es/evento/12-days-of-ai-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/12-days-of-ai-2026</guid>
@@ -481,12 +481,6 @@
     <description>8–11 ene 2027 · Online · Computer Science and AI Circle @ IISH</description>
   </item>
   <item>
-    <title>NUS FinTech Summit 2027</title>
-    <link>https://todothon.es/evento/nus-fintech-summit-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/nus-fintech-summit-2027</guid>
-    <description>8–12 ene 2027 · Online · NUS Fintech Society</description>
-  </item>
-  <item>
     <title>LyfeHacks 2027</title>
     <link>https://todothon.es/evento/lyfehacks-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/lyfehacks-2027</guid>
@@ -553,6 +547,12 @@
     <description>15–22 ene 2027 · Online · Butt Networks</description>
   </item>
   <item>
+    <title>Neighborhood Hacks: Accessibility Challenge 2027</title>
+    <link>https://todothon.es/evento/neighborhood-hacks-accessibility-challenge-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/neighborhood-hacks-accessibility-challenge-2027</guid>
+    <description>15–19 ene 2027 · Online · Neighborhood Hacks</description>
+  </item>
+  <item>
     <title>JordanSec CTF 2027</title>
     <link>https://todothon.es/evento/jordansec-ctf-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/jordansec-ctf-2027</guid>
@@ -583,6 +583,12 @@
     <description>20–23 ene 2027 · Online · women in data</description>
   </item>
   <item>
+    <title>Claude Hackathon | Cambridge Spark España x WeWork</title>
+    <link>https://todothon.es/evento/claude-hackathon-cambridge-spark-espana-x-wework-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/claude-hackathon-cambridge-spark-espana-x-wework-2027</guid>
+    <description>21 ene 2027 · Barcelona · Cambridge Spark</description>
+  </item>
+  <item>
     <title>JerseyJam</title>
     <link>https://todothon.es/evento/jerseyjam-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/jerseyjam-2027</guid>
@@ -599,12 +605,6 @@
     <link>https://todothon.es/evento/sunnyhacks-jan-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/sunnyhacks-jan-2027</guid>
     <description>25 ene – 1 feb 2027 · Online · SunnyHacks</description>
-  </item>
-  <item>
-    <title>Larpable Pitch Competition</title>
-    <link>https://todothon.es/evento/larpable-pitch-competition-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/larpable-pitch-competition-2027</guid>
-    <description>25 ene – 1 feb 2027 · Online · Larpable</description>
   </item>
 </channel>
 </rss>

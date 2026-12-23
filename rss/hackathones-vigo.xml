@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Todothon · Hackathones en Vigo</title>
+  <link>https://todothon.es/</link>
+  <atom:link href="https://todothon.es/rss/hackathones-vigo.xml" rel="self" type="application/rss+xml" />
+  <description>Todothon · Hackathones en Vigo: hackathones, game jams y CTF, actualizado cada día.</description>
+  <language>es</language>
+  <item>
+    <title>Hackathon IN+DEF · Edición Vigo</title>
+    <link>https://todothon.es/evento/hackathon-in-def-edicion-vigo-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackathon-in-def-edicion-vigo-2027</guid>
+    <description>28 ene 2027 · Vigo · Fundación EOI (Programa IN+DEF)</description>
+  </item>
+</channel>
+</rss>

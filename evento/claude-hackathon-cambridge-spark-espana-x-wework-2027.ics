@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Claude Hackathon | Cambridge Spark España x WeWork
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:luma-evt-JodX5fCrF1VLM41@todothon.es
+DTSTAMP:20261223T123212Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Claude Hackathon | Cambridge Spark España x WeWork
+LOCATION:Barcelona
+DESCRIPTION:https://luma.com/wqiyqwu5\n\nMás información: https://todotho
+ n.es/evento/claude-hackathon-cambridge-spark-espana-x-wework-2027
+URL:https://luma.com/wqiyqwu5
+END:VEVENT
+END:VCALENDAR

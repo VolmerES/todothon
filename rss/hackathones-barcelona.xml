@@ -7,6 +7,12 @@
   <description>Todothon · Hackathones en Barcelona: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
+    <title>Claude Hackathon | Cambridge Spark España x WeWork</title>
+    <link>https://todothon.es/evento/claude-hackathon-cambridge-spark-espana-x-wework-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/claude-hackathon-cambridge-spark-espana-x-wework-2027</guid>
+    <description>21 ene 2027 · Barcelona · Cambridge Spark</description>
+  </item>
+  <item>
     <title>Buildathon · Crea una herramienta para tu empresa con IA</title>
     <link>https://todothon.es/evento/buildathon-crea-una-herramienta-para-tu-empresa-con-ia-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/buildathon-crea-una-herramienta-para-tu-empresa-con-ia-2027</guid>
@@ -59,6 +65,12 @@
     <link>https://todothon.es/evento/open-gateway-hackathon-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/open-gateway-hackathon-2027</guid>
     <description>2–3 mar 2027 · Barcelona · Talent Arena · GSMA Open Gateway</description>
+  </item>
+  <item>
+    <title>Tech Venture Challenge</title>
+    <link>https://todothon.es/evento/tech-venture-challenge-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/tech-venture-challenge-2027</guid>
+    <description>5 mar 2027 · Barcelona · FIBVisiona</description>
   </item>
 </channel>
 </rss>
