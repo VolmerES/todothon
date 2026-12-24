@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Month of Horror #4: Tortured Artist
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-month-of-horror-4@todothon.es
+DTSTAMP:20261224T123942Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270222
+SUMMARY:Month of Horror #4: Tortured Artist
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/month-of-horror-4\n\nMás información: htt
+ ps://todothon.es/evento/month-of-horror-4-tortured-artist-2027
+URL:https://itch.io/jam/month-of-horror-4
+END:VEVENT
+END:VCALENDAR
