@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Playzy Games Hackathon
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32468@todothon.es
+DTSTAMP:20261225T122613Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270205
+SUMMARY:Playzy Games Hackathon
+LOCATION:Online
+DESCRIPTION:https://playzy-games-hackathon.devpost.com/\n\nMás informació
+ n: https://todothon.es/evento/playzy-games-hackathon-2027
+URL:https://playzy-games-hackathon.devpost.com/
+END:VEVENT
+END:VCALENDAR

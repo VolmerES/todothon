@@ -162,5 +162,23 @@
     <guid isPermaLink="true">https://todothon.es/evento/tech-riders-league-hackathon-final-2027</guid>
     <description>8 may 2027 · Madrid · Tech Riders</description>
   </item>
+  <item>
+    <title>Web Engines Hackfest 2027</title>
+    <link>https://todothon.es/evento/web-engines-hackfest-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/web-engines-hackfest-2027</guid>
+    <description>7 jun 2027 · A Coruña · Igalia</description>
+  </item>
+  <item>
+    <title>V Edición Hackathon Movilidad Valencia 2027</title>
+    <link>https://todothon.es/evento/v-edicion-hackathon-movilidad-valencia-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/v-edicion-hackathon-movilidad-valencia-2027</guid>
+    <description>10 sept 2027 · Valencia · ONKLUB</description>
+  </item>
+  <item>
+    <title>III Edición Hackathon Movilidad Zaragoza 2027</title>
+    <link>https://todothon.es/evento/iii-edicion-hackathon-movilidad-zaragoza-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/iii-edicion-hackathon-movilidad-zaragoza-2027</guid>
+    <description>17–18 sept 2027 · Zaragoza · ONKLUB</description>
+  </item>
 </channel>
 </rss>

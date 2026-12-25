@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:devevents-visionpsy-hackathon-build-agents-that-see-2027-01-11@todothon
  .es
-DTSTAMP:20261224T123942Z
+DTSTAMP:20261225T122613Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270118
 SUMMARY:VisionPsy Hackathon: Build Agents That See
