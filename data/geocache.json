@@ -144,5 +144,12 @@
  "Edificio Impulsa, Edificio Impulsa, Parque Científico Tecnológico, C/ Los Prados 166, Gijón": null,
  "Edificio CITEXVI, Edificio CITEXVI, Universidade de Vigo, Campus de Lagoas-Marcosende, Vigo": null,
  "UPC Campus Nord, UPC Campus Nord, Edifici K2M, C. de Jordi Girona, Barcelona": null,
- "Universidad Camilo José Cela, Universidad Camilo José Cela, Madrid": null
+ "Universidad Camilo José Cela, Universidad Camilo José Cela, Madrid": null,
+ "Palexco, Palexco, A Coruña": null,
+ "Las Naves, Las Naves, Valencia": null,
+ "La Azucarera, La Azucarera, Zaragoza": {
+  "lat": 41.6636248,
+  "lon": -0.8682988,
+  "nombre": "La Azucarera, 20, Calle Mas de las Matas, La Azucarera, El Rabal, Zaragoza, Aragón, 50014, España"
+ }
 }
