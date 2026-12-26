@@ -7,9 +7,9 @@ X-WR-CALNAME:NeuroQuest - Exploring the Science of the Mind
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:devpost-32335@todothon.es
-DTSTAMP:20261225T122613Z
+DTSTAMP:20261226T115041Z
 DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261231
 SUMMARY:NeuroQuest - Exploring the Science of the Mind
 LOCATION:Online
 DESCRIPTION:https://neuro-quest.devpost.com/\n\nMás información: https://

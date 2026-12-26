@@ -13,18 +13,6 @@
     <description>20–26 dic 2026 · Online · CiV</description>
   </item>
   <item>
-    <title>idktheCTF 2026 [$40,000 in prizes!]</title>
-    <link>https://todothon.es/evento/idkthectf-2026-40-000-in-prizes</link>
-    <guid isPermaLink="true">https://todothon.es/evento/idkthectf-2026-40-000-in-prizes</guid>
-    <description>26–28 dic 2026 · Online · idktheflag</description>
-  </item>
-  <item>
-    <title>BYPASS CTF 2026–27 Qualifiers</title>
-    <link>https://todothon.es/evento/bypass-ctf-2026-27-qualifiers</link>
-    <guid isPermaLink="true">https://todothon.es/evento/bypass-ctf-2026-27-qualifiers</guid>
-    <description>26–27 dic 2026 · Online · ISDF AIT</description>
-  </item>
-  <item>
     <title>pothloe CTF 2026</title>
     <link>https://todothon.es/evento/pothloe-ctf-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/pothloe-ctf-2026</guid>
@@ -71,6 +59,12 @@
     <link>https://todothon.es/evento/knightctf-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/knightctf-2027</guid>
     <description>20–21 ene 2027 · Online · Knight Squad</description>
+  </item>
+  <item>
+    <title>LNMHACKS CTF 2027</title>
+    <link>https://todothon.es/evento/lnmhacks-ctf-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/lnmhacks-ctf-2027</guid>
+    <description>22–24 ene 2027 · Online · d$Und34d0g$</description>
   </item>
   <item>
     <title>QUESTCON CTF 2027</title>
@@ -143,6 +137,12 @@
     <link>https://todothon.es/evento/undutmaning-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/undutmaning-2027</guid>
     <description>20 mar 2027 · Online · Undutmaning</description>
+  </item>
+  <item>
+    <title>VolgaCTF 2027 Qualifier</title>
+    <link>https://todothon.es/evento/volgactf-2027-qualifier</link>
+    <guid isPermaLink="true">https://todothon.es/evento/volgactf-2027-qualifier</guid>
+    <description>27–28 mar 2027 · Online · VolgaCTF.org</description>
   </item>
 </channel>
 </rss>

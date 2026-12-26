@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beginner's Jam Winter 2026
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-beginners-jam-winter-2026@todothon.es
+DTSTAMP:20261226T115041Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270104
+SUMMARY:Beginner's Jam Winter 2026
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/beginners-jam-winter-2026\n\nMás informaci
+ ón: https://todothon.es/evento/beginner-s-jam-winter-2026
+URL:https://itch.io/jam/beginners-jam-winter-2026
+END:VEVENT
+END:VCALENDAR

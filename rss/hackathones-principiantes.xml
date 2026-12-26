@@ -31,10 +31,10 @@
     <description>4 nov 2026 – 26 jun 2027 · Online · Binnovative</description>
   </item>
   <item>
-    <title>SLAY HACKS</title>
-    <link>https://todothon.es/evento/slay-hacks-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/slay-hacks-2026</guid>
-    <description>7 nov – 25 dic 2026 · Online · cite &amp; slayy</description>
+    <title>Silicon Valley Buildathon</title>
+    <link>https://todothon.es/evento/silicon-valley-buildathon-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/silicon-valley-buildathon-2026</guid>
+    <description>8 nov – 28 dic 2026 · Online · Silicon Hacks Team</description>
   </item>
   <item>
     <title>Teens in AI Global Challenge 2027</title>
@@ -47,12 +47,6 @@
     <link>https://todothon.es/evento/unihacks-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/unihacks-2026</guid>
     <description>15 nov 2026 – 25 ene 2027 · Online · VidOpt LLC</description>
-  </item>
-  <item>
-    <title>Global Perceive Drawing Challenge  </title>
-    <link>https://todothon.es/evento/global-perceive-drawing-challenge-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/global-perceive-drawing-challenge-2026</guid>
-    <description>23 nov – 26 dic 2026 · Online · Perceive</description>
   </item>
   <item>
     <title>Global Open source competition (Elite Coders Winter of Code)</title>
@@ -82,13 +76,7 @@
     <title>NeuroQuest - Exploring the Science of the Mind</title>
     <link>https://todothon.es/evento/neuroquest-exploring-the-science-of-the-mind-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/neuroquest-exploring-the-science-of-the-mind-2026</guid>
-    <description>5–26 dic 2026 · Online · GlobalInnovationLeague</description>
-  </item>
-  <item>
-    <title>GenomeX: Decoding the Blueprint of Life</title>
-    <link>https://todothon.es/evento/genomex-decoding-the-blueprint-of-life-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/genomex-decoding-the-blueprint-of-life-2026</guid>
-    <description>5–26 dic 2026 · Online · GlobalInnovationLeague</description>
+    <description>5–30 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
     <title>BioDiscovery: Exploring the Science of Life</title>
@@ -107,24 +95,6 @@
     <link>https://todothon.es/evento/ai-in-finance-investing-financial-decisions-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-in-finance-investing-financial-decisions-2026</guid>
     <description>10 dic 2026 – 10 ene 2027 · Online · Open Health AI Collective</description>
-  </item>
-  <item>
-    <title>Computational Science Challenge</title>
-    <link>https://todothon.es/evento/computational-science-challenge-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/computational-science-challenge-2026</guid>
-    <description>10–26 dic 2026 · Online · GlobalInnovationLeague</description>
-  </item>
-  <item>
-    <title>Future Materials</title>
-    <link>https://todothon.es/evento/future-materials-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/future-materials-2026</guid>
-    <description>10–26 dic 2026 · Online · GlobalInnovationLeague</description>
-  </item>
-  <item>
-    <title>Smart Infrastructure</title>
-    <link>https://todothon.es/evento/smart-infrastructure-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/smart-infrastructure-2026</guid>
-    <description>10–26 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
     <title>Nebius AI Builder Hackathon</title>
@@ -185,6 +155,12 @@
     <link>https://todothon.es/evento/12-days-of-ai-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/12-days-of-ai-2026</guid>
     <description>25 dic 2026 – 14 ene 2027 · Online · Westwood AI Club</description>
+  </item>
+  <item>
+    <title>Beginner&apos;s Jam Winter 2026</title>
+    <link>https://todothon.es/evento/beginner-s-jam-winter-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/beginner-s-jam-winter-2026</guid>
+    <description>26 dic 2026 – 3 ene 2027 · Online · Vatredox</description>
   </item>
   <item>
     <title>HackTheCure</title>
@@ -295,16 +271,16 @@
     <description>27 ene – 24 feb 2027 · Online · Launchly</description>
   </item>
   <item>
-    <title>hack55</title>
-    <link>https://todothon.es/evento/hack55-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hack55-2027</guid>
-    <description>29 ene – 1 feb 2027 · Online · hack55</description>
-  </item>
-  <item>
     <title>Playzy Games Hackathon</title>
     <link>https://todothon.es/evento/playzy-games-hackathon-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/playzy-games-hackathon-2027</guid>
     <description>29 ene – 4 feb 2027 · Online · Playzy</description>
+  </item>
+  <item>
+    <title>hack55</title>
+    <link>https://todothon.es/evento/hack55-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hack55-2027</guid>
+    <description>29 ene – 1 feb 2027 · Online · hack55</description>
   </item>
   <item>
     <title>HackTitan</title>
