@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-25T12:21:58.758Z",
+ "fecha": "2026-12-26T11:46:23.829Z",
  "fuentes": {
   "42": 0,
-  "devpost": 83,
+  "devpost": 78,
   "mlh": 0,
   "ctftime": 20,
   "itch": 16,
@@ -19,6 +19,6 @@
  "avisos": [
   "42 ha fallado: https://todothon.volmer.es/api/traer.php?f=42 → HTTP 502"
  ],
- "total": 180,
+ "total": 175,
  "espana": 52
 }
