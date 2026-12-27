@@ -1,24 +1,26 @@
 {
- "fecha": "2026-12-26T11:46:23.829Z",
+ "fecha": "2026-12-27T11:53:22.212Z",
  "fuentes": {
   "42": 0,
-  "devpost": 78,
+  "devpost": 74,
   "mlh": 0,
   "ctftime": 20,
   "itch": 16,
   "eventbrite": 2,
-  "devevents": 8,
+  "devevents": 7,
   "GDG": 0,
   "Luma": 5,
   "Meetup": 0,
-  "saraoia": 44,
-  "Hackathon Hub": 16,
+  "saraoia": 0,
+  "Hackathon Hub": 19,
   "manuales": 3,
   "Búsqueda IA": 11
  },
  "avisos": [
-  "42 ha fallado: https://todothon.volmer.es/api/traer.php?f=42 → HTTP 502"
+  "42 ha fallado: https://todothon.volmer.es/api/traer.php?f=42 → HTTP 502",
+  "saraoia ha fallado: https://saraoia.com/hackathons → HTTP 503",
+  "saraoia ha pasado de 44 eventos a 0"
  ],
- "total": 175,
- "espana": 52
+ "total": 171,
+ "espana": 53
 }
