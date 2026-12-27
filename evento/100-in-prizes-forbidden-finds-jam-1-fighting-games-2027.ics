@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:$100 in Prizes | Forbidden Finds Jam #1: Fighting Games
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-forbidden-finds-fighting-games@todothon.es
+DTSTAMP:20261227T115746Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270117
+SUMMARY:$100 in Prizes | Forbidden Finds Jam #1: Fighting Games
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/forbidden-finds-fighting-games\n\nMás info
+ rmación: https://todothon.es/evento/100-in-prizes-forbidden-finds-jam-1-f
+ ighting-games-2027
+URL:https://itch.io/jam/forbidden-finds-fighting-games
+END:VEVENT
+END:VCALENDAR

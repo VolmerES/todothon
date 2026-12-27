@@ -19,12 +19,6 @@
     <description>18 jul 2026 – 14 ene 2027 · Online · Student Organization</description>
   </item>
   <item>
-    <title>GenHacks</title>
-    <link>https://todothon.es/evento/genhacks-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/genhacks-2026</guid>
-    <description>1 nov – 26 dic 2026 · Online · Shail &amp; Sharaf</description>
-  </item>
-  <item>
     <title>Open Agentic Web Challenge</title>
     <link>https://todothon.es/evento/open-agentic-web-challenge-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/open-agentic-web-challenge-2026</guid>
@@ -71,12 +65,6 @@
     <link>https://todothon.es/evento/agentra-2k26-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/agentra-2k26-2026</guid>
     <description>4 dic 2026 – 12 feb 2027 · Online · Innovation Hacks</description>
-  </item>
-  <item>
-    <title>AI for Humanity</title>
-    <link>https://todothon.es/evento/ai-for-humanity-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/ai-for-humanity-2026</guid>
-    <description>5–27 dic 2026 · Online · GlobalInnovationLeague</description>
   </item>
   <item>
     <title>NeuroQuest - Exploring the Science of the Mind</title>
@@ -127,12 +115,6 @@
     <description>20–27 dic 2026 · Online · ForgeHacks</description>
   </item>
   <item>
-    <title>Global FinTech Innovation Challenge 2026</title>
-    <link>https://todothon.es/evento/global-fintech-innovation-challenge-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/global-fintech-innovation-challenge-2026</guid>
-    <description>20–27 dic 2026 · Online · GlobalInnovationLeague</description>
-  </item>
-  <item>
     <title>checkpoint x lineage — unfinished business</title>
     <link>https://todothon.es/evento/checkpoint-x-lineage-unfinished-business-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/checkpoint-x-lineage-unfinished-business-2026</guid>
@@ -149,6 +131,12 @@
     <link>https://todothon.es/evento/12-days-of-ai-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/12-days-of-ai-2026</guid>
     <description>25 dic 2026 – 14 ene 2027 · Online · Westwood AI Club</description>
+  </item>
+  <item>
+    <title>UEC BuildFest</title>
+    <link>https://todothon.es/evento/uec-buildfest-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/uec-buildfest-2026</guid>
+    <description>27 dic 2026 – 3 ene 2027 · Online · not yet</description>
   </item>
   <item>
     <title>MACHINE AGE</title>

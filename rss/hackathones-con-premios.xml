@@ -7,12 +7,6 @@
   <description>Todothon · Hackathones con premios: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>GenHacks</title>
-    <link>https://todothon.es/evento/genhacks-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/genhacks-2026</guid>
-    <description>1 nov – 26 dic 2026 · Online · Shail &amp; Sharaf</description>
-  </item>
-  <item>
     <title>HackOut! 2027</title>
     <link>https://todothon.es/evento/hackout-2027-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackout-2027-2026</guid>
@@ -115,12 +109,6 @@
     <description>20–30 dic 2026 · Online · Hyperlattice</description>
   </item>
   <item>
-    <title>CiV Advent Mini-CTF Week </title>
-    <link>https://todothon.es/evento/civ-advent-mini-ctf-week-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/civ-advent-mini-ctf-week-2026</guid>
-    <description>20–26 dic 2026 · Online · CiV</description>
-  </item>
-  <item>
     <title>checkpoint x lineage — unfinished business</title>
     <link>https://todothon.es/evento/checkpoint-x-lineage-unfinished-business-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/checkpoint-x-lineage-unfinished-business-2026</guid>
@@ -133,16 +121,10 @@
     <description>22 dic 2026 – 25 ene 2027 · Online · Devpost</description>
   </item>
   <item>
-    <title>$40 Unremarkable Game Jam 3</title>
-    <link>https://todothon.es/evento/40-unremarkable-game-jam-3-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/40-unremarkable-game-jam-3-2026</guid>
-    <description>26 dic 2026 – 9 ene 2027 · Online · Unremarkable1</description>
-  </item>
-  <item>
     <title>HackTheCure</title>
     <link>https://todothon.es/evento/hackthecure-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/hackthecure-2026</guid>
-    <description>27 dic 2026 – 2 ene 2027 · Online · HackTheCure</description>
+    <description>27 dic 2026 – 3 ene 2027 · Online · HackTheCure</description>
   </item>
   <item>
     <title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes</title>
@@ -179,6 +161,12 @@
     <link>https://todothon.es/evento/gaianspace-perihelion-ctf-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/gaianspace-perihelion-ctf-2027</guid>
     <description>2–3 ene 2027 · Online · GaianSpace</description>
+  </item>
+  <item>
+    <title>$100 in Prizes | Forbidden Finds Jam #1: Fighting Games</title>
+    <link>https://todothon.es/evento/100-in-prizes-forbidden-finds-jam-1-fighting-games-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/100-in-prizes-forbidden-finds-jam-1-fighting-games-2027</guid>
+    <description>2–16 ene 2027 · Online · Forbidden Fruit Productions</description>
   </item>
   <item>
     <title>Club Club Jam Jam 2 | $5,800+ in prizes, GDC Passes</title>
@@ -281,12 +269,6 @@
     <link>https://todothon.es/evento/ai-for-human-impact-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-for-human-impact-2027</guid>
     <description>6–13 feb 2027 · Online · AI for Human Impact</description>
-  </item>
-  <item>
-    <title>Preply × OpenAI × AWS Hackathon: Tailored Learning</title>
-    <link>https://todothon.es/evento/preply-openai-aws-hackathon-tailored-learning-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/preply-openai-aws-hackathon-tailored-learning-2027</guid>
-    <description>12–13 feb 2027 · Barcelona · Preply</description>
   </item>
   <item>
     <title>barcelonahackathon</title>

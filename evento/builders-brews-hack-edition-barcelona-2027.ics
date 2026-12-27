@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Builders & Brews: Hack Edition Barcelona
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:hackathonhub-builders-brews-hack-edition-barcelona-barcelona-2027@todot
+ hon.es
+DTSTAMP:20261227T115746Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Builders & Brews: Hack Edition Barcelona
+LOCATION:Barcelona\, Barcelona
+DESCRIPTION:https://luma.com/builders-2hbd\n\nMás información: https://to
+ dothon.es/evento/builders-brews-hack-edition-barcelona-2027
+URL:https://luma.com/builders-2hbd
+END:VEVENT
+END:VCALENDAR
