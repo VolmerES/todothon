@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Todothon · Hackathones en Pozuelo de Alarcón
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:hackathonhub-ggj27-universidad-francisco-de-vitoria-pozuelo-de-alarcon-
+ 2027@todothon.es
+DTSTAMP:20261228T134352Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:GGJ27 Universidad Francisco de Vitoria
+LOCATION:Pozuelo de Alarcón\, Pozuelo de Alarcón
+DESCRIPTION:https://globalgamejam.org/jam-sites/2027/ggj27-universidad-fran
+ cisco-de-vitoria\n\nMás información: https://todothon.es/evento/ggj27-un
+ iversidad-francisco-de-vitoria-2027
+URL:https://globalgamejam.org/jam-sites/2027/ggj27-universidad-francisco-de
+ -vitoria
+END:VEVENT
+END:VCALENDAR

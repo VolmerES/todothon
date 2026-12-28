@@ -97,28 +97,10 @@
     <description>19 dic 2026 – 6 ene 2027 · Online · CodeTheCure</description>
   </item>
   <item>
-    <title>ForgeHacks December 2026</title>
-    <link>https://todothon.es/evento/forgehacks-december-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/forgehacks-december-2026</guid>
-    <description>20–27 dic 2026 · Online · ForgeHacks</description>
-  </item>
-  <item>
-    <title>Global Mathematical Modeling &amp; Innovation Challenge</title>
-    <link>https://todothon.es/evento/global-mathematical-modeling-innovation-challenge-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/global-mathematical-modeling-innovation-challenge-2026</guid>
-    <description>20–27 dic 2026 · Online · GlobalInnovationLeague</description>
-  </item>
-  <item>
     <title>AQX Sports Analytics Data Bowl 5.0</title>
     <link>https://todothon.es/evento/aqx-sports-analytics-data-bowl-5-0-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/aqx-sports-analytics-data-bowl-5-0-2026</guid>
     <description>20 dic 2026 – 5 ene 2027 · Online · Devpost</description>
-  </item>
-  <item>
-    <title>checkpoint x lineage — unfinished business</title>
-    <link>https://todothon.es/evento/checkpoint-x-lineage-unfinished-business-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/checkpoint-x-lineage-unfinished-business-2026</guid>
-    <description>21–27 dic 2026 · Online · Checkpoint</description>
   </item>
   <item>
     <title>12 days of AI</title>
@@ -143,12 +125,6 @@
     <link>https://todothon.es/evento/janhacks-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/janhacks-2027</guid>
     <description>1 ene – 1 mar 2027 · Online · JanHacks</description>
-  </item>
-  <item>
-    <title>MOROCCO DEV CHALLENGE 2027</title>
-    <link>https://todothon.es/evento/morocco-dev-challenge-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/morocco-dev-challenge-2027</guid>
-    <description>1–8 ene 2027 · Online · Independent Student Organizer</description>
   </item>
   <item>
     <title>Steel City Codes Healthcare Hackathon</title>
@@ -205,10 +181,22 @@
     <description>23–30 ene 2027 · Online · NJhackers</description>
   </item>
   <item>
+    <title>BrewHacks 2027</title>
+    <link>https://todothon.es/evento/brewhacks-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/brewhacks-2027</guid>
+    <description>23 ene 2027 · Online · COFFEE at UC Davis</description>
+  </item>
+  <item>
     <title>QUESTCON CTF 2027</title>
     <link>https://todothon.es/evento/questcon-ctf-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/questcon-ctf-2027</guid>
     <description>23–24 ene 2027 · Online · OWASP_PCCOE-CORE</description>
+  </item>
+  <item>
+    <title>MOROCCO DEV CHALLENGE 2027</title>
+    <link>https://todothon.es/evento/morocco-dev-challenge-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/morocco-dev-challenge-2027</guid>
+    <description>24–30 ene 2027 · Online · Independent Student Organizer</description>
   </item>
   <item>
     <title>SunnyHacks Jan 2027</title>
@@ -263,6 +251,12 @@
     <link>https://todothon.es/evento/tech-for-pets-webs-for-animal-shelters-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/tech-for-pets-webs-for-animal-shelters-2027</guid>
     <description>6 feb 2027 · Barcelona · Tech for Pets y Le Wagon</description>
+  </item>
+  <item>
+    <title>Devsprint</title>
+    <link>https://todothon.es/evento/devsprint-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/devsprint-2027</guid>
+    <description>7–27 feb 2027 · Online · devharbour</description>
   </item>
   <item>
     <title>MEGA Hackathon 2027</title>

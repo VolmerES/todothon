@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BrewHacks 2027
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32338@todothon.es
+DTSTAMP:20261228T134352Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:BrewHacks 2027
+LOCATION:Online
+DESCRIPTION:https://brewhacks-2027.devpost.com/\n\nMás información: https
+ ://todothon.es/evento/brewhacks-2027
+URL:https://brewhacks-2027.devpost.com/
+END:VEVENT
+END:VCALENDAR

@@ -61,28 +61,22 @@
     <description>1–31 dic 2026 · Online · Zyrelyx</description>
   </item>
   <item>
-    <title>HackTheFashion Global&apos;26</title>
-    <link>https://todothon.es/evento/hackthefashion-global-26-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackthefashion-global-26-2026</guid>
-    <description>8 dic 2026 – 21 ene 2027 · Online · AI SKILLS LAB KIET</description>
-  </item>
-  <item>
     <title>ConstructEd 2026</title>
     <link>https://todothon.es/evento/constructed-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/constructed-2026</guid>
     <description>8–29 dic 2026 · Online · LeapOn</description>
   </item>
   <item>
+    <title>HackTheFashion Global&apos;26</title>
+    <link>https://todothon.es/evento/hackthefashion-global-26-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackthefashion-global-26-2026</guid>
+    <description>8 dic 2026 – 21 ene 2027 · Online · AI SKILLS LAB KIET</description>
+  </item>
+  <item>
     <title>CSAI RESEARCH | WINTER 26</title>
     <link>https://todothon.es/evento/csai-research-winter-26-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/csai-research-winter-26-2026</guid>
     <description>8–31 dic 2026 · Online · Cal Poly San Luis Obispo</description>
-  </item>
-  <item>
-    <title>NeuroAI Hackathon</title>
-    <link>https://todothon.es/evento/neuroai-hackathon-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/neuroai-hackathon-2026</guid>
-    <description>13–27 dic 2026 · Online · NeuroAI Initiative</description>
   </item>
   <item>
     <title>Nebius AI Builder Hackathon</title>
@@ -97,22 +91,10 @@
     <description>19 dic 2026 – 18 ene 2027 · Online · Cosmo Hacks</description>
   </item>
   <item>
-    <title>ForgeHacks December 2026</title>
-    <link>https://todothon.es/evento/forgehacks-december-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/forgehacks-december-2026</guid>
-    <description>20–27 dic 2026 · Online · ForgeHacks</description>
-  </item>
-  <item>
     <title>CrackleHacks</title>
     <link>https://todothon.es/evento/cracklehacks-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/cracklehacks-2026</guid>
     <description>20–30 dic 2026 · Online · Hyperlattice</description>
-  </item>
-  <item>
-    <title>checkpoint x lineage — unfinished business</title>
-    <link>https://todothon.es/evento/checkpoint-x-lineage-unfinished-business-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/checkpoint-x-lineage-unfinished-business-2026</guid>
-    <description>21–27 dic 2026 · Online · Checkpoint</description>
   </item>
   <item>
     <title>Learn AR with SPECS</title>
@@ -139,9 +121,9 @@
     <description>31 dic 2026 · Online · HoustonHacks2026</description>
   </item>
   <item>
-    <title>[$10,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero</title>
-    <link>https://todothon.es/evento/10-0000-cash-prize-gdc-2027-tripothon-s1-5-game-jam-chapter-zero-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/10-0000-cash-prize-gdc-2027-tripothon-s1-5-game-jam-chapter-zero-2026</guid>
+    <title>[$100,000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero</title>
+    <link>https://todothon.es/evento/100-000-cash-prize-gdc-2027-tripothon-s1-5-game-jam-chapter-zero-2026</link>
+    <guid isPermaLink="true">https://todothon.es/evento/100-000-cash-prize-gdc-2027-tripothon-s1-5-game-jam-chapter-zero-2026</guid>
     <description>31 dic 2026 – 30 ene 2027 · Online · Tripoai</description>
   </item>
   <item>
@@ -269,6 +251,12 @@
     <link>https://todothon.es/evento/ai-for-human-impact-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/ai-for-human-impact-2027</guid>
     <description>6–13 feb 2027 · Online · AI for Human Impact</description>
+  </item>
+  <item>
+    <title>Preply × OpenAI × AWS Hackathon: Tailored Learning</title>
+    <link>https://todothon.es/evento/preply-openai-aws-hackathon-tailored-learning-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/preply-openai-aws-hackathon-tailored-learning-2027</guid>
+    <description>12–13 feb 2027 · Barcelona · Preply</description>
   </item>
   <item>
     <title>barcelonahackathon</title>

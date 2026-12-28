@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Devsprint
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32486@todothon.es
+DTSTAMP:20261228T134352Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270228
+SUMMARY:Devsprint
+LOCATION:Online
+DESCRIPTION:https://devsprint.devpost.com/\n\nMás información: https://to
+ dothon.es/evento/devsprint-2027
+URL:https://devsprint.devpost.com/
+END:VEVENT
+END:VCALENDAR

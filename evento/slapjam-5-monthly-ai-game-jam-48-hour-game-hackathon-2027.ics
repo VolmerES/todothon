@@ -7,7 +7,7 @@ X-WR-CALNAME:Slapjam #5: Monthly AI Game Jam (48-hour game hackathon)
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:itch-slapjam-ai-5@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:Slapjam #5: Monthly AI Game Jam (48-hour game hackathon)

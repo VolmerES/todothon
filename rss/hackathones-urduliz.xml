@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Todothon · Hackathones en Urduliz</title>
+  <link>https://todothon.es/</link>
+  <atom:link href="https://todothon.es/rss/hackathones-urduliz.xml" rel="self" type="application/rss+xml" />
+  <description>Todothon · Hackathones en Urduliz: hackathones, game jams y CTF, actualizado cada día.</description>
+  <language>es</language>
+  <item>
+    <title>Global Game Jam 2027 at 42 Urduliz Bizkaia</title>
+    <link>https://todothon.es/evento/global-game-jam-2027-at-42-urduliz-bizkaia</link>
+    <guid isPermaLink="true">https://todothon.es/evento/global-game-jam-2027-at-42-urduliz-bizkaia</guid>
+    <description>29–31 ene 2027 · Urduliz · 42 Urduliz Bizkaia</description>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Todothon · Hackathones en Urduliz
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:hackathonhub-global-game-jam-2027-at-42-urduliz-bizkaia-urduliz-2027@to
+ dothon.es
+DTSTAMP:20261228T134352Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Global Game Jam 2027 at 42 Urduliz Bizkaia
+LOCATION:Urduliz\, Urduliz
+DESCRIPTION:https://globalgamejam.org/jam-sites/2027/ggj27-42-urduliz-bizka
+ ia\n\nMás información: https://todothon.es/evento/global-game-jam-2027-a
+ t-42-urduliz-bizkaia
+URL:https://globalgamejam.org/jam-sites/2027/ggj27-42-urduliz-bizkaia
+END:VEVENT
+END:VCALENDAR

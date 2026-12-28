@@ -7,7 +7,7 @@ X-WR-CALNAME:Todothon · Hackathones online
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:devevents-algobharat-regional-hackathons-2026-06-04@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20260604
 DTEND;VALUE=DATE:20270102
 SUMMARY:AlgoBharat Regional Hackathons
@@ -19,7 +19,7 @@ URL:https://dev.events/conferences/algo-bharat-regional-hackathons-rz09-6q7
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-30740@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20270116
 SUMMARY:Code for Humanity
@@ -30,7 +30,7 @@ URL:https://code-for-humanity.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-30764@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20270115
 SUMMARY:Syntax Summit
@@ -41,7 +41,7 @@ URL:https://syntax-summit.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31108@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20270103
 SUMMARY:InnovArt 2027: Art and Technology Hack Day
@@ -52,7 +52,7 @@ URL:https://innovart2027.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31873@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20270202
 SUMMARY:HackOut! 2027
@@ -63,7 +63,7 @@ URL:https://hackout-branchout.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31974@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20270627
 SUMMARY:PhysTech 2027: Physical Activity and Technology Hack Day
@@ -75,7 +75,7 @@ URL:https://phystech2027.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32060@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261229
 SUMMARY:Silicon Valley Buildathon
@@ -86,7 +86,7 @@ URL:https://silicon-valley-buildathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32026@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Open Agentic Web Challenge
@@ -97,7 +97,7 @@ URL:https://cognizant-agenticweb.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31905@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270216
 SUMMARY:Teens in AI Global Challenge 2027
@@ -108,7 +108,7 @@ URL:https://teens-in-ai.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32141@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270126
 SUMMARY:unihacks
@@ -119,7 +119,7 @@ URL:https://unihacks-youth.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31571@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20270113
 SUMMARY:Cloud9 x JetBrains: Sky's The Limit Hackathon 2026
@@ -130,7 +130,7 @@ URL:https://cloud9.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31886@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20270202
 SUMMARY:Build with AI - PICO Space Program
@@ -140,19 +140,8 @@ DESCRIPTION:https://pico-space-program.devpost.com/\n\nMás información: h
 URL:https://pico-space-program.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:devpost-31924@todothon.es
-DTSTAMP:20261227T115746Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20270201
-SUMMARY:HACKRISE'26 
-LOCATION:Online
-DESCRIPTION:https://hackrise-26.devpost.com/\n\nMás información: https://
- todothon.es/evento/hackrise-26-2026
-URL:https://hackrise-26.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:devpost-32267@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20270101
 SUMMARY:Global Open source competition (Elite Coders Winter of Code)
@@ -163,8 +152,19 @@ DESCRIPTION:https://ecwoc.devpost.com/\n\nMás información: https://todoth
 URL:https://ecwoc.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:devpost-31924@todothon.es
+DTSTAMP:20261228T134352Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270201
+SUMMARY:HACKRISE'26 
+LOCATION:Online
+DESCRIPTION:https://hackrise-26.devpost.com/\n\nMás información: https://
+ todothon.es/evento/hackrise-26-2026
+URL:https://hackrise-26.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:devpost-31893@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270126
 SUMMARY:Twilio Voice AI Hackathon
@@ -175,7 +175,7 @@ URL:https://twilio.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32231@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
 SUMMARY:Zyrelyx Global AI Hackathon
@@ -186,7 +186,7 @@ URL:https://zyrelyx-global-ai-hackathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32282@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261229
 SUMMARY:UrbanForge: Engineering Tomorrow's Cities
@@ -197,7 +197,7 @@ URL:https://urbanforge.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31734@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
 SUMMARY:305 CodeFest Edition December 2026 — 305Hackathons.vercel.app
@@ -209,9 +209,9 @@ URL:https://305codefestdec2026.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32134@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
 SUMMARY:Dev Winter of Creativity
 LOCATION:Online
 DESCRIPTION:https://devwoc.devpost.com/\n\nMás información: https://todot
@@ -220,7 +220,7 @@ URL:https://devwoc.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31641@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270213
 SUMMARY:AGENTRA 2K26
@@ -231,7 +231,7 @@ URL:https://agentra-2k26.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32335@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261231
 SUMMARY:NeuroQuest - Exploring the Science of the Mind
@@ -241,19 +241,8 @@ DESCRIPTION:https://neuro-quest.devpost.com/\n\nMás información: https://
 URL:https://neuro-quest.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:devpost-32230@todothon.es
-DTSTAMP:20261227T115746Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20270122
-SUMMARY:HackTheFashion Global'26
-LOCATION:Online
-DESCRIPTION:https://hackthefashion-global-26.devpost.com/\n\nMás informaci
- ón: https://todothon.es/evento/hackthefashion-global-26-2026
-URL:https://hackthefashion-global-26.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:devpost-32228@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261230
 SUMMARY:ConstructEd 2026
@@ -263,8 +252,19 @@ DESCRIPTION:https://constructed-2026.devpost.com/\n\nMás información: htt
 URL:https://constructed-2026.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:devpost-32230@todothon.es
+DTSTAMP:20261228T134352Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270122
+SUMMARY:HackTheFashion Global'26
+LOCATION:Online
+DESCRIPTION:https://hackthefashion-global-26.devpost.com/\n\nMás informaci
+ ón: https://todothon.es/evento/hackthefashion-global-26-2026
+URL:https://hackthefashion-global-26.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:devpost-32350@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270101
 SUMMARY:CSAI RESEARCH | WINTER 26
@@ -275,7 +275,7 @@ URL:https://csai-research-winter-26.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32343@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20270111
 SUMMARY:AI in Finance: Investing & Financial Decisions
@@ -286,19 +286,8 @@ DESCRIPTION:https://ai-in-finance-investing.devpost.com/\n\nMás informaci
 URL:https://ai-in-finance-investing.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:devpost-32274@todothon.es
-DTSTAMP:20261227T115746Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261228
-SUMMARY:NeuroAI Hackathon
-LOCATION:Online
-DESCRIPTION:https://neuroai-hackathon.devpost.com/\n\nMás información: ht
- tps://todothon.es/evento/neuroai-hackathon-2026
-URL:https://neuroai-hackathon.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:devpost-32103@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20270118
 SUMMARY:Syntax Hacks 2026
@@ -310,7 +299,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:devevents-bytex-open-source-trading-engine-hackathon-2026-12-16@todotho
  n.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20270107
 SUMMARY:Bytex Open-Source Trading Engine Hackathon
@@ -323,7 +312,7 @@ URL:https://dev.events/conferences/bytex-open-source-trading-engine-hackath
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32197@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270312
 SUMMARY:Nebius AI Builder Hackathon
@@ -334,7 +323,7 @@ URL:https://nebiusaibuilderhackathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-30455@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270119
 SUMMARY:Cosmo Hacks 2026
@@ -345,7 +334,7 @@ URL:https://cosmohacks.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32062@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270107
 SUMMARY:CodeTheCure Winter Hackathon: Advancing the Future of Oncology
@@ -356,19 +345,8 @@ DESCRIPTION:https://codethecure-winter-hackathon.devpost.com/\n\nMás infor
 URL:https://codethecure-winter-hackathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:devpost-32319@todothon.es
-DTSTAMP:20261227T115746Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261228
-SUMMARY:ForgeHacks December 2026
-LOCATION:Online
-DESCRIPTION:https://forgehacks-december-2026.devpost.com/\n\nMás informaci
- ón: https://todothon.es/evento/forgehacks-december-2026
-URL:https://forgehacks-december-2026.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:devpost-30359@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261231
 SUMMARY:CrackleHacks
@@ -378,20 +356,8 @@ DESCRIPTION:https://cracklehacks.devpost.com/\n\nMás información: https:/
 URL:https://cracklehacks.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:devpost-32355@todothon.es
-DTSTAMP:20261227T115746Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261228
-SUMMARY:Global Mathematical Modeling & Innovation Challenge
-LOCATION:Online
-DESCRIPTION:https://gil-math-modeling.devpost.com/\n\nMás información: ht
- tps://todothon.es/evento/global-mathematical-modeling-innovation-challenge
- -2026
-URL:https://gil-math-modeling.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:devpost-32430@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20270106
 SUMMARY:AQX Sports Analytics Data Bowl 5.0
@@ -401,19 +367,8 @@ DESCRIPTION:https://aqxanalyticsfive.devpost.com/\n\nMás información: htt
 URL:https://aqxanalyticsfive.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:devpost-32395@todothon.es
-DTSTAMP:20261227T115746Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261228
-SUMMARY:checkpoint x lineage — unfinished business
-LOCATION:Online
-DESCRIPTION:https://checkpoint-x-lineage.devpost.com/\n\nMás información:
-  https://todothon.es/evento/checkpoint-x-lineage-unfinished-business-2026
-URL:https://checkpoint-x-lineage.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:devpost-32423@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20270126
 SUMMARY:Learn AR with SPECS
@@ -424,7 +379,7 @@ URL:https://learn-specs.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32340@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20270113
 SUMMARY:NUS FinTech Summit 2027
@@ -435,7 +390,7 @@ URL:https://nus-fintech-summit-2027.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32296@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270115
 SUMMARY:12 days of AI
@@ -446,7 +401,7 @@ URL:https://12-days-of-ai.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32067@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20270104
 SUMMARY:HackTheCure
@@ -456,19 +411,8 @@ DESCRIPTION:https://hackthecure.devpost.com/\n\nMás información: https://
 URL:https://hackthecure.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:devpost-32483@todothon.es
-DTSTAMP:20261227T115746Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20270104
-SUMMARY:UEC BuildFest
-LOCATION:Online
-DESCRIPTION:https://uec-buildfest.devpost.com/\n\nMás información: https:
- //todothon.es/evento/uec-buildfest-2026
-URL:https://uec-buildfest.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:devpost-32470@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20270104
 SUMMARY:VentureForge: Winter Break Startup Challenge
@@ -478,8 +422,19 @@ DESCRIPTION:https://ventureforge.devpost.com/\n\nMás información: https:/
 URL:https://ventureforge.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:devpost-32483@todothon.es
+DTSTAMP:20261228T134352Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270104
+SUMMARY:UEC BuildFest
+LOCATION:Online
+DESCRIPTION:https://uec-buildfest.devpost.com/\n\nMás información: https:
+ //todothon.es/evento/uec-buildfest-2026
+URL:https://uec-buildfest.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:devpost-27097@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:evensonarisnord
@@ -490,7 +445,7 @@ URL:https://evensonarisnord.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31134@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270401
 SUMMARY:MACHINE AGE
@@ -501,7 +456,7 @@ URL:https://machineage.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32209@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270302
 SUMMARY:JanHacks™ 2027
@@ -511,19 +466,8 @@ DESCRIPTION:https://janhacks-2027.devpost.com/\n\nMás información: https:
 URL:https://janhacks-2027.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:devpost-32277@todothon.es
-DTSTAMP:20261227T115746Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270109
-SUMMARY:MOROCCO DEV CHALLENGE 2027
-LOCATION:Online
-DESCRIPTION:https://morocco-dev-challenge-2027.devpost.com/\n\nMás informa
- ción: https://todothon.es/evento/morocco-dev-challenge-2027
-URL:https://morocco-dev-challenge-2027.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:devpost-32031@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270116
 SUMMARY:Steel City Codes Healthcare Hackathon
@@ -534,7 +478,7 @@ URL:https://scc-healthcare-hackathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32308@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270118
 SUMMARY:FrostByte
@@ -545,7 +489,7 @@ URL:https://frost-byte.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31222@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:checkpoint 1 — games for good
@@ -555,19 +499,8 @@ DESCRIPTION:https://checkpoint-1.devpost.com/\n\nMás información: https:/
 URL:https://checkpoint-1.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:devpost-31882@todothon.es
-DTSTAMP:20261227T115746Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270112
-SUMMARY:CSAIC Hack-AI-Thon
-LOCATION:Online
-DESCRIPTION:https://csaic-hackaithon.devpost.com/\n\nMás información: htt
- ps://todothon.es/evento/csaic-hack-ai-thon-2027
-URL:https://csaic-hackaithon.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:devpost-32347@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:LyfeHacks 2027
@@ -578,7 +511,7 @@ URL:https://lyfehacks.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devevents-callin-io-hackathon-1-2027-01-08@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:Callin.io Hackathon #1
@@ -589,7 +522,7 @@ URL:https://dev.events/conferences/callin-io-hackathon-1-0qznrph2
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32360@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270202
 SUMMARY:Students in AI Build Challenge
@@ -601,7 +534,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:devevents-visionpsy-hackathon-build-agents-that-see-2027-01-11@todothon
  .es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270118
 SUMMARY:VisionPsy Hackathon: Build Agents That See
@@ -614,7 +547,7 @@ URL:https://dev.events/conferences/vision-psy-hackathon-build-agents-that-s
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32357@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270123
 SUMMARY:Innovation AI
@@ -625,7 +558,7 @@ URL:https://innovation-ai.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32455@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270120
 SUMMARY:Neighborhood Hacks: Accessibility Challenge 2027
@@ -637,7 +570,7 @@ URL:https://neighborhood-hacks-access-27.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devevents-sycora-ai-hackathon-2027-01-16@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270201
 SUMMARY:Sycora AI Hackathon
@@ -649,7 +582,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:devevents-teens-in-ai-global-ai-techathon-2027-shape-what-s-next-2027-0
  1-18@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270423
 SUMMARY:Teens in AI Global AI Techathon 2027 - Shape What’s Next
@@ -662,7 +595,7 @@ URL:https://dev.events/conferences/teens-in-ai-global-ai-techathon-2027-sha
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-29914@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270124
 SUMMARY:Women in Data
@@ -672,8 +605,19 @@ DESCRIPTION:https://women-in-data-2026.devpost.com/\n\nMás información: h
 URL:https://women-in-data-2026.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:devpost-31882@todothon.es
+DTSTAMP:20261228T134352Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270125
+SUMMARY:CSAIC Hack-AI-Thon
+LOCATION:Online
+DESCRIPTION:https://csaic-hackaithon.devpost.com/\n\nMás información: htt
+ ps://todothon.es/evento/csaic-hack-ai-thon-2027
+URL:https://csaic-hackaithon.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:devpost-32431@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270131
 SUMMARY:JerseyJam
@@ -683,8 +627,30 @@ DESCRIPTION:https://jerseyjam.devpost.com/\n\nMás información: https://to
 URL:https://jerseyjam.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:devpost-32338@todothon.es
+DTSTAMP:20261228T134352Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:BrewHacks 2027
+LOCATION:Online
+DESCRIPTION:https://brewhacks-2027.devpost.com/\n\nMás información: https
+ ://todothon.es/evento/brewhacks-2027
+URL:https://brewhacks-2027.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost-32277@todothon.es
+DTSTAMP:20261228T134352Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270131
+SUMMARY:MOROCCO DEV CHALLENGE 2027
+LOCATION:Online
+DESCRIPTION:https://morocco-dev-challenge-2027.devpost.com/\n\nMás informa
+ ción: https://todothon.es/evento/morocco-dev-challenge-2027
+URL:https://morocco-dev-challenge-2027.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:devpost-32213@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270202
 SUMMARY:SunnyHacks Jan 2027
@@ -695,7 +661,7 @@ URL:https://sunnyhacks-jan-2027.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32444@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270202
 SUMMARY:Larpable Pitch Competition
@@ -706,7 +672,7 @@ URL:https://larpable-pitch-competition.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31800@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270327
 SUMMARY:GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internsh
@@ -719,7 +685,7 @@ URL:https://gnec-hackathon-2027-winter.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32166@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270225
 SUMMARY:Launchly Project Sprint
@@ -730,7 +696,7 @@ URL:https://launchlyapp.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32468@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270205
 SUMMARY:Playzy Games Hackathon
@@ -741,7 +707,7 @@ URL:https://playzy-games-hackathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32297@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270202
 SUMMARY:hack55
@@ -752,7 +718,7 @@ URL:https://hack55.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-30340@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270205
 SUMMARY:HackTitan
@@ -763,7 +729,7 @@ URL:https://hacktitan.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32255@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270213
 SUMMARY:BurHacks - AI For The Little Things
@@ -774,7 +740,7 @@ URL:https://burhacks.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31827@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270214
 SUMMARY:AI for Human Impact
@@ -784,8 +750,19 @@ DESCRIPTION:https://aiforhumanimpact.devpost.com/\n\nMás información: htt
 URL:https://aiforhumanimpact.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:devpost-32486@todothon.es
+DTSTAMP:20261228T134352Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270228
+SUMMARY:Devsprint
+LOCATION:Online
+DESCRIPTION:https://devsprint.devpost.com/\n\nMás información: https://to
+ dothon.es/evento/devsprint-2027
+URL:https://devsprint.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:devpost-30110@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270222
 SUMMARY:MEGA Hackathon 2027
@@ -796,7 +773,7 @@ URL:https://megahackathon-27.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31522@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270303
 SUMMARY:WiCS Hackathon
@@ -807,7 +784,7 @@ URL:https://wics-hackathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31535@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270316
 SUMMARY:Build Beyond Hackathon
@@ -818,7 +795,7 @@ URL:https://build-beyond.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32433@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270316
 SUMMARY:VaultHacks
@@ -829,7 +806,7 @@ URL:https://vaulthacks.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-31148@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270404
 SUMMARY:KeanUHackThis 2027
@@ -840,7 +817,7 @@ URL:https://keauhackthis-2027.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32149@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
 SUMMARY:Knightlytics
@@ -851,7 +828,7 @@ URL:https://knightlytics.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32447@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270411
 SUMMARY:SourceHacks V2
@@ -862,7 +839,7 @@ URL:https://sourcehacksv2.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32425@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270618
 SUMMARY:Health Hacks
@@ -873,7 +850,7 @@ URL:https://medx-hacks.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32175@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270712
 SUMMARY:checkpoint 2 — build it better
@@ -884,7 +861,7 @@ URL:https://checkpoint-2.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-32438@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20280107
 DTEND;VALUE=DATE:20280110
 SUMMARY:United Hacks V10
@@ -895,7 +872,7 @@ URL:https://unitedhacksv10.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:devpost-29135@todothon.es
-DTSTAMP:20261227T115746Z
+DTSTAMP:20261228T134352Z
 DTSTART;VALUE=DATE:20280312
 DTEND;VALUE=DATE:20280328
 SUMMARY:Brewing Codes 4.0
