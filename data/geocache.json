@@ -151,5 +151,15 @@
   "lat": 41.6636248,
   "lon": -0.8682988,
   "nombre": "La Azucarera, 20, Calle Mas de las Matas, La Azucarera, El Rabal, Zaragoza, Aragón, 50014, España"
+ },
+ "Pozuelo de Alarcón, Pozuelo de Alarcón": {
+  "lat": 40.3968724,
+  "lon": -3.780142,
+  "nombre": "Colonia Militar - Colonia Jardín (Pozuelo de Alarcón), Arroyo Meaques, Pozuelo de Alarcón, Comunidad de Madrid, España"
+ },
+ "Urduliz, Urduliz": {
+  "lat": 43.3790038,
+  "lon": -2.9581417,
+  "nombre": "Urduliz, Aita Gotzon kalea, Landa, Torrebarria, Urduliz, Bizkaia, Euskadi, 48610, España"
  }
 }
