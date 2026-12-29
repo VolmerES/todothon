@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Official Hackathon · AI Week Barcelona 2027
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-10-09-official-hackathon-ai-week-barcelona-2027@todothon.e
+ s
+DTSTAMP:20261229T134515Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Official Hackathon · AI Week Barcelona 2027
+LOCATION:Por anunciar\, Por anunciar\, Barcelona
+DESCRIPTION:https://aisummitbarcelona.com/hackathon\n\nMás información: h
+ ttps://todothon.es/evento/official-hackathon-ai-week-barcelona-2027
+URL:https://aisummitbarcelona.com/hackathon
+END:VEVENT
+END:VCALENDAR

@@ -55,12 +55,6 @@
     <description>1–31 dic 2026 · Online · Zyrelyx</description>
   </item>
   <item>
-    <title>UrbanForge: Engineering Tomorrow&apos;s Cities</title>
-    <link>https://todothon.es/evento/urbanforge-engineering-tomorrow-s-cities-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/urbanforge-engineering-tomorrow-s-cities-2026</guid>
-    <description>1–28 dic 2026 · Online · GlobalInnovationLeague</description>
-  </item>
-  <item>
     <title>AGENTRA 2K26</title>
     <link>https://todothon.es/evento/agentra-2k26-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/agentra-2k26-2026</guid>
@@ -71,12 +65,6 @@
     <link>https://todothon.es/evento/neuroquest-exploring-the-science-of-the-mind-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/neuroquest-exploring-the-science-of-the-mind-2026</guid>
     <description>5–30 dic 2026 · Online · GlobalInnovationLeague</description>
-  </item>
-  <item>
-    <title>ConstructEd 2026</title>
-    <link>https://todothon.es/evento/constructed-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/constructed-2026</guid>
-    <description>8–29 dic 2026 · Online · LeapOn</description>
   </item>
   <item>
     <title>HackTheFashion Global&apos;26</title>
@@ -151,16 +139,16 @@
     <description>9 ene – 1 feb 2027 · Online · Students in AI</description>
   </item>
   <item>
-    <title>Innovation AI</title>
-    <link>https://todothon.es/evento/innovation-ai-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/innovation-ai-2027</guid>
-    <description>15–22 ene 2027 · Online · Butt Networks</description>
-  </item>
-  <item>
     <title>Neighborhood Hacks: Accessibility Challenge 2027</title>
     <link>https://todothon.es/evento/neighborhood-hacks-accessibility-challenge-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/neighborhood-hacks-accessibility-challenge-2027</guid>
     <description>15–19 ene 2027 · Online · Neighborhood Hacks</description>
+  </item>
+  <item>
+    <title>Innovation AI</title>
+    <link>https://todothon.es/evento/innovation-ai-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/innovation-ai-2027</guid>
+    <description>15–22 ene 2027 · Online · Butt Networks</description>
   </item>
   <item>
     <title>Women in Data</title>

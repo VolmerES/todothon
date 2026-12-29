@@ -3,18 +3,20 @@ VERSION:2.0
 PRODID:-//Todothon//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Slapjam #5: Monthly AI Game Jam (48-hour game hackathon)
+X-WR-CALNAME:Slapjam #5: Monthly AI Game Jam\, January 2027 (48-hour game h
+ ackathon)
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:itch-slapjam-ai-5@todothon.es
-DTSTAMP:20261228T143525Z
+DTSTAMP:20261229T134515Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
-SUMMARY:Slapjam #5: Monthly AI Game Jam (48-hour game hackathon)
+SUMMARY:Slapjam #5: Monthly AI Game Jam\, January 2027 (48-hour game hackat
+ hon)
 LOCATION:Online
 DESCRIPTION:https://itch.io/jam/slapjam-ai-5\n\nMás información: https://
- todothon.es/evento/slapjam-5-monthly-ai-game-jam-48-hour-game-hackathon-20
- 27
+ todothon.es/evento/slapjam-5-monthly-ai-game-jam-january-2027-48-hour-game
+ -hackathon
 URL:https://itch.io/jam/slapjam-ai-5
 END:VEVENT
 END:VCALENDAR

@@ -43,12 +43,6 @@
     <description>4 nov 2026 – 26 jun 2027 · Online · Binnovative</description>
   </item>
   <item>
-    <title>Silicon Valley Buildathon</title>
-    <link>https://todothon.es/evento/silicon-valley-buildathon-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/silicon-valley-buildathon-2026</guid>
-    <description>8 nov – 28 dic 2026 · Online · Silicon Hacks Team</description>
-  </item>
-  <item>
     <title>Open Agentic Web Challenge</title>
     <link>https://todothon.es/evento/open-agentic-web-challenge-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/open-agentic-web-challenge-2026</guid>
@@ -103,12 +97,6 @@
     <description>1–31 dic 2026 · Online · Zyrelyx</description>
   </item>
   <item>
-    <title>UrbanForge: Engineering Tomorrow&apos;s Cities</title>
-    <link>https://todothon.es/evento/urbanforge-engineering-tomorrow-s-cities-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/urbanforge-engineering-tomorrow-s-cities-2026</guid>
-    <description>1–28 dic 2026 · Online · GlobalInnovationLeague</description>
-  </item>
-  <item>
     <title>305 CodeFest Edition December 2026 — 305Hackathons.vercel.app</title>
     <link>https://todothon.es/evento/305-codefest-edition-december-2026-305hackathons-vercel-app</link>
     <guid isPermaLink="true">https://todothon.es/evento/305-codefest-edition-december-2026-305hackathons-vercel-app</guid>
@@ -118,7 +106,7 @@
     <title>Dev Winter of Creativity</title>
     <link>https://todothon.es/evento/dev-winter-of-creativity-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/dev-winter-of-creativity-2026</guid>
-    <description>2–28 dic 2026 · Online · Hackspire AI</description>
+    <description>2–29 dic 2026 · Online · Hackspire AI</description>
   </item>
   <item>
     <title>AGENTRA 2K26</title>
@@ -131,12 +119,6 @@
     <link>https://todothon.es/evento/neuroquest-exploring-the-science-of-the-mind-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/neuroquest-exploring-the-science-of-the-mind-2026</guid>
     <description>5–30 dic 2026 · Online · GlobalInnovationLeague</description>
-  </item>
-  <item>
-    <title>ConstructEd 2026</title>
-    <link>https://todothon.es/evento/constructed-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/constructed-2026</guid>
-    <description>8–29 dic 2026 · Online · LeapOn</description>
   </item>
   <item>
     <title>HackTheFashion Global&apos;26</title>
@@ -271,12 +253,6 @@
     <description>8–10 ene 2027 · Online · Checkpoint</description>
   </item>
   <item>
-    <title>LyfeHacks 2027</title>
-    <link>https://todothon.es/evento/lyfehacks-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/lyfehacks-2027</guid>
-    <description>8–10 ene 2027 · Online · Nerds Room Singapore</description>
-  </item>
-  <item>
     <title>Callin.io Hackathon #1</title>
     <link>https://todothon.es/evento/callin-io-hackathon-1-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/callin-io-hackathon-1-2027</guid>
@@ -295,16 +271,16 @@
     <description>11–17 ene 2027 · Online</description>
   </item>
   <item>
-    <title>Innovation AI</title>
-    <link>https://todothon.es/evento/innovation-ai-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/innovation-ai-2027</guid>
-    <description>15–22 ene 2027 · Online · Butt Networks</description>
-  </item>
-  <item>
     <title>Neighborhood Hacks: Accessibility Challenge 2027</title>
     <link>https://todothon.es/evento/neighborhood-hacks-accessibility-challenge-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/neighborhood-hacks-accessibility-challenge-2027</guid>
     <description>15–19 ene 2027 · Online · Neighborhood Hacks</description>
+  </item>
+  <item>
+    <title>Innovation AI</title>
+    <link>https://todothon.es/evento/innovation-ai-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/innovation-ai-2027</guid>
+    <description>15–22 ene 2027 · Online · Butt Networks</description>
   </item>
   <item>
     <title>Sycora AI Hackathon</title>
@@ -335,6 +311,12 @@
     <link>https://todothon.es/evento/claude-hackathon-cambridge-spark-espana-x-wework-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/claude-hackathon-cambridge-spark-espana-x-wework-2027</guid>
     <description>21 ene 2027 · Barcelona · Cambridge Spark</description>
+  </item>
+  <item>
+    <title>LyfeHacks 2027</title>
+    <link>https://todothon.es/evento/lyfehacks-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/lyfehacks-2027</guid>
+    <description>22–24 ene 2027 · Online · Nerds Room Singapore</description>
   </item>
   <item>
     <title>JerseyJam</title>
@@ -605,6 +587,24 @@
     <link>https://todothon.es/evento/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai-m</link>
     <guid isPermaLink="true">https://todothon.es/evento/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai-m</guid>
     <description>16 abr 2027 · Madrid · Health Systems Innovation Lab (Harvard) y Universidad Complutense</description>
+  </item>
+  <item>
+    <title>Hackathon: resolviendo problemas reales de empresas (sesión 22 de abril de 2027)</title>
+    <link>https://todothon.es/evento/hackathon-resolviendo-problemas-reales-de-empresas-sesion-22-de-abril-</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackathon-resolviendo-problemas-reales-de-empresas-sesion-22-de-abril-</guid>
+    <description>22 abr 2027 · Móstoles · Universidad Rey Juan Carlos</description>
+  </item>
+  <item>
+    <title>Tech Riders League | Hackathon Final</title>
+    <link>https://todothon.es/evento/tech-riders-league-hackathon-final-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/tech-riders-league-hackathon-final-2027</guid>
+    <description>8 may 2027 · Madrid · Tech Riders</description>
+  </item>
+  <item>
+    <title>Health Hacks</title>
+    <link>https://todothon.es/evento/health-hacks-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/health-hacks-2027</guid>
+    <description>2–17 jun 2027 · Online · Independent Student Organizer</description>
   </item>
 </channel>
 </rss>
