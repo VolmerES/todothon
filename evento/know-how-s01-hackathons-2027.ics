@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Know How S01 - Hackathons
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:gdg-138683@todothon.es
+DTSTAMP:20261230T130030Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Know How S01 - Hackathons
+LOCATION:Escola Superior de Enxeñería Informática (ESEI)\, Edificio Poli
+ tecnico\, 32004\, Ourense
+DESCRIPTION:https://gdg.community.dev/events/details/google-gdg-ourense-pre
+ sents-know-how-s01-hackathons/\n\nMás información: https://todothon.es/e
+ vento/know-how-s01-hackathons-2027
+URL:https://gdg.community.dev/events/details/google-gdg-ourense-presents-kn
+ ow-how-s01-hackathons/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BeyondTomorrow Summit
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32495@todothon.es
+DTSTAMP:20261230T130030Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20270104
+SUMMARY:BeyondTomorrow Summit
+LOCATION:Online
+DESCRIPTION:https://beyondtomorrow-summit.devpost.com/\n\nMás información
+ : https://todothon.es/evento/beyondtomorrow-summit-2026
+URL:https://beyondtomorrow-summit.devpost.com/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hackathon de IA aplicada al taller de motos
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:luma-evt-j8nR6AMcHBxLAhb@todothon.es
+DTSTAMP:20261230T130030Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270117
+SUMMARY:Hackathon de IA aplicada al taller de motos
+LOCATION:Cuimo Madrid | Motos de segunda mano certificadas con garantía\, 
+ C. Marqueteria\, 1\, 28933 Móstoles\, Madrid\, España
+DESCRIPTION:https://luma.com/si9gzd5z\n\nMás información: https://todotho
+ n.es/evento/hackathon-de-ia-aplicada-al-taller-de-motos-2027
+URL:https://luma.com/si9gzd5z
+END:VEVENT
+END:VCALENDAR

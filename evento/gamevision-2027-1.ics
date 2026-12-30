@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gamevision 2027.1
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-gamevision-20271-@todothon.es
+DTSTAMP:20261230T130030Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270110
+SUMMARY:Gamevision 2027.1
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/gamevision-20271-\n\nMás información: htt
+ ps://todothon.es/evento/gamevision-2027-1
+URL:https://itch.io/jam/gamevision-20271-
+END:VEVENT
+END:VCALENDAR

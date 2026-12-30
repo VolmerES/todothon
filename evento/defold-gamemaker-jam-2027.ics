@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Defold + GameMaker Jam
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-defold-gamemaker-jam@todothon.es
+DTSTAMP:20261230T130030Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270201
+SUMMARY:Defold + GameMaker Jam
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/defold-gamemaker-jam\n\nMás información: 
+ https://todothon.es/evento/defold-gamemaker-jam-2027
+URL:https://itch.io/jam/defold-gamemaker-jam
+END:VEVENT
+END:VCALENDAR
