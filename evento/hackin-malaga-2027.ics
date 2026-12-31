@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackIn Málaga
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:saraoia-2027-01-16-hackin-malaga@todothon.es
+DTSTAMP:20261231T131933Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:HackIn Málaga
+LOCATION:Polo Digital de Málaga\, Polo Digital de Málaga\, Málaga
+DESCRIPTION:https://malaga.livehacking.es/#preinscripcion\n\nMás informaci
+ ón: https://todothon.es/evento/hackin-malaga-2027
+URL:https://malaga.livehacking.es/#preinscripcion
+END:VEVENT
+END:VCALENDAR

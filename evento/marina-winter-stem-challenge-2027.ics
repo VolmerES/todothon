@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marina Winter STEM Challenge 2027
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32506@todothon.es
+DTSTAMP:20261231T131933Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270321
+SUMMARY:Marina Winter STEM Challenge 2027
+LOCATION:Online
+DESCRIPTION:https://marina-stem-winter-2027.devpost.com/\n\nMás informaci
+ ón: https://todothon.es/evento/marina-winter-stem-challenge-2027
+URL:https://marina-stem-winter-2027.devpost.com/
+END:VEVENT
+END:VCALENDAR

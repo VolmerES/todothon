@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ryze Hacks 2027
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32471@todothon.es
+DTSTAMP:20261231T131933Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270722
+SUMMARY:Ryze Hacks 2027
+LOCATION:Online
+DESCRIPTION:https://ryzehacks-27.devpost.com/\n\nMás información: https:/
+ /todothon.es/evento/ryze-hacks-2027
+URL:https://ryzehacks-27.devpost.com/
+END:VEVENT
+END:VCALENDAR

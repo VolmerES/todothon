@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New years goal hackothon
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32237@todothon.es
+DTSTAMP:20261231T131933Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270108
+SUMMARY:New years goal hackothon
+LOCATION:Online
+DESCRIPTION:https://thanksgiving-code.devpost.com/\n\nMás información: ht
+ tps://todothon.es/evento/new-years-goal-hackothon-2027
+URL:https://thanksgiving-code.devpost.com/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:60-word RPG Jam
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-60wordrpgjam@todothon.es
+DTSTAMP:20261231T131933Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:60-word RPG Jam
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/60wordrpgjam\n\nMás información: https://
+ todothon.es/evento/60-word-rpg-jam-2027
+URL:https://itch.io/jam/60wordrpgjam
+END:VEVENT
+END:VCALENDAR
