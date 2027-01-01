@@ -7,9 +7,9 @@ X-WR-CALNAME:Dev Winter of Creativity
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:devpost-32134@todothon.es
-DTSTAMP:20261231T131933Z
+DTSTAMP:20270101T135048Z
 DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270103
 SUMMARY:Dev Winter of Creativity
 LOCATION:Online
 DESCRIPTION:https://devwoc.devpost.com/\n\nMás información: https://todot

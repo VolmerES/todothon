@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swift Hacks
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32493@todothon.es
+DTSTAMP:20270101T135048Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270208
+SUMMARY:Swift Hacks
+LOCATION:Online
+DESCRIPTION:https://swifthacks.devpost.com/\n\nMás información: https://t
+ odothon.es/evento/swift-hacks-2027
+URL:https://swifthacks.devpost.com/
+END:VEVENT
+END:VCALENDAR

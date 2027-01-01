@@ -7,13 +7,13 @@ X-WR-CALNAME:2027 Annual Jam
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:itch-2027-annual-jam@todothon.es
-DTSTAMP:20261231T131933Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20271231
+DTSTAMP:20270101T135048Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
 SUMMARY:2027 Annual Jam
 LOCATION:Online
 DESCRIPTION:https://itch.io/jam/2027-annual-jam\n\nMás información: https
- ://todothon.es/evento/2027-annual-jam-2026
+ ://todothon.es/evento/2027-annual-jam
 URL:https://itch.io/jam/2027-annual-jam
 END:VEVENT
 END:VCALENDAR
