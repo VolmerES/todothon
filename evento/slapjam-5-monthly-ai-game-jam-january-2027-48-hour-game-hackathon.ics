@@ -8,7 +8,7 @@ X-WR-CALNAME:Slapjam #5: Monthly AI Game Jam\, January 2027 (48-hour game h
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:itch-slapjam-ai-5@todothon.es
-DTSTAMP:20270101T135048Z
+DTSTAMP:20270102T122708Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:Slapjam #5: Monthly AI Game Jam\, January 2027 (48-hour game hackat

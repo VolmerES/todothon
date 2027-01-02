@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CSC Kickstartathon
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-32517@todothon.es
+DTSTAMP:20270102T122708Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270202
+SUMMARY:CSC Kickstartathon
+LOCATION:Online
+DESCRIPTION:https://csc-kickstartathon.devpost.com/\n\nMás información: h
+ ttps://todothon.es/evento/csc-kickstartathon-2027
+URL:https://csc-kickstartathon.devpost.com/
+END:VEVENT
+END:VCALENDAR

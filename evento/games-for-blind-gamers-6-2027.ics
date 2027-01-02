@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Games for Blind Gamers 6
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:itch-games-for-blind-gamers-6@todothon.es
+DTSTAMP:20270102T122708Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270309
+SUMMARY:Games for Blind Gamers 6
+LOCATION:Online
+DESCRIPTION:https://itch.io/jam/games-for-blind-gamers-6\n\nMás informaci
+ ón: https://todothon.es/evento/games-for-blind-gamers-6-2027
+URL:https://itch.io/jam/games-for-blind-gamers-6
+END:VEVENT
+END:VCALENDAR

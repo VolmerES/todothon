@@ -7,12 +7,6 @@
   <description>Todothon · todos los eventos: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>AlgoBharat Regional Hackathons</title>
-    <link>https://todothon.es/evento/algobharat-regional-hackathons-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/algobharat-regional-hackathons-2026</guid>
-    <description>4 jun 2026 – 1 ene 2027 · Online</description>
-  </item>
-  <item>
     <title>Code for Humanity</title>
     <link>https://todothon.es/evento/code-for-humanity-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/code-for-humanity-2026</guid>
@@ -241,10 +235,10 @@
     <description>1–7 ene 2027 · Online · shrimat koti</description>
   </item>
   <item>
-    <title>Winter MelonJam 2026 ❄️🍈</title>
-    <link>https://todothon.es/evento/winter-melonjam-2026-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/winter-melonjam-2026-2027</guid>
-    <description>1–4 ene 2027 · Online · Cupertino Game Dev Club</description>
+    <title>CSC Kickstartathon</title>
+    <link>https://todothon.es/evento/csc-kickstartathon-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/csc-kickstartathon-2027</guid>
+    <description>2 ene – 1 feb 2027 · Online · The Webb Schools CSC</description>
   </item>
   <item>
     <title>FrostByte</title>
@@ -269,12 +263,6 @@
     <link>https://todothon.es/evento/club-club-jam-jam-2-6-400-in-prizes-gdc-passes-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/club-club-jam-jam-2-6-400-in-prizes-gdc-passes-2027</guid>
     <description>3–10 ene 2027 · Online · Game Dev Club Club</description>
-  </item>
-  <item>
-    <title>Mini Jam 227: Revolution</title>
-    <link>https://todothon.es/evento/mini-jam-227-revolution-2027</link>
-    <guid isPermaLink="true">https://todothon.es/evento/mini-jam-227-revolution-2027</guid>
-    <description>4 ene 2027 · Online · ZahranW</description>
   </item>
   <item>
     <title>checkpoint 1 — games for good</title>
@@ -335,12 +323,6 @@
     <link>https://todothon.es/evento/quanthacks-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/quanthacks-2027</guid>
     <description>10 ene – 10 feb 2027 · Online · QuantHacks</description>
-  </item>
-  <item>
-    <title>Gamevision 2027.1</title>
-    <link>https://todothon.es/evento/gamevision-2027-1</link>
-    <guid isPermaLink="true">https://todothon.es/evento/gamevision-2027-1</guid>
-    <description>10 ene 2027 · Online · Man Studio™</description>
   </item>
   <item>
     <title>VisionPsy Hackathon: Build Agents That See</title>
@@ -461,6 +443,12 @@
     <link>https://todothon.es/evento/jerseyjam-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/jerseyjam-2027</guid>
     <description>23–30 ene 2027 · Online · NJhackers</description>
+  </item>
+  <item>
+    <title>HackEMinds 2027</title>
+    <link>https://todothon.es/evento/hackeminds-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackeminds-2027</guid>
+    <description>23–24 ene 2027 · Online · MakEMinds</description>
   </item>
   <item>
     <title>BrewHacks 2027</title>
@@ -605,6 +593,18 @@
     <link>https://todothon.es/evento/ggj27-jaenjam-3-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/ggj27-jaenjam-3-2027</guid>
     <description>29–31 ene 2027 · Jaén · JaénJam</description>
+  </item>
+  <item>
+    <title>ZamJam 2027</title>
+    <link>https://todothon.es/evento/zamjam-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/zamjam-2027</guid>
+    <description>29 ene 2027 · Zamora · ZamJam</description>
+  </item>
+  <item>
+    <title>GG27 - Granada Jam</title>
+    <link>https://todothon.es/evento/gg27-granada-jam-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/gg27-granada-jam-2027</guid>
+    <description>29–31 ene 2027 · Granada · Granada Jam</description>
   </item>
 </channel>
 </rss>

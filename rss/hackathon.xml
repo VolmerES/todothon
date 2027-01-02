@@ -7,12 +7,6 @@
   <description>Todothon · Hackathon: hackathones, game jams y CTF, actualizado cada día.</description>
   <language>es</language>
   <item>
-    <title>AlgoBharat Regional Hackathons</title>
-    <link>https://todothon.es/evento/algobharat-regional-hackathons-2026</link>
-    <guid isPermaLink="true">https://todothon.es/evento/algobharat-regional-hackathons-2026</guid>
-    <description>4 jun 2026 – 1 ene 2027 · Online</description>
-  </item>
-  <item>
     <title>Code for Humanity</title>
     <link>https://todothon.es/evento/code-for-humanity-2026</link>
     <guid isPermaLink="true">https://todothon.es/evento/code-for-humanity-2026</guid>
@@ -223,6 +217,12 @@
     <description>1–7 ene 2027 · Online · shrimat koti</description>
   </item>
   <item>
+    <title>CSC Kickstartathon</title>
+    <link>https://todothon.es/evento/csc-kickstartathon-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/csc-kickstartathon-2027</guid>
+    <description>2 ene – 1 feb 2027 · Online · The Webb Schools CSC</description>
+  </item>
+  <item>
     <title>FrostByte</title>
     <link>https://todothon.es/evento/frostbyte-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/frostbyte-2027</guid>
@@ -329,6 +329,12 @@
     <link>https://todothon.es/evento/jerseyjam-2027</link>
     <guid isPermaLink="true">https://todothon.es/evento/jerseyjam-2027</guid>
     <description>23–30 ene 2027 · Online · NJhackers</description>
+  </item>
+  <item>
+    <title>HackEMinds 2027</title>
+    <link>https://todothon.es/evento/hackeminds-2027</link>
+    <guid isPermaLink="true">https://todothon.es/evento/hackeminds-2027</guid>
+    <description>23–24 ene 2027 · Online · MakEMinds</description>
   </item>
   <item>
     <title>BrewHacks 2027</title>
@@ -599,12 +605,6 @@
     <link>https://todothon.es/evento/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai-m</link>
     <guid isPermaLink="true">https://todothon.es/evento/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai-m</guid>
     <description>16 abr 2027 · Madrid · Health Systems Innovation Lab (Harvard) y Universidad Complutense</description>
-  </item>
-  <item>
-    <title>Hackathon: resolviendo problemas reales de empresas (sesión 22 de abril de 2027)</title>
-    <link>https://todothon.es/evento/hackathon-resolviendo-problemas-reales-de-empresas-sesion-22-de-abril-</link>
-    <guid isPermaLink="true">https://todothon.es/evento/hackathon-resolviendo-problemas-reales-de-empresas-sesion-22-de-abril-</guid>
-    <description>22 abr 2027 · Móstoles · Universidad Rey Juan Carlos</description>
   </item>
 </channel>
 </rss>

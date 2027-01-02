@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Todothon//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackEMinds 2027
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:devpost-27882@todothon.es
+DTSTAMP:20270102T122708Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:HackEMinds 2027
+LOCATION:Online
+DESCRIPTION:https://hackeminds2027.devpost.com/\n\nMás información: https
+ ://todothon.es/evento/hackeminds-2027
+URL:https://hackeminds2027.devpost.com/
+END:VEVENT
+END:VCALENDAR
